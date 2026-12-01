@@ -1,0 +1,477 @@
+{
+ "date": "2026-12-01",
+ "weekday": "星期二",
+ "generated_at": "2026-12-01T19:36:43+08:00",
+ "brief": {
+  "date": "",
+  "tip": "",
+  "items": []
+ },
+ "sections": [
+  {
+   "cat": "科技资讯",
+   "en": "TECHNOLOGY",
+   "count": 25,
+   "sources": [
+    {
+     "name": "IT之家",
+     "count": 8,
+     "items": [
+      {
+       "title": "长城汽车 11 月销量 136084 台同比增长 2.15%，海外 7.11 万辆",
+       "url": "https://www.ithome.com/1/035/293.htm",
+       "summary": "长城汽车今日发布了 2026 年 11 月产销快报。当月销量 136084 台，同比增长 2.15%；当月产量 136494 台，同比增长 1.71%。 2026 年 1—11 月，长城汽车累计销量 1176…",
+       "time": "11:03",
+       "hot": ""
+      },
+      {
+       "title": "《GTA6》更新文件出现 Win64 DX12 着色器，玩家猜测 PC 版 2027 年 Q1 发售",
+       "url": "https://www.ithome.com/1/035/292.htm",
+       "summary": "Pixel VI 的作者发现，《GTA6》最新 930.087.001 更新文件中出现了一个面向 Windows 平台的 DX12 着色器文件，以及名为 WIN64_RETAIL_Q1_2027 的参数。 这…",
+       "time": "10:56",
+       "hot": ""
+      },
+      {
+       "title": "消息称吉利汽车新设国际研究院，加快海外车型开发与适配",
+       "url": "https://www.ithome.com/1/035/291.htm",
+       "summary": "吉利汽车集团近日在中央研究院下新设国际研究院，或将更多涉及海外车型的研发和适配，研究院负责人向中央研究院院长李传海汇报。 该媒体表示， 基于“一个吉利”的目标，去年吉利刚调整过研发分…",
+       "time": "10:55",
+       "hot": ""
+      },
+      {
+       "title": "华为鸿蒙 HarmonyOS 开发者套件 26.0.1 Release 发布，新增支持外设 VoIP 通话控制等",
+       "url": "https://www.ithome.com/1/035/289.htm",
+       "summary": "华为鸿蒙 HarmonyOS 开发者套件 26.0.1 Release 版本今日正式发布， 该版本是 26.0.0 的增量版本，仅供对新增特性有需求的开发者尝鲜使用 。 26.0.1 在 26.0.0 的基础…",
+       "time": "10:54",
+       "hot": ""
+      },
+      {
+       "title": "PICO Space Pro 头显渲染图与规格曝光：采用独立计算单元设计、搭骁龙 8 Elite Gen 5 处理器",
+       "url": "https://www.ithome.com/1/035/287.htm",
+       "summary": "PICO 下一代 VR 头显 Space Pro 将于明天发布，目前这款产品的更多渲染图及规格信息已被消息源 Nori 曝光，来源是 Muse Design Awards 多领域设计竞赛中一份公开展示的参赛资…",
+       "time": "10:49",
+       "hot": ""
+      },
+      {
+       "title": "连续四个季度盈利：蔚来 2026 年三季度营收 339.6 亿元同比增长 55.8%、净利润 8.4 亿元创历史新高",
+       "url": "https://www.ithome.com/1/035/253.htm",
+       "summary": "蔚来刚刚发布了最新的 2026 年第三季度财报。 数据显示，公司第三季度实现经营利润 1.2 亿元、净利润 8.4 亿元，均创历史新高，连续四个季度实现盈利。第三季度总营收 339.6 亿元，同比增长 55.…",
+       "time": "10:38",
+       "hot": ""
+      },
+      {
+       "title": "英伟达与 SpaceX 合作，将 Vera Rubin NVL72 计算平台引入太空",
+       "url": "https://www.ithome.com/1/035/220.htm",
+       "summary": "英伟达今日宣布与 SpaceX 合作，将基于英伟达 Vera Rubin NVL72 系统开发太空计算平台， 计划于 2027 年通过 SpaceX 火箭发射 。 IT之家了解到，此次合作结合了英伟达和 Sp…",
+       "time": "10:07",
+       "hot": ""
+      },
+      {
+       "title": "英伟达 Cerebras 牵手，共推异构 AI 推理算力组合",
+       "url": "https://www.ithome.com/1/035/216.htm",
+       "summary": "Cerebras Systems、NVIDIA（英伟达）当地时间今日宣布展开多年期战略合作，将两家企业的加速计算硬件以及 NVIDIA Dynamo 开源推理框架相结合， 分解推理任务至最适芯片 。 Cere…",
+       "time": "10:07",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "少数派",
+     "count": 6,
+     "items": [
+      {
+       "title": "社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧",
+       "url": "https://sspai.com/post/119862",
+       "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...",
+       "time": "17:08",
+       "hot": ""
+      },
+      {
+       "title": "往返日本数次，这是我的东京购物地图",
+       "url": "https://sspai.com/post/119848",
+       "summary": "Hello Tokyo，下次我再带着空行李与你相见。",
+       "time": "15:00",
+       "hot": ""
+      },
+      {
+       "title": "怀旧手记｜联想天玑 1000：一台试图「与世界同步」的国产 PDA",
+       "url": "https://sspai.com/post/119006",
+       "summary": "你可能没见过的联想掌上电脑。",
+       "time": "10:58",
+       "hot": ""
+      },
+      {
+       "title": "派早报：英伟达扩大国家安全与出口管制合规措施等",
+       "url": "https://sspai.com/post/119840",
+       "summary": "的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买少数派iOS客户端现已适配iPhoneDuo。下载看看 ...",
+       "time": "08:21",
+       "hot": ""
+      },
+      {
+       "title": "派评 | 近期值得关注的 App",
+       "url": "https://sspai.com/post/119811",
+       "summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀",
+       "time": "17:47",
+       "hot": ""
+      },
+      {
+       "title": "秋冬的甜与糯：南瓜和栗子的 13 道食谱",
+       "url": "https://sspai.com/prime/story/pumpkin-chestnut-recipes-for-cold-days",
+       "summary": "又是一年秋冬季，又到了吃南瓜和栗子的好时候。南瓜的营养价值很高，因为食材富含β-胡萝卜素、果胶和膳食纤维，所以对眼睛、血糖和胃肠道都有好处。栗子虽然属于坚果但是更像主食，因为富含碳水化合物，吃起来饱腹 ... 查看全文 本文为会员文章，出自…",
+       "time": "17:30",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "Solidot",
+     "count": 6,
+     "items": [
+      {
+       "title": "Anthropic 模型在基于格的后量子算法中发现弱点",
+       "url": "https://www.solidot.org/story?sid=86040",
+       "summary": "Anthropic 称其内部模型在基于格的后量子算法中发现了弱点。NIST 批准的后量子加密和签名算法有三种是基于格。后量子加密流行基于格的算法是因为寻找格上的最短向量被认为是计算机领域最困难的问题之一，至今没有经典或量子算法能在多项式时间…",
+       "time": "17:58",
+       "hot": ""
+      },
+      {
+       "title": "亚马逊透露 AI 驱动的字处理和电子表格应用挑战微软",
+       "url": "https://www.solidot.org/story?sid=86038",
+       "summary": "微软云业务部门 Azure 的营收占亚马逊 AWS 部门营收的比例从两年前的 58% 增至了如今的 72%，电商巨人因此决定直接挑战微软的核心产品 Word、Excel 和 PowerPoint，它透露了自己的字处理软件 Quick Doc…",
+       "time": "16:58",
+       "hot": ""
+      },
+      {
+       "title": "由于 AI slop 大量涌入 Valve 取消明年 2 月的 Steam 新品节",
+       "url": "https://www.solidot.org/story?sid=86037",
+       "summary": "由于 AI slop 游戏大量涌入 Valve 宣布取消明年 2 月的 Steam 新品节。此前独立游戏开发者已经报告 Valve 的游戏审核流程出现了严重滞后，以前通常只需要 3-5 个工作日完成的审核如今需要数周时间。Valve 称正努…",
+       "time": "15:43",
+       "hot": ""
+      },
+      {
+       "title": "洛杉矶联合学区禁用 Google AI 功能，考虑停止依靠 Google 产品",
+       "url": "https://www.solidot.org/story?sid=86036",
+       "summary": "洛杉矶联合学区（Los Angeles Unified School District）有大约 50 万名学生，出于对学生安全以及 AI 对学习影响的担忧，学区在学校配发的设备上暂时禁用了 Google 的 AI Overviews 功能。…",
+       "time": "14:51",
+       "hot": ""
+      },
+      {
+       "title": "火星陨石中发现石榴石",
+       "url": "https://www.solidot.org/story?sid=86035",
+       "summary": "在藏于加拿大皇家安大略博物馆的一颗火星陨石内部，科学家意外挖出了一座微观尺度的地质宝库。研究团队在分析编号为 NWA 8171 的火星陨石时，于一块比罂粟籽还要微小的岩石碎片中，首度发现了几颗极为罕见的石榴石晶粒。这不仅是人类历史上第一次在…",
+       "time": "14:05",
+       "hot": ""
+      },
+      {
+       "title": "TikTok 上的反疫苗阴谋论",
+       "url": "https://www.solidot.org/story?sid=86034",
+       "summary": "西班牙研究人员分析了 TikTok 上的西班牙语反疫苗阴谋论。将疫苗视为生物武器、声称精英阶层企图借此控制人口，或是宣扬制药行业为牟取暴利而隐瞒真相——这些都是研究团队在分析 TikTok 反疫苗视频时发现的典型阴谋论。研究人员指出，分析西…",
+       "time": "13:45",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "The Verge",
+     "count": 5,
+     "items": [
+      {
+       "title": "Is this working?",
+       "url": "https://www.theverge.com/cs/features/1038425/human-resources-conference-hr",
+       "summary": "Every workplace is sort of a cult. There are rituals. There is mythology. There are figureheads and technological tools…",
+       "time": "19:02",
+       "hot": ""
+      },
+      {
+       "title": "The best last-minute deals to grab for Cyber Monday",
+       "url": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
+       "summary": "Editor’s note: That’s a wrap on our Cyber Monday 2026 coverage! We will no longer be updating this post; however, if you…",
+       "time": "14:09",
+       "hot": ""
+      },
+      {
+       "title": "Some of the best Sony, LG, and TCL TVs are still over 50 percent off for Cyber Monday",
+       "url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
+       "summary": "Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part o…",
+       "time": "14:08",
+       "hot": ""
+      },
+      {
+       "title": "Bose’s latest QuietComfort Headphones are still nearly half off for Cyber Monday",
+       "url": "https://www.theverge.com/gadgets/1047576/bose-quietcomfort-headphones-gen-2-cyber-monday-2026-deal-sale",
+       "summary": "Cyber Monday is almost over, but there’s still time to save on an excellent set of headphones. The Bose QC Headphones Ge…",
+       "time": "11:12",
+       "hot": ""
+      },
+      {
+       "title": "Ikea’s new Bluetooth speaker looks like a curvy sculpture wrapped in shiny chrome",
+       "url": "https://www.theverge.com/tech/1046778/ikea-kulturell-bluetooth-speaker-billy-kallax-shelf",
+       "summary": "Ikea's new Kulturell joins an ever growing collection of Bluetooth speakers from the flatpack furniture maker with unort…",
+       "time": "03:14",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    }
+   ]
+  },
+  {
+   "cat": "技术社区",
+   "en": "DEVELOPERS",
+   "count": 21,
+   "sources": [
+    {
+     "name": "Hacker News",
+     "count": 8,
+     "items": [
+      {
+       "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+       "url": "https://github.com/QuixiAI/nvdriver",
+       "summary": "",
+       "time": "20:24",
+       "hot": "894 分 · 441 评论"
+      },
+      {
+       "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+       "url": "https://cirg.org/statements/1/",
+       "summary": "",
+       "time": "06:55",
+       "hot": "684 分 · 342 评论"
+      },
+      {
+       "title": "Philip Emanuel Weidmann has died",
+       "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
+       "summary": "",
+       "time": "03:15",
+       "hot": "525 分 · 231 评论"
+      },
+      {
+       "title": "We Must Pace the Frontier, Part 2",
+       "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+       "summary": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-model...",
+       "time": "21:35",
+       "hot": "518 分 · 1032 评论"
+      },
+      {
+       "title": "CrowdGPT – A Collaboratively Trained AI",
+       "url": "https://www.crowdgpt.net/",
+       "summary": "",
+       "time": "03:48",
+       "hot": "484 分 · 189 评论"
+      },
+      {
+       "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+       "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+       "summary": "",
+       "time": "06:58",
+       "hot": "450 分 · 309 评论"
+      },
+      {
+       "title": "A Visual Guide to Agent Harnesses",
+       "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+       "summary": "",
+       "time": "00:45",
+       "hot": "317 分 · 56 评论"
+      },
+      {
+       "title": "Usb2shell: Root on Linux from a USB Plug-In",
+       "url": "https://usb2shell.com/",
+       "summary": "",
+       "time": "05:26",
+       "hot": "280 分 · 125 评论"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "GitHub Trending",
+     "count": 8,
+     "items": [
+      {
+       "title": "elementalsouls/Claude-BugHunter",
+       "url": "https://github.com/elementalsouls/Claude-BugHunter",
+       "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disc…",
+       "time": "",
+       "hot": "Python · +1,590 stars today"
+      },
+      {
+       "title": "obra/superpowers",
+       "url": "https://github.com/obra/superpowers",
+       "summary": "An agentic skills framework & software development methodology that works.",
+       "time": "",
+       "hot": "Shell · +1,020 stars today"
+      },
+      {
+       "title": "HKUDS/CLI-Anything",
+       "url": "https://github.com/HKUDS/CLI-Anything",
+       "summary": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+       "time": "",
+       "hot": "Python · +617 stars today"
+      },
+      {
+       "title": "jingyaogong/minimind",
+       "url": "https://github.com/jingyaogong/minimind",
+       "summary": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+       "time": "",
+       "hot": "Python · +696 stars today"
+      },
+      {
+       "title": "cursor/plugins",
+       "url": "https://github.com/cursor/plugins",
+       "summary": "Cursor plugin specification and official plugins",
+       "time": "",
+       "hot": "TypeScript · +231 stars today"
+      },
+      {
+       "title": "firecrawl/firecrawl",
+       "url": "https://github.com/firecrawl/firecrawl",
+       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and…",
+       "time": "",
+       "hot": "TypeScript · +814 stars today"
+      },
+      {
+       "title": "nginx/nginx",
+       "url": "https://github.com/nginx/nginx",
+       "summary": "The official NGINX Open Source repository.",
+       "time": "",
+       "hot": "C · +145 stars today"
+      },
+      {
+       "title": "openvinotoolkit/openvino",
+       "url": "https://github.com/openvinotoolkit/openvino",
+       "summary": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+       "time": "",
+       "hot": "C++ · +165 stars today"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "InfoQ 中文",
+     "count": 5,
+     "items": [
+      {
+       "title": "AI 产品上线后，第一批用户从哪里来？",
+       "url": "https://www.infoq.cn/article/WEkGQwA9cG6yDsah7AIC?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "18:59",
+       "hot": ""
+      },
+      {
+       "title": "万人奔赴大会的台前幕后 ｜极客邦开放日",
+       "url": "https://www.infoq.cn/video/GfBmsU5Kv50Qv16b9BDx?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "16:55",
+       "hot": ""
+      },
+      {
+       "title": "中能拾贝刘勇：工业 AI 进入生产现场，知识工程要补上什么？",
+       "url": "https://www.infoq.cn/article/gQQWDPeW6fLWds9YVzhx?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "15:29",
+       "hot": ""
+      },
+      {
+       "title": "对话微软杨一帆：从执行任务到发现问题，自进化智能体还缺“科研品味”",
+       "url": "https://www.infoq.cn/article/v7090quJBfSSgYkqXKNU?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "15:02",
+       "hot": ""
+      },
+      {
+       "title": "AI4S 再进一步：中国中化事业部发布化工新材料大模型V1.0！首批上线四类科研智能体",
+       "url": "https://www.infoq.cn/article/a47C2qYLOfirbUfwthuW?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "14:11",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    }
+   ]
+  },
+  {
+   "cat": "热点",
+   "en": "TRENDING",
+   "count": 8,
+   "sources": [
+    {
+     "name": "知乎热榜",
+     "count": 8,
+     "items": [
+      {
+       "title": "12 月 1 日，朝鲜劳动党总书记、国务委员长金正恩抵达北京，哪些信息值得关注？",
+       "url": "https://www.zhihu.com/question/2110676979896809184",
+       "summary": "朝鲜劳动党总书记、朝鲜民主主义人民共和国国务委员长金正恩抵达北京。 据朝中社12月1日报道，朝鲜劳动党中央政治局常委、党中央书记赵甬元，朝鲜劳动党中央政治局委员、外务相崔善姬等党政领导干部陪同出访。 中共中央…",
+       "time": "",
+       "hot": "热度 1"
+      },
+      {
+       "title": "曝追觅资金货物双缺，业务接近停摆两个月，消息属实吗？追觅目前面临哪些经营困境？",
+       "url": "https://www.zhihu.com/question/2111039937940119759",
+       "summary": "追觅科技MOVA旗下“逛TA APP”发布停服公告。 公告显示，因公司业务调整，该APP将于2026年12月30日10:00（北京时间）正式停止运营，届时全部服务将停止提供。 据悉，MOVA是追觅科技于2…",
+       "time": "",
+       "hot": "热度 2"
+      },
+      {
+       "title": "贵州「猪屎坪」改名为「珠饰坪」，四川「杀人坳、屙屎梁」等多地也将改名，这背后有哪些考量？你支持改名吗？",
+       "url": "https://www.zhihu.com/question/2110781875212109621",
+       "summary": "近日，贵州省民政厅官网刊发了由黎平县民政局2026年11月20日发布的《关于黎平县43条地理实体命名的公告》。 公告称，根据《地名管理条例》《贵州省地名管理实施办法》《地名备案公告管理办法（试行）》规定，经2026年11…",
+       "time": "",
+       "hot": "热度 3"
+      },
+      {
+       "title": "董明珠称格力将推奢侈品级空调用满 10 年可原价转卖，这种模式可行吗？",
+       "url": "https://www.zhihu.com/question/2109962773912348061",
+       "summary": "快科技11月28日消息，近日，格力电器董事长董明珠做客天猫双11某访谈节目时透露，公司年底将推出一款限量新品，定位奢侈品级别。 按照董明珠的说法，这款产品将重新定义家电的存在状态，用户使用这款空调满10年之后，甚至还能按…",
+       "time": "",
+       "hot": "热度 4"
+      },
+      {
+       "title": "小米三季度净利润下滑近六成，手机平均售价将继续提升，汽车成本也有上涨压力，如何破局？",
+       "url": "https://www.zhihu.com/question/2108879252145887044",
+       "summary": "存储成本持续上涨、汽车业务增长承压、AI投入增加，小米业绩仍未走出下行区间。11月24日晚间，小米集团（ 01810.HK ）发布三季度财报，当季录得营收1072.40亿元，同比下滑5.2%、环比下滑1.5%；经调整净利…",
+       "time": "",
+       "hot": "热度 5"
+      },
+      {
+       "title": "曝奈雪创始人夫妇因离岸信托个税新规，面临22亿元潜在补税且资产已无法覆盖，公司否认，具体是咋回事？",
+       "url": "https://www.zhihu.com/question/2110776703450444456",
+       "summary": "北京商报讯（记者 郭缤璐）11月30日，奈雪的茶创始人夫妇离岸信托补税传闻引发热议登上热搜，有市场按公开规则和估值数据推算，二人潜在补税约22亿元人民币，相关说法引发关于\"资不抵税\"的讨论。对此，奈雪的茶方面回应北京商报…",
+       "time": "",
+       "hot": "热度 6"
+      },
+      {
+       "title": "「纳斯达克全天 23 小时交易」倒计时6日上线，日本被曝正在研究延长股票交易时间，如何看待这场变革？",
+       "url": "https://www.zhihu.com/question/2110823753009714918",
+       "summary": "财联社11月30日消息，据报道，日本交易所集团（JPX）正在研究延长股票交易时间的可能性。 该集团首席执行官表示，随着美国股市下周开始实行每天23小时交易，日本交易所集团也在为此做准备。日本交易所集团首席执行官山道裕己表…",
+       "time": "",
+       "hot": "热度 7"
+      },
+      {
+       "title": "LPL进入大休息时代，曝JackeyLove、Bin、Knight 新赛季休息，会对战队带来哪些影响？",
+       "url": "https://www.zhihu.com/question/2110931514984874206",
+       "summary": "LPL这下子进入大休息时代了JackeyLove、Bin、Knight新赛季要先休息了 Bin和Knight休息是真的，这就是那个大的BLG出去和别的AD聊的时候，也说了这个情况，当然不一定第一赛段完全不打，有可能后半段…",
+       "time": "",
+       "hot": "热度 8"
+      }
+     ],
+     "error": ""
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "total": 54,
+  "sources": 8,
+  "sections": 3
+ },
+ "errors": [
+  "百度热搜: HTTP 429",
+  "微博热搜: HTTP 429",
+  "每日 60 秒: HTTP 429"
+ ]
+}
