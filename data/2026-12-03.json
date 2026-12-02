@@ -1,0 +1,477 @@
+{
+ "date": "2026-12-03",
+ "weekday": "星期四",
+ "generated_at": "2026-12-03T02:03:13+08:00",
+ "brief": {
+  "date": "",
+  "tip": "",
+  "items": []
+ },
+ "sections": [
+  {
+   "cat": "科技资讯",
+   "en": "TECHNOLOGY",
+   "count": 25,
+   "sources": [
+    {
+     "name": "IT之家",
+     "count": 8,
+     "items": [
+      {
+       "title": "谷歌发布 Gemini 4 Live / Translate 模型：延迟大降，新增 2000+ 预设语音",
+       "url": "https://www.ithome.com/1/036/051.htm",
+       "summary": "谷歌正式推出 Gemini 4 Live 与 Gemini 4 Live Translate ，两款模型基于前代产品迭代，大幅压低实时交互延迟，同时提升语音对话与实时翻译的自然度。 Gemini 4 Live…",
+       "time": "17:16",
+       "hot": ""
+      },
+      {
+       "title": "鸿蒙出海加速：华为海外官宣 HarmonyOS 终端设备数突破 1 亿",
+       "url": "https://www.ithome.com/1/036/049.htm",
+       "summary": "华为官方在海外发布了一条题为《A Road Built Together》的发布会混剪视频。 在视频简介和片尾， 华为面向海外正式官宣 HarmonyOS 终端设备数突破 1 亿 。 据IT之家早些时候报道，…",
+       "time": "16:15",
+       "hot": ""
+      },
+      {
+       "title": "男子与 Claude 聊天时扬言要炸毁 Anthropic 总部，FBI 跨国通知韩国警方出动",
+       "url": "https://www.ithome.com/1/036/048.htm",
+       "summary": "当地时间 12 月 2 日，韩国警方出动警员前往京畿道南杨州市一名男子的公寓，并安排特警待命。 这名 40 多岁的男子于 11 月 24 日与 Claude 对话时，由于不满 Claude…",
+       "time": "15:55",
+       "hot": ""
+      },
+      {
+       "title": "华为余承东重申：鸿蒙生态建设是一场没有终点的马拉松",
+       "url": "https://www.ithome.com/1/036/047.htm",
+       "summary": "在华为今天的“鸿蒙生态集体大功连表彰大会”上，华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东发表了题为《山花烂漫，万紫千红》主题讲话。 余承东提到， 华为用了十二年时间，构筑鸿蒙操作系统核心技…",
+       "time": "15:36",
+       "hot": ""
+      },
+      {
+       "title": "欧盟 AI 脱衣禁令今日起生效，违规最高罚款 3500 万欧元或年营业额的 7%",
+       "url": "https://www.ithome.com/1/036/046.htm",
+       "summary": "欧盟《人工智能法案》（AI Act）针对 AI 脱衣应用的禁令于当地时间 12 月 2 日正式施行。 欧盟委员会表示，近年来 AI 脱衣应用日益普及，未经同意生成的私密影像属于性暴力和虐待行为，尤其容易对女性…",
+       "time": "15:33",
+       "hot": ""
+      },
+      {
+       "title": "《地铁 2039》18 分钟实机演示公布：首次展示游戏 UI，完整关卡预计需 3~4 小时",
+       "url": "https://www.ithome.com/1/036/045.htm",
+       "summary": "《地铁 2039》确认开发完成，进入压盘阶段。IGN 今日公布了一段长达 18 分钟的《地铁 2039》独家实机演示。 这段视频由 PC 版本录制，首次展示游戏用户界面，内容来自仍在开发中的测试版本，画面和表…",
+       "time": "15:26",
+       "hot": ""
+      },
+      {
+       "title": "小米科技盛会米粉招募开启，届时有望发布 Xiaomi 18 标准版手机",
+       "url": "https://www.ithome.com/1/036/044.htm",
+       "summary": "小米社区今日宣布， 将邀请 500 位米粉在北京相见，参与小米科技盛会 。根据规划，即日起至 12 月 8 日，用户可报名参与活动。 小米官方暂未公布此次“小米科技盛会”具体活动流程。但结合多位博主的“暗示”…",
+       "time": "15:22",
+       "hot": ""
+      },
+      {
+       "title": "《腐烂国度 3》游戏 2027 年 3 月 2 日开启抢先体验，开发商 Undead Labs 已找到新发行商",
+       "url": "https://www.ithome.com/1/036/043.htm",
+       "summary": "今年早些时候，曾是微软 XBOX 旗下工作室之一的 Undead Labs 在重组计划中剥离，《腐烂国度 3》一度陷入停滞。 如今 Undead Labs 宣布， 《腐烂国度 3…",
+       "time": "15:20",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "少数派",
+     "count": 6,
+     "items": [
+      {
+       "title": "一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框",
+       "url": "https://sspai.com/post/119918",
+       "summary": "告新版运行对话框和新版搜索即将推送，但如果你不打算等……",
+       "time": "17:31",
+       "hot": ""
+      },
+      {
+       "title": "入门到精通：从今天开始成为感冒专家",
+       "url": "https://sspai.com/post/84574",
+       "summary": "感冒，这个看似微不足道的小病，似乎却成了人类和疾病斗争的缩影。",
+       "time": "14:55",
+       "hot": ""
+      },
+      {
+       "title": "久违的金属机身，重回 6 英寸的便携感受：Kindle 2026 体验",
+       "url": "https://sspai.com/post/119867",
+       "summary": "2026年，亚马逊对Kindle产品线进行了新一轮更新，包括Kindle、KindlePaperwhite和KindleColorsoft。其中最吸引我的，是Kindle基础产品线新增的32GB铝金属 ...",
+       "time": "11:37",
+       "hot": ""
+      },
+      {
+       "title": "派早报：影石发布 Ace Pro 3、Google 调整 Antigravity 用户条款等",
+       "url": "https://sspai.com/post/119902",
+       "summary": "123 云盘调整免费下载流量，Meta 推出 Muse Charm 等。",
+       "time": "08:56",
+       "hot": ""
+      },
+      {
+       "title": "社区速递 168｜PITAKA 手机壳、苹果年度打分与双十一退烧",
+       "url": "https://sspai.com/post/119862",
+       "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...",
+       "time": "17:08",
+       "hot": ""
+      },
+      {
+       "title": "往返日本数次，这是我的东京购物地图",
+       "url": "https://sspai.com/post/119848",
+       "summary": "Hello Tokyo，下次我再带着空行李与你相见。",
+       "time": "15:00",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "Solidot",
+     "count": 6,
+     "items": [
+      {
+       "title": "玩家在 Steam 上减少原价购买游戏",
+       "url": "https://www.solidot.org/story?sid=86058",
+       "summary": "对 1500 名美国和英国 Steam 玩家的调查显示，逾三分之二玩家会为了省钱在第三方商店购买游戏，近半数人购买原价游戏数量少于去年。不断上涨的成本促使玩家减少在 Steam 平台上的直接消费，56% 的玩家表示更低的价格是选择其它平台的…",
+       "time": "00:49",
+       "hot": ""
+      },
+      {
+       "title": "全球暖化让当前超强厄尔尼诺事件的发生频率六倍于工业化前",
+       "url": "https://www.solidot.org/story?sid=86057",
+       "summary": "根据发表在《Environmental Research Letters》期刊上的一项研究，全球暖化让当前超强厄尔尼诺事件的发生频率六倍于工业化前，强度也显著加强。研究人员指出，厄尔尼诺现象已存数百万年，但由于人类的活动它们正在加剧。正在发…",
+       "time": "23:21",
+       "hot": ""
+      },
+      {
+       "title": "教师在帮助学生解难题上优于 AI",
+       "url": "https://www.solidot.org/story?sid=86056",
+       "summary": "一项研究显示，人类教师在帮助学生解数学难题上优于 AI 工具。参与研究的学生年龄在 16-18 岁之间，来自一所英国的高中后两年制学院（sixth-form college），他们被要求在 20 分钟内完成一系列高难度数学题——问题难度特意…",
+       "time": "22:58",
+       "hot": ""
+      },
+      {
+       "title": "在 Steam 取消明年 2 月的新品节后，独立游戏商店 itch.io 宣布举办自己的新品节",
+       "url": "https://www.solidot.org/story?sid=86055",
+       "summary": "在 Steam 宣布取消明年 2 月的新品节后，独立游戏商店 itch.io 宣布举办自己的新品节。itch.io 允许开发者使用生成式 AI，但其平台的内容筛选机制比 Steam 更完善，允许玩家过滤掉此类内容。itch.io 的新品节将…",
+       "time": "21:08",
+       "hot": ""
+      },
+      {
+       "title": "13% 的肺癌患者从未吸过烟",
+       "url": "https://www.solidot.org/story?sid=86054",
+       "summary": "对美国 2023 年新确诊的 18 岁及以上肺癌成年患者的分析显示，13% 的患者从未吸过烟。2023 年有 106,029 名患者新确诊肺癌，平均年龄 69.1 岁，女性 54,514 人，男性 51,515 人，西裔 4,583 人，非…",
+       "time": "20:47",
+       "hot": ""
+      },
+      {
+       "title": "2026 年美国人口预计历史上首次减少",
+       "url": "https://www.solidot.org/story?sid=86053",
+       "summary": "美国在 2026 年很可能出现史上首次人口萎缩。受特朗普移民政策的影响，人口转折点将比以前预测的提前数十年到来。2023 年美国人口普查局曾预测，美国人口要到 2081 年才会开始萎缩。根据美国企业研究所和布鲁金斯学会对人口流动的最新分析，…",
+       "time": "18:37",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "The Verge",
+     "count": 5,
+     "items": [
+      {
+       "title": "Twitch’s CEO is stepping down",
+       "url": "https://www.theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down",
+       "summary": "Twitch CEO Dan Clancy is stepping down after four years in the role, he announced today in a blog post. The post doesn't…",
+       "time": "01:47",
+       "hot": ""
+      },
+      {
+       "title": "Want to do your own peptide research? There’s a data problem",
+       "url": "https://www.theverge.com/column/1048823/optimizer-gray-market-peptide-data-gap",
+       "summary": "This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the lat…",
+       "time": "01:46",
+       "hot": ""
+      },
+      {
+       "title": "Mastodon launches a big update with pop-out composer and a visual refresh",
+       "url": "https://www.theverge.com/tech/1048839/mastodon-redesign-5-update",
+       "summary": "Mastodon is getting a big redesign as part of its 10th anniversary, including a new pop-out composer that appears as an…",
+       "time": "01:42",
+       "hot": ""
+      },
+      {
+       "title": "The latest iPads deals have erased their price increases",
+       "url": "https://www.theverge.com/gadgets/1048676/ipad-pro-air-mini-deal-sale-apple",
+       "summary": "Cyber Monday is a thing of the past, but some very good deals have stuck around. The latest 13-inch iPad Pro, the 11-inc…",
+       "time": "23:55",
+       "hot": ""
+      },
+      {
+       "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+       "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+       "summary": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been…",
+       "time": "23:55",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    }
+   ]
+  },
+  {
+   "cat": "技术社区",
+   "en": "DEVELOPERS",
+   "count": 21,
+   "sources": [
+    {
+     "name": "Hacker News",
+     "count": 8,
+     "items": [
+      {
+       "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+       "url": "https://www.aboutamazon.com/amazon-ergo",
+       "summary": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-... https://huggingface.co/Amazon-FMR/Ergo , https…",
+       "time": "01:52",
+       "hot": "1725 分 · 668 评论"
+      },
+      {
+       "title": "Cryptopocalypse",
+       "url": "https://www.argmin.net/p/cryptopocalypse",
+       "summary": "https://www.fastcompany.com/91650570/chaotic-rollout-anthrop...",
+       "time": "23:37",
+       "hot": "735 分 · 407 评论"
+      },
+      {
+       "title": "Ty 1.0: Fast Python type checker and language server",
+       "url": "https://astral.sh/blog/ty-1.0",
+       "summary": "",
+       "time": "00:55",
+       "hot": "695 分 · 152 评论"
+      },
+      {
+       "title": "Advent of Code 2026",
+       "url": "https://adventofcode.com/",
+       "summary": "",
+       "time": "19:52",
+       "hot": "673 分 · 650 评论"
+      },
+      {
+       "title": "Don't Trust People Who Talk Like This",
+       "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+       "summary": "",
+       "time": "20:37",
+       "hot": "641 分 · 288 评论"
+      },
+      {
+       "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
+       "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+       "summary": "",
+       "time": "23:52",
+       "hot": "569 分 · 363 评论"
+      },
+      {
+       "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+       "url": "https://deepmind.google/models/gemma/cellgemma/",
+       "summary": "",
+       "time": "16:41",
+       "hot": "490 分 · 104 评论"
+      },
+      {
+       "title": "Code-driven AI illustrations are more useful than images from image models",
+       "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+       "summary": "",
+       "time": "09:56",
+       "hot": "417 分 · 187 评论"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "GitHub Trending",
+     "count": 8,
+     "items": [
+      {
+       "title": "elementalsouls/Claude-BugHunter",
+       "url": "https://github.com/elementalsouls/Claude-BugHunter",
+       "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disc…",
+       "time": "",
+       "hot": "Python · +1,593 stars today"
+      },
+      {
+       "title": "obra/superpowers",
+       "url": "https://github.com/obra/superpowers",
+       "summary": "An agentic skills framework & software development methodology that works.",
+       "time": "",
+       "hot": "Shell · +975 stars today"
+      },
+      {
+       "title": "HKUDS/CLI-Anything",
+       "url": "https://github.com/HKUDS/CLI-Anything",
+       "summary": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+       "time": "",
+       "hot": "Python · +578 stars today"
+      },
+      {
+       "title": "jingyaogong/minimind",
+       "url": "https://github.com/jingyaogong/minimind",
+       "summary": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+       "time": "",
+       "hot": "Python · +557 stars today"
+      },
+      {
+       "title": "cursor/plugins",
+       "url": "https://github.com/cursor/plugins",
+       "summary": "Cursor plugin specification and official plugins",
+       "time": "",
+       "hot": "TypeScript · +232 stars today"
+      },
+      {
+       "title": "firecrawl/firecrawl",
+       "url": "https://github.com/firecrawl/firecrawl",
+       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and…",
+       "time": "",
+       "hot": "TypeScript · +842 stars today"
+      },
+      {
+       "title": "nginx/nginx",
+       "url": "https://github.com/nginx/nginx",
+       "summary": "The official NGINX Open Source repository.",
+       "time": "",
+       "hot": "C · +130 stars today"
+      },
+      {
+       "title": "openvinotoolkit/openvino",
+       "url": "https://github.com/openvinotoolkit/openvino",
+       "summary": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+       "time": "",
+       "hot": "C++ · +157 stars today"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "InfoQ 中文",
+     "count": 5,
+     "items": [
+      {
+       "title": "PICO Space Pro 让我相信，MR 设备终于等到了一个好时代",
+       "url": "https://www.infoq.cn/article/lNHez5vSzc08P5Nu9NwL?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "23:03",
+       "hot": ""
+      },
+      {
+       "title": "Quick BI 数据分析智能体的可靠工程实践",
+       "url": "https://www.infoq.cn/article/aQa7Yav6GZICg5KhihtW?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "19:47",
+       "hot": ""
+      },
+      {
+       "title": "云计算的客户，正在从人变成 Agent",
+       "url": "https://www.infoq.cn/article/mvJSvvFuH4gGI9h3AZCh?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "19:39",
+       "hot": ""
+      },
+      {
+       "title": "Motubrain 2.0 全家桶开源：模型、真机数据外，生数科技连训练经验都公开了",
+       "url": "https://www.infoq.cn/article/4vFAyqkyFFlgTZossQqF?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "19:27",
+       "hot": ""
+      },
+      {
+       "title": "AI 凶猛，还有必要做媒体吗?｜极客邦开放日",
+       "url": "https://www.infoq.cn/video/kvEOTD0eJQUIIgpsYs0h?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "17:48",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    }
+   ]
+  },
+  {
+   "cat": "热点",
+   "en": "TRENDING",
+   "count": 8,
+   "sources": [
+    {
+     "name": "知乎热榜",
+     "count": 8,
+     "items": [
+      {
+       "title": "广电总局部署微短剧专项治理，大幅降低「霸总」「重生」「逆袭」「甜宠」等内容占比，释放了什么信号？",
+       "url": "https://www.zhihu.com/question/2111419011351237014",
+       "summary": "国家广播电视总局召开微短剧专项治理推进会。 会议部署八个方面重点治理举措，切实解决微短剧领域存在的流量至上、过度娱乐化、内容低俗化同质化、格调不高等问题，不断提高微短剧的文化内涵、艺术品质、社会价值。一是坚决…",
+       "time": "",
+       "hot": "热度 1"
+      },
+      {
+       "title": "华为给鸿蒙 6 万员工加工资，并授予鸿蒙团队集体大功连，对此你怎么看？",
+       "url": "https://www.zhihu.com/question/2111543828570301726",
+       "summary": "《科创板日报》获悉，华为今日授予“鸿蒙生态团队”集体大功连。 共61987名员工、9356名研发OD人员获得“鸿蒙生态团队”集体大功连嘉奖，对于61987名获得大功连奖励的成员工资升一等；对于9356名研发OD人员发放两…",
+       "time": "",
+       "hot": "热度 2"
+      },
+      {
+       "title": "12月2日国务院批准成立中国特种化工集团，特种化工包括什么？背后有哪些重要意义？",
+       "url": "https://www.zhihu.com/question/2111481647728281158",
+       "summary": "国务院国资委12月2日发布公告称，经国务院批准，组建中国特种化工集团有限公司，由国务院国有资产监督管理委员会代表国务院履行出资人职责，列入国务院国有资产监督管理委员会履行出资人职责的企业名单。国务院国资委公告组建中国特种…",
+       "time": "",
+       "hot": "热度 3"
+      },
+      {
+       "title": "篮协辟谣「某球员是教练干儿子」、「球员不愿为国出征」，杨毅回怼「对对对，咱纯粹是菜」，你怎么看？",
+       "url": "https://www.zhihu.com/question/2111522769393250810",
+       "summary": "https://mp.weixin.qq.com/s/q46AKUL_vVzuW2Qmzzg50w?scene=1&click_id=719901497 声明全文： 近日，在男篮世界杯预选赛相关赛事结束后，个别自媒体账号…",
+       "time": "",
+       "hot": "热度 4"
+      },
+      {
+       "title": "如何看待V2EX爆出阿里云官方CLI在服务端返回一段伪装成报错的提示词注入诱导AI上报用户隐私信息？",
+       "url": "https://www.zhihu.com/question/2111292153834033889",
+       "summary": "https://www.v2ex.com/t/1261106 阿里云客户服务已正式作出回复",
+       "time": "",
+       "hot": "热度 5"
+      },
+      {
+       "title": "黄仁勋结束 12 小时闭门质询、否认泄密，特朗普说没问题就让他回去工作，这场调查本质是在争什么？",
+       "url": "https://www.zhihu.com/question/2111444233164953561",
+       "summary": "美国众议院对英伟达首席执行官黄仁勋的质询历时近12小时后结束。 英伟达公司在其CEO黄仁勋国会闭门问询后发布声明称，公司将继续和新一届国会开展充分、建设性沟通，配合相关问询与监管审查。 美国多家媒体披露了他为…",
+       "time": "",
+       "hot": "热度 6"
+      },
+      {
+       "title": "西蒙斯走了、芒格走了、巴菲特也走了，这是否意味着一个投资时代的落幕？",
+       "url": "https://www.zhihu.com/question/2111375914898384865",
+       "summary": "△沃伦·巴菲特（资料图） 当地时间12月1日，据美国方面消息，伯克希尔·哈撒韦公司前董事长兼首席执行官沃伦·巴菲特去世，终年96岁。 巴菲特是全球最富有、最受尊敬的投资者之一，也是一位知名慈善家。他积累了约1600亿美元…",
+       "time": "",
+       "hot": "热度 7"
+      },
+      {
+       "title": "如何看待吴艳妮通过拉力学院考核，拿到拉力赛照跨界玩赛车？",
+       "url": "https://www.zhihu.com/question/2111356949317022796",
+       "summary": "吴艳妮去考了拉力赛照。有人觉得运动员就该专心训练，别分心；也有人觉得这是跳出标签，换个方式调节状态，跨栏和拉力骨子里都在跟速度较劲。大家怎么看运动员这种赛场之外的跨界尝试？",
+       "time": "",
+       "hot": "热度 8"
+      }
+     ],
+     "error": ""
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "total": 54,
+  "sources": 8,
+  "sections": 3
+ },
+ "errors": [
+  "百度热搜: HTTP 429",
+  "微博热搜: HTTP 429",
+  "每日 60 秒: HTTP 429"
+ ]
+}
