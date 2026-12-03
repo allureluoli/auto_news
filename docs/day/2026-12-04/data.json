@@ -1,0 +1,415 @@
+{
+ "date": "2026-12-04",
+ "weekday": "星期五",
+ "generated_at": "2026-12-04T06:01:29+08:00",
+ "brief": {
+  "date": "",
+  "tip": "",
+  "items": []
+ },
+ "sections": [
+  {
+   "cat": "科技资讯",
+   "en": "TECHNOLOGY",
+   "count": 25,
+   "sources": [
+    {
+     "name": "IT之家",
+     "count": 8,
+     "items": [
+      {
+       "title": "EA《钢铁侠》首支官方预告片发布：游戏官宣已 4 年，计划 2027 年上架",
+       "url": "https://www.ithome.com/1/036/673.htm",
+       "summary": "EA《钢铁侠》游戏今日凌晨释出首支正式预告。 本作计划 2027 年发售， 将登陆 PS5、Xbox Series X|S 和 PC 平台 。另外，2027 年 1 月 20 日，官方还将发布实机游玩视频，届…",
+       "time": "16:39",
+       "hot": ""
+      },
+      {
+       "title": "Epic 喜加一：《Strange Antiquities》游戏免费领，探索神秘文物揭开谜团",
+       "url": "https://www.ithome.com/1/036/671.htm",
+       "summary": "Epic 游戏商城本周免费赠送的游戏为《Strange Antiquities》，玩家现可前往 Epic 游戏商城领取。 IT之家附领取链接： 《Strange Antiquities》 《Strange A…",
+       "time": "16:00",
+       "hot": ""
+      },
+      {
+       "title": "英特尔发布 Arc Pro B65 Super 工作站显卡：32GB 显存，最高 2.75GHz",
+       "url": "https://www.ithome.com/1/036/669.htm",
+       "summary": "英特尔宣布推出全新 Arc Pro B65 Super 工作站显卡。该产品在保留标准版 Arc Pro B65 核心配置的基础上，提高了图形频率和功耗上限，以提供更高的图形及 AI 推理性能。 英特尔 Arc…",
+       "time": "15:56",
+       "hot": ""
+      },
+      {
+       "title": "绿联 NAS 私有云官宣接入华为鸿蒙生态，适配 HarmonyOS 6.1.1 (24) 及以上系统",
+       "url": "https://www.ithome.com/1/036/668.htm",
+       "summary": "UGREEN 绿联官方今日宣布， 绿联 NAS 私有云正式接入鸿蒙生态，移动端 & 电脑端均可搜索下载「绿联云」应用 ，适配 HarmonyOS NEXT 6.1.1 (24) 及以上系统。 绿联官方表示：…",
+       "time": "15:45",
+       "hot": ""
+      },
+      {
+       "title": "单次充电跑了 1002.98 公里，Lucid Gravity 纯电 SUV 刷新吉尼斯世界纪录",
+       "url": "https://www.ithome.com/1/036/665.htm",
+       "summary": "当地时间 1 日，Lucid 宣布旗下 Gravity Grand Touring 纯电 SUV 单次充电行驶 1002.98 公里，拿下了一项吉尼斯世界纪录 —— 单次充电行驶里程最长的电动 SUV 。 L…",
+       "time": "15:40",
+       "hot": ""
+      },
+      {
+       "title": "华为乾崑 11 月安全出行报告发布：辅助驾驶月活用户占比 94.5%，实时累计里程破 185 亿公里",
+       "url": "https://www.ithome.com/1/036/657.htm",
+       "summary": "华为智能汽车解决方案 BU 官方微博今日正式发布华为乾崑 11 月安全出行报告。 华为官方公布数据：华为乾崑智驾 ADS 辅助驾驶状态下，发生一次严重碰撞前的平均安全行驶里程， 是中国人驾平均值（推算）的 6…",
+       "time": "15:38",
+       "hot": ""
+      },
+      {
+       "title": "欧盟指控 Meta 未能有效打击诈骗广告，涉嫌违反《数字服务法》",
+       "url": "https://www.ithome.com/1/036/648.htm",
+       "summary": "欧盟指控 Meta 公司未能有效打击诈骗广告，导致 Facebook、Instagram 等平台的用户面临严重经济损失风险。 欧盟委员会认为，Meta 在保护用户免受诈骗侵害方面存在失职行…",
+       "time": "15:29",
+       "hot": ""
+      },
+      {
+       "title": "微信安卓版 8.0.81 最新官方内测版下载发布",
+       "url": "https://www.ithome.com/1/036/647.htm",
+       "summary": "微信安卓平台迎来了 8.0.81 测试版更新，本次更新安装包文件详细信息如下： 微信安卓内测版 8.0.81 (ARM64) 安装包 文件大小 282.42 MB 更新时间 2026-12-03 22:21…",
+       "time": "15:27",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "少数派",
+     "count": 6,
+     "items": [
+      {
+       "title": "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊",
+       "url": "https://sspai.com/post/119984",
+       "summary": "又到年末，一年一度的2026年AppStoreAwards年度应用大奖如期而至。今年，中国大陆地区的AppStore编辑从19款入围作品中选出了五款，四个app奖项分属iPhone、iPad、Mac和 ...",
+       "time": "22:05",
+       "hot": ""
+      },
+      {
+       "title": "新玩意 257｜少数派的编辑们最近买了啥？",
+       "url": "https://sspai.com/post/119988",
+       "summary": "编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」。我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。内容声明：《新玩意》栏目如含有 ...",
+       "time": "20:14",
+       "hot": ""
+      },
+      {
+       "title": "Oura Ring 5 体验：一枚替代不了手表的戒指",
+       "url": "https://sspai.com/post/119957",
+       "summary": "设备换了一代又一代，真正决定生活走向的，始终还是屏幕之外的我自己。",
+       "time": "12:01",
+       "hot": ""
+      },
+      {
+       "title": "派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等",
+       "url": "https://sspai.com/post/119930",
+       "summary": "OpenAI 推出 GPT-6.2 Cyber 网络安全模型、Wine 原生支持 Apple Silicon 等。",
+       "time": "07:35",
+       "hot": ""
+      },
+      {
+       "title": "一日一技｜在 Windows 11 上手动启用新版搜索和运行对话框",
+       "url": "https://sspai.com/post/119918",
+       "summary": "告新版运行对话框和新版搜索即将推送，但如果你不打算等……",
+       "time": "17:31",
+       "hot": ""
+      },
+      {
+       "title": "入门到精通：从今天开始成为感冒专家",
+       "url": "https://sspai.com/post/84574",
+       "summary": "感冒，这个看似微不足道的小病，似乎却成了人类和疾病斗争的缩影。",
+       "time": "14:55",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "Solidot",
+     "count": 6,
+     "items": [
+      {
+       "title": "水熊虫如何在无水条件下存活 30 年",
+       "url": "https://www.solidot.org/story?sid=86071",
+       "summary": "微生物水熊虫以在极端环境下生存的能力著称，它是已知唯一一种能在太空真空环境生存下来的动物。在缺水或极端温度下，水熊虫能进入被称为 tun 的状态——这是一种假死状态，新陈代谢停滞。在这种状态下，水熊虫能没有水生存数十年。为了解其生存策略，研…",
+       "time": "22:16",
+       "hot": ""
+      },
+      {
+       "title": "DARPA 测试轨道装配和制造",
+       "url": "https://www.solidot.org/story?sid=86070",
+       "summary": "上周末发射的 Northrop Grumman CRS-25 商业补给任务搭载了 DARPA 资助的一项化学实验，旨在验证在太空中制造材料的可行性。任务名称是 Novel Orbital and Moon Manufacturing, Ma…",
+       "time": "22:00",
+       "hot": ""
+      },
+      {
+       "title": "美国男性的睾酮水平过去十年略有上升",
+       "url": "https://www.solidot.org/story?sid=86069",
+       "summary": "根据最新研究，美国男性体内的睾酮水平过去十年略有上升。研究人员对逾 4400 名成年男性的数据分析后发现，2021-2023 年间 20 岁以上男性的平均总睾酮水平比 2011-2016 年间的水平高 7.4%。这一结果是在排除了年龄、BM…",
+       "time": "21:25",
+       "hot": ""
+      },
+      {
+       "title": "亚马逊与 Blue Origin 签订 120 次发射合同",
+       "url": "https://www.solidot.org/story?sid=86068",
+       "summary": "Jeff Bezos 的亚马逊与其私人火箭公司 Blue Origin 周四签订了 120 次发射合同，计划将逾 5000 颗亚马逊下一代宽带卫星送入轨道。发射计划将始于 2029 年，首先是使用现有的 New Glenn 7×2 火箭执行…",
+       "time": "21:09",
+       "hot": ""
+      },
+      {
+       "title": "中国游戏市场收入今年预计突破 3700 亿",
+       "url": "https://www.solidot.org/story?sid=86067",
+       "summary": "根据本周二公布的《游戏科技创新发展报告》今年中国游戏市场实际销售收入有望突破 3700 亿元，约为 2008 年的 20 倍。2025 年中国游戏市场实际销售收入 3507.89 亿元，同比增长 7.68%；今年上半年则达到 1884.5…",
+       "time": "18:06",
+       "hot": ""
+      },
+      {
+       "title": "Steam 11 月发行游戏逾半数使用生成式 AI",
+       "url": "https://www.solidot.org/story?sid=86066",
+       "summary": "Steam 平台在 2026 年 11 月共发布了 6,081 款新游戏，数量几乎三倍于 2025 年 11 月。其中披露使用生成式 AI 的游戏共有 3,374 款，占到了总数的 55.5%。由于 Steam 平台的 AI 披露是自愿性质…",
+       "time": "17:41",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "The Verge",
+     "count": 5,
+     "items": [
+      {
+       "title": "9 big moments from Jensen Huang’s hearing",
+       "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
+       "summary": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him o…",
+       "time": "05:54",
+       "hot": ""
+      },
+      {
+       "title": "Congress to Jensen: Seriously?",
+       "url": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
+       "summary": "In his first public hearing since his affair with a suspected Chinese spy came to light, Nvidia CEO Jensen Huang present…",
+       "time": "05:36",
+       "hot": ""
+      },
+      {
+       "title": "Twitch’s new CEO says gaming prepared him to become an executive",
+       "url": "https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming",
+       "summary": "Twitch announced today that its new CEO will be Stephen Gillett, who is currently the CEO of the health tech company Ver…",
+       "time": "05:33",
+       "hot": ""
+      },
+      {
+       "title": "Google’s easy-to-use mesh router is on sale for nearly a third of its usual price",
+       "url": "https://www.theverge.com/gadgets/1049855/google-nest-wifi-pro-mesh-router-cyber-week-deal-sale-2026",
+       "summary": "When it comes to home Wi-Fi, I’m firmly in the camp of “if it ain’t broke, don’t fix it,” but the Google Nest WiFi Pro m…",
+       "time": "05:28",
+       "hot": ""
+      },
+      {
+       "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+       "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate…",
+       "time": "04:22",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    }
+   ]
+  },
+  {
+   "cat": "技术社区",
+   "en": "DEVELOPERS",
+   "count": 13,
+   "sources": [
+    {
+     "name": "GitHub Trending",
+     "count": 8,
+     "items": [
+      {
+       "title": "elementalsouls/Claude-BugHunter",
+       "url": "https://github.com/elementalsouls/Claude-BugHunter",
+       "summary": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disc…",
+       "time": "",
+       "hot": "Python · +1,418 stars today"
+      },
+      {
+       "title": "obra/superpowers",
+       "url": "https://github.com/obra/superpowers",
+       "summary": "An agentic skills framework & software development methodology that works.",
+       "time": "",
+       "hot": "Shell · +906 stars today"
+      },
+      {
+       "title": "HKUDS/CLI-Anything",
+       "url": "https://github.com/HKUDS/CLI-Anything",
+       "summary": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+       "time": "",
+       "hot": "Python · +588 stars today"
+      },
+      {
+       "title": "jingyaogong/minimind",
+       "url": "https://github.com/jingyaogong/minimind",
+       "summary": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+       "time": "",
+       "hot": "Python · +512 stars today"
+      },
+      {
+       "title": "cursor/plugins",
+       "url": "https://github.com/cursor/plugins",
+       "summary": "Cursor plugin specification and official plugins",
+       "time": "",
+       "hot": "TypeScript · +287 stars today"
+      },
+      {
+       "title": "firecrawl/firecrawl",
+       "url": "https://github.com/firecrawl/firecrawl",
+       "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and…",
+       "time": "",
+       "hot": "TypeScript · +969 stars today"
+      },
+      {
+       "title": "nginx/nginx",
+       "url": "https://github.com/nginx/nginx",
+       "summary": "The official NGINX Open Source repository.",
+       "time": "",
+       "hot": "C · +119 stars today"
+      },
+      {
+       "title": "openvinotoolkit/openvino",
+       "url": "https://github.com/openvinotoolkit/openvino",
+       "summary": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+       "time": "",
+       "hot": "C++ · +128 stars today"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "InfoQ 中文",
+     "count": 5,
+     "items": [
+      {
+       "title": "多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进",
+       "url": "https://www.infoq.cn/article/h6bhTudo7gSSKDCXsqzA?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "21:47",
+       "hot": ""
+      },
+      {
+       "title": "企业 AI 的下一场硬仗，在数据层",
+       "url": "https://www.infoq.cn/article/48uOux7Pw8YGiXpbBMMl?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "21:42",
+       "hot": ""
+      },
+      {
+       "title": "Agent 能不能真正用到机器人上？杭擎智能探索总结",
+       "url": "https://www.infoq.cn/article/gR8h8g0pDgycSMZLE4MJ?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "18:34",
+       "hot": ""
+      },
+      {
+       "title": "亚马逊云科技扩展基于 Arm 平台的 Graviton5 产品组合，推出全新高频版本",
+       "url": "https://www.infoq.cn/article/9hPjYkxhAahXSootYgil?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "17:16",
+       "hot": ""
+      },
+      {
+       "title": "框架的灵活性：利用受控工具编排构建 MCP 服务器",
+       "url": "https://www.infoq.cn/article/YBiVbbKDeakkZug3Fyts?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "16:58",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    }
+   ]
+  },
+  {
+   "cat": "热点",
+   "en": "TRENDING",
+   "count": 8,
+   "sources": [
+    {
+     "name": "知乎热榜",
+     "count": 8,
+     "items": [
+      {
+       "title": "巴菲特身家千亿却几十年住在奥马哈的老房子里，他为什么对消费毫无兴趣？",
+       "url": "https://www.zhihu.com/question/2111377648815548354",
+       "summary": "伯克希尔·哈撒韦公司发表声明称，沃伦·巴菲特于当地时间 12 月 1 日（周二）去世，享年 96 岁，声明没有说明死因。 信息来源：CNBC：Warren Buffett has diedBloomberg：Reflec…",
+       "time": "",
+       "hot": "热度 1"
+      },
+      {
+       "title": "如何评价Minimax 发布的模型 M4？",
+       "url": "https://www.zhihu.com/question/2111840738552047329",
+       "summary": "MiniMax M4，一个拥有 2.74 万亿参数、单 Token 激活 660 亿参数、支持百万 Token 上下文的原生多模态模型，也是我们迄今训练过的最智能的模型。在大部分我们能观测的任务上，包括编程、专业知识、R…",
+       "time": "",
+       "hot": "热度 2"
+      },
+      {
+       "title": "宇宙里有没有可能存在既不自转也不公转的星球？",
+       "url": "https://www.zhihu.com/question/2111149249610175133",
+       "summary": "",
+       "time": "",
+       "hot": "热度 3"
+      },
+      {
+       "title": "为什么这次蓝营输的特别惨？",
+       "url": "https://www.zhihu.com/question/2110393262230061089",
+       "summary": "去年大罢免结束之后，包括今年上半年我一直以为蓝营能够大胜一场，狠狠教训一下青鸟，甚至我都以为可能绿营只能拿下台南、嘉义，这次选举结果属实让我没想到，连新竹县这种全台本岛最蓝的地方（也有人说是花莲和台东，总之就是很蓝）都拱…",
+       "time": "",
+       "hot": "热度 4"
+      },
+      {
+       "title": "长期早睡是一种怎样的体验？",
+       "url": "https://www.zhihu.com/question/32260203",
+       "summary": "即将成为大二狗一枚 不想每晚都抱着手机越刷越孤独 深知早睡早起是迈入良性循环的第一步 可就是勇气不足 希望广大网友们能给我点力量和“诱惑” 顺便挽救无数大学学子们不忘初心 不胜感激 话说这是我这个小透明第一次发表问题噻(…",
+       "time": "",
+       "hot": "热度 5"
+      },
+      {
+       "title": "存在「唱功好，但难听」的人吗？",
+       "url": "https://www.zhihu.com/question/2101721417427563447",
+       "summary": "我们都知道存在“好听的无唱功大白嗓”，那与之相反的【唱功好，但难听】的人存在吗？ 注意：不是唱功好而刻意唱坏…是唱功优秀且展现出了个人演唱最佳状态，但依然难听。 甚至还不如路人，努力之后依然不如路人。",
+       "time": "",
+       "hot": "热度 6"
+      },
+      {
+       "title": "RTX5070Ti 跌破万元大关，这个价位是否值得入手？",
+       "url": "https://www.zhihu.com/question/2111252385414882359",
+       "summary": "rtx5070ti跌破万元大关",
+       "time": "",
+       "hot": "热度 7"
+      },
+      {
+       "title": "AI打破了教授的知识垄断，让大学教授丧失了大部分价值，大学教授这个职业会不会没落？",
+       "url": "https://www.zhihu.com/question/2072279665423673173",
+       "summary": "",
+       "time": "",
+       "hot": "热度 8"
+      }
+     ],
+     "error": ""
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "total": 46,
+  "sources": 7,
+  "sections": 3
+ },
+ "errors": [
+  "Hacker News: HTTPSConnectionPool(host='hn.algolia.com', port=443): Read timed out. (read timeout=12)",
+  "百度热搜: HTTP 429",
+  "微博热搜: HTTP 429",
+  "每日 60 秒: HTTP 429"
+ ]
+}
