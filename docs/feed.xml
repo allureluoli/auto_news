@@ -5,7 +5,14 @@
   <link>https://allureluoli.github.io/auto_news/</link>
   <description>每天 7 点自动汇总的科技、技术与热榜速览</description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0800</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0800</lastBuildDate>
+  <item>
+    <title>12.05 新闻早报</title>
+    <link>https://allureluoli.github.io/auto_news/day/2026-12-05/</link>
+    <guid isPermaLink="true">https://allureluoli.github.io/auto_news/day/2026-12-05/</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0800</pubDate>
+    <description>68 条 · 11 月中国物流业景气指数为 50.9%，较上月有小幅回落，但已连续 7 个月保持扩张</description>
+  </item>
   <item>
     <title>12.04 新闻早报</title>
     <link>https://allureluoli.github.io/auto_news/day/2026-12-04/</link>
@@ -207,13 +214,6 @@
     <link>https://allureluoli.github.io/auto_news/day/2026-11-05/</link>
     <guid isPermaLink="true">https://allureluoli.github.io/auto_news/day/2026-11-05/</guid>
     <pubDate>Thu, 05 Nov 2026 00:00:00 +0800</pubDate>
-    <description>68 条 · </description>
-  </item>
-  <item>
-    <title>11.04 新闻早报</title>
-    <link>https://allureluoli.github.io/auto_news/day/2026-11-04/</link>
-    <guid isPermaLink="true">https://allureluoli.github.io/auto_news/day/2026-11-04/</guid>
-    <pubDate>Wed, 04 Nov 2026 00:00:00 +0800</pubDate>
     <description>68 条 · </description>
   </item>
 </channel>
