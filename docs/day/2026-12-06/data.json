@@ -1,0 +1,601 @@
+{
+ "date": "2026-12-06",
+ "weekday": "星期日",
+ "generated_at": "2026-12-06T11:44:45+08:00",
+ "brief": {
+  "date": "2026-12-06",
+  "tip": "别怕跨出舒适区的忐忑，敢于尝试新的可能，才会看见不一样的风景",
+  "items": [
+   "11 月中国仓储指数为 51.4%，较上月回升 1.6 个百分点，时隔三个月重回扩张区间",
+   "11 月中国大宗商品价格指数为 131.9 点，同比上涨 15.5%",
+   "多家银行宣布：下调存款利率，调整覆盖短、中、长期多个期限",
+   "浙江：推行小学每周一天 “无作业日”，初中每周一天 “半小时作业日”，探索落实 “作业熔断” 机制",
+   "《我不是药神》原型明年 1 月停药，从曾经一年吃掉一套房，到现在每月最低只要 100 多块钱",
+   "世界最快高铁列车 CR450 动车组完成设计定型，标志着我国率先构建起时速 400 公里高速列车技术体系",
+   "天问二号探测器对小行星 2016HO3 实施首次采样，成功获取到小行星样品",
+   "张雪机车新工厂正式动工：达产后预计年产摩托车 50 万辆、年产值突破百亿元",
+   "“南天门计划：” 新机型 “寒光” 乙型概念战机模型，首次亮相中国航展",
+   "证监会拟立处罚新规：严打内幕交易、“老鼠仓”",
+   "比特币跌破 4.2 万美元，年内累计跌超 52%，近 24 小时超 59 万人爆仓",
+   "瑞银：全球亿万富豪财富创历史新高，一年增长近 25%，亚太地区亿万富豪人数最多",
+   "巴西总统宣布巴西将不再遵守南方共同市场规则，指责阿根廷、乌拉圭私自与外部国家达成协议",
+   "美国发布 73 页肯尼迪遇刺重磅报告：CIA 在案发前已监控了枪手 4 年",
+   "法、英等约 40 国达成共识，将加强对俄 “影子舰队” 船只拦截力度，以提高俄运营成本"
+  ]
+ },
+ "sections": [
+  {
+   "cat": "科技资讯",
+   "en": "TECHNOLOGY",
+   "count": 25,
+   "sources": [
+    {
+     "name": "IT之家",
+     "count": 8,
+     "items": [
+      {
+       "title": "暖心：贝塞斯达让患癌玩家提前体验《上古卷轴 6：哨兵》",
+       "url": "https://www.ithome.com/1/037/618.htm",
+       "summary": "近期有爆料称，《上古卷轴 6：哨兵》（The Elder Scrolls 6: Sentinel）的发售时间可能推迟到 2029 年。不过游戏现在已经有可游玩版本，这让贝塞斯达（Bethesda）得以完成了一…",
+       "time": "03:39",
+       "hot": ""
+      },
+      {
+       "title": "盖世小鸡 X5 Lite 拉伸手柄 XBOX 25 周年纪念版国行上市：绿透外观，249 元",
+       "url": "https://www.ithome.com/1/037/617.htm",
+       "summary": "盖世小鸡 (GameSir) 现已在国行市场销售 X5 Lite for XBOX 25 周年纪念版。这一拉伸式手柄控制器采用 XBOX 经典绿透外观设计，获得苹果 MFi 认证， 到手价 249 元 。 X…",
+       "time": "03:37",
+       "hot": ""
+      },
+      {
+       "title": "张雪机车 ZX450RALLY 竞技版 + MX450 竞技版摩托车发售：厂队同款战车，3.48 万元起",
+       "url": "https://www.ithome.com/1/037/616.htm",
+       "summary": "张雪机车今日发布了两款摩托车新品 —— ZX450RALLY 竞技版和 MX450 竞技版，宣传语为“不能上牌，能上强度”， 是 W2RC、MXGP 张雪机车厂队同款战车 。 ZX450RALLY 竞技版定价…",
+       "time": "03:26",
+       "hot": ""
+      },
+      {
+       "title": "字节跳动朱文佳：未来国产卡可能会为大规模 AI 训练提供关键支撑",
+       "url": "https://www.ithome.com/1/037/614.htm",
+       "summary": "2026 字节跳动奖学金颁奖典礼于 12 月 3 日在北京举行 ，字节跳动大模型后训练相关负责人朱文佳在现场做了分享。 朱文佳坦言，在这一次的 AI 浪潮中，“ 我们目前没跑在最前面 ”。“客观来讲，我们和…",
+       "time": "03:03",
+       "hot": ""
+      },
+      {
+       "title": "凯迪拉克：已对“虚假召回”诈骗行为取证，将追责",
+       "url": "https://www.ithome.com/1/037/613.htm",
+       "summary": "今日凯迪拉克官方微信公众号发布声明称，近日有不法分子冒用“上汽通用”“凯迪拉克”等看似官方的名义，向凯迪拉克车主发送虚假短信，谎称车辆涉及召回，“以逾期召回将取消质保服务”等理由相要挟，将不明链接谎称为上汽通…",
+       "time": "03:01",
+       "hot": ""
+      },
+      {
+       "title": "梅赛德斯-奔驰与工会达成初步协议：保留德国所有工厂，员工同意延长工时",
+       "url": "https://www.ithome.com/1/037/612.htm",
+       "summary": "当地时间 12 月 6 日，梅赛德斯-奔驰集团股份公司和工会代表达成初步协议，将保留德国所有工厂并投入数十亿欧元升级；作为交换，员工不再维持 35 小时工作制且不会因此获得额外薪资，这场围绕本土工厂前景的漫长…",
+       "time": "02:53",
+       "hot": ""
+      },
+      {
+       "title": "首销期结束：字节 PICO Space Pro 头显今日按照零售价开启预售，售 15999 元起",
+       "url": "https://www.ithome.com/1/037/611.htm",
+       "summary": "字节旗下 XR 品牌 PICO 今日宣布，PICO Space Pro 头显首销期已结束，将于今日（12 月 6 日）上午 11:00 按照零售价 15999 元（256GB）/17499 元（512GB）开…",
+       "time": "02:33",
+       "hot": ""
+      },
+      {
+       "title": "用时 45 小时，《GTA 6》玩家完成首个无击杀通关",
+       "url": "https://www.ithome.com/1/037/609.htm",
+       "summary": "在《GTA 6》里全程不击杀任何人通关，很多人都说这根本做不到。但游戏发售不到两周，一名玩家就完成了这项看似不可能的挑战，成为了首个完成《GTA 6》无杀戮通关流程的玩家。 该玩家是加布里埃尔 · 哈里（Ga…",
+       "time": "02:21",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "少数派",
+     "count": 6,
+     "items": [
+      {
+       "title": "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证",
+       "url": "https://sspai.com/prime/story/inside-release-notes-261205",
+       "summary": "[......] 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。",
+       "time": "17:01",
+       "hot": ""
+      },
+      {
+       "title": "浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款",
+       "url": "https://sspai.com/post/120053",
+       "summary": "我们又为你搜集了 7 款值得一试的浏览器扩展，其中既有派友自荐和社区分享的小工具，也有最近冒头的新面孔。",
+       "time": "15:57",
+       "hot": ""
+      },
+      {
+       "title": "本周看什么 | 最近值得一看的 9 部作品",
+       "url": "https://sspai.com/post/120038",
+       "summary": "☕️TL;DR近期佳作推荐：[电影]辩护倒数、[法剧]保罗、[动画]愚者之夜、[电影]每时每刻、[纪录片]泰森、[纪录片]马修·派瑞：老友最后的传记、🔦[纪录片]守护解放西·传承季、[真人秀]只是异性 ...",
+       "time": "18:39",
+       "hot": ""
+      },
+      {
+       "title": "怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本",
+       "url": "https://sspai.com/post/119145",
+       "summary": "为什么绝大部分人，包括我对于惠普早期的笔记本印象几乎都是 Evo、NX、NC 呢？惠普自家的 OmniBook 系列在「千禧年」之后哪去了？",
+       "time": "14:48",
+       "hot": ""
+      },
+      {
+       "title": "为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器",
+       "url": "https://sspai.com/post/119956",
+       "summary": "为什么阅读总是输给短视频我曾经多次在刷短视频刷到疲倦时问自己，如果今天拿一本书来读，哪怕只读一页，会怎么样。我也不止一次在社交媒体上刷到这样的帖子：一边沉迷短视频，一边又反思自己为什么不能少刷一点。短 ...",
+       "time": "11:06",
+       "hot": ""
+      },
+      {
+       "title": "派早报：微信适配液态玻璃和 iPhone Duo 等",
+       "url": "https://sspai.com/post/119998",
+       "summary": "Apple 公布 2026 年度应用榜单，OpenAI 的近期动态等。",
+       "time": "08:30",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "Solidot",
+     "count": 6,
+     "items": [
+      {
+       "title": "比特币币值跌至 4.1 万美元左右",
+       "url": "https://www.solidot.org/story?sid=86088",
+       "summary": "因最近几天与椭圆曲线加密标准相关的传言，基于椭圆曲线等加密技术的加密货币比特币的币值出现了巨幅震荡。虽然没有发生加密货币资产被盗或交易所出现问题，比特币币值跌至了 4.1 万美元左右，24 小时内有 36.2 亿美元的头寸被清算。投资者将世…",
+       "time": "22:02",
+       "hot": ""
+      },
+      {
+       "title": "天问二号完成首次小行星采样",
+       "url": "https://www.solidot.org/story?sid=86087",
+       "summary": "国家航天局报告，天问二号探测器于 2026 年 12 月 5 日对小行星 2016HO3 实施首次采样，成功获取到小行星样品。当天 07 时 30 分，探测器在距离小行星 30 米高度，通过自主导航与控制完成与小行星转动速度、姿态匹配和采样…",
+       "time": "21:30",
+       "hot": ""
+      },
+      {
+       "title": "加州居民有权要求与大公司的真人客服对话",
+       "url": "https://www.solidot.org/story?sid=86086",
+       "summary": "根据名为《The Right to Human Customer Service Act》的法律，从 2027 年 1 月 1 日起，加州居民将有权要求与真人客服进行通话。企业必须在用户提出与人工客服对话请求后的 15 分钟内给予响应，或者…",
+       "time": "21:13",
+       "hot": ""
+      },
+      {
+       "title": "椭圆曲线加密标准 ECC P-256 确认存在弱点",
+       "url": "https://www.solidot.org/story?sid=86085",
+       "summary": "知名加密技术和隐私专家 Bruce Schneier 称他从可靠来源确认，椭圆曲线加密标准 ECC P-256 存在弱点。所谓存在弱点即其安全性低于预期，比预计的更容易破解。Google Chrome 已经宣布从 2027 年 3 月 15…",
+       "time": "20:52",
+       "hot": ""
+      },
+      {
+       "title": "Meta 允许美国青少年退出 Instagram 算法推荐信息流",
+       "url": "https://www.solidot.org/story?sid=86084",
+       "summary": "作为 Meta 与美国各州总检察长就青少年安全问题达成的和解协议的一部分，美国大多数州 13-17 岁 Instagram 用户可以选择退出算法推荐内容，他们可将默认的主页（Home）和 Reels 信息流设置为仅显示所关注账号发布的内容，…",
+       "time": "19:21",
+       "hot": ""
+      },
+      {
+       "title": "Bernie Sanders 呼吁对亿万富翁征税",
+       "url": "https://www.solidot.org/story?sid=86083",
+       "summary": "美国参议员 Bernie Sanders 认为当今世界最大的问题是极少数人掌握着惊人的财富和权力，呼吁对亿万富翁征税。1987 年最富有 0.0001% 群体所拥有的财富，相当于全球 GDP 的 3%。这 3000 个家庭的财富之后增长至全…",
+       "time": "01:06",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "The Verge",
+     "count": 5,
+     "items": [
+      {
+       "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+       "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologiz…",
+       "time": "06:49",
+       "hot": ""
+      },
+      {
+       "title": "Yo, one of the most pointless apps ever, is back",
+       "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+       "summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allo…",
+       "time": "04:55",
+       "hot": ""
+      },
+      {
+       "title": "Fortnite launches its ‘next era’ with a new way to play",
+       "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+       "summary": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major cha…",
+       "time": "04:33",
+       "hot": ""
+      },
+      {
+       "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+       "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography tha…",
+       "time": "03:52",
+       "hot": ""
+      },
+      {
+       "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
+       "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
+       "summary": "Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation th…",
+       "time": "02:00",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    }
+   ]
+  },
+  {
+   "cat": "技术社区",
+   "en": "DEVELOPERS",
+   "count": 21,
+   "sources": [
+    {
+     "name": "Hacker News",
+     "count": 8,
+     "items": [
+      {
+       "title": "Your Attention Costs $100k",
+       "url": "https://tornikeo.com/your-attention-costs-100k/",
+       "summary": "",
+       "time": "18:41",
+       "hot": "1077 分 · 455 评论"
+      },
+      {
+       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+       "summary": "https://openai.com/index/joint-statement-recent-advances-cry...",
+       "time": "01:22",
+       "hot": "960 分 · 688 评论"
+      },
+      {
+       "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+       "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+       "summary": "https://www.undeadly.org/cgi?action=article;sid=202612051219... https://web.archive.org/web/20261205154533/htt…",
+       "time": "20:51",
+       "hot": "574 分 · 292 评论"
+      },
+      {
+       "title": "Mistral Vibe: The coding agent for chonky codebases",
+       "url": "https://mistral.ai/products/vibe/",
+       "summary": "",
+       "time": "23:38",
+       "hot": "345 分 · 121 评论"
+      },
+      {
+       "title": "RSS Still Works",
+       "url": "https://toolbox.rss.here.now/",
+       "summary": "",
+       "time": "05:37",
+       "hot": "271 分 · 92 评论"
+      },
+      {
+       "title": "Why not rewrite ESLint in Rust?",
+       "url": "https://github.com/eslint/eslint/discussions/21626",
+       "summary": "",
+       "time": "21:19",
+       "hot": "245 分 · 221 评论"
+      },
+      {
+       "title": "Owls in Towels",
+       "url": "https://owlsintowels.org/",
+       "summary": "",
+       "time": "22:55",
+       "hot": "244 分 · 27 评论"
+      },
+      {
+       "title": "Yes, P-256 is probably cooked",
+       "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+       "summary": "",
+       "time": "01:37",
+       "hot": "243 分 · 129 评论"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "GitHub Trending",
+     "count": 8,
+     "items": [
+      {
+       "title": "Infisical/infisical",
+       "url": "https://github.com/Infisical/infisical",
+       "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+       "time": "",
+       "hot": "TypeScript · +499 stars today"
+      },
+      {
+       "title": "jundot/omlx",
+       "url": "https://github.com/jundot/omlx",
+       "summary": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu ba…",
+       "time": "",
+       "hot": "Python · +81 stars today"
+      },
+      {
+       "title": "unslothai/unsloth",
+       "url": "https://github.com/unslothai/unsloth",
+       "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gem…",
+       "time": "",
+       "hot": "Python · +181 stars today"
+      },
+      {
+       "title": "mattpocock/skills",
+       "url": "https://github.com/mattpocock/skills",
+       "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+       "time": "",
+       "hot": "Shell · +1,125 stars today"
+      },
+      {
+       "title": "bitcoin/bitcoin",
+       "url": "https://github.com/bitcoin/bitcoin",
+       "summary": "Bitcoin Core integration/staging tree",
+       "time": "",
+       "hot": "C++ · +307 stars today"
+      },
+      {
+       "title": "Niko1221/Strata",
+       "url": "https://github.com/Niko1221/Strata",
+       "summary": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine s…",
+       "time": "",
+       "hot": "C++ · +804 stars today"
+      },
+      {
+       "title": "ggml-org/llama.cpp",
+       "url": "https://github.com/ggml-org/llama.cpp",
+       "summary": "LLM inference in C/C++",
+       "time": "",
+       "hot": "C++ · +173 stars today"
+      },
+      {
+       "title": "cursor/plugins",
+       "url": "https://github.com/cursor/plugins",
+       "summary": "Cursor plugin specification and official plugins",
+       "time": "",
+       "hot": "TypeScript · +274 stars today"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "InfoQ 中文",
+     "count": 5,
+     "items": [
+      {
+       "title": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人",
+       "url": "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "11:00",
+       "hot": ""
+      },
+      {
+       "title": "Vercel 推出实验性看板，实现人类与代码智能体协同任务调度",
+       "url": "https://www.infoq.cn/article/XmvfSmNkTp214EKmZA4g?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "10:00",
+       "hot": ""
+      },
+      {
+       "title": "大模型后训练：AReno 训推一体架构设计｜AICon北京",
+       "url": "https://www.infoq.cn/article/P3Ua2QtTMwhiszcaGAva?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "10:00",
+       "hot": ""
+      },
+      {
+       "title": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
+       "url": "https://www.infoq.cn/article/voNoklSOkqSvGuFmYDQq?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "11:09",
+       "hot": ""
+      },
+      {
+       "title": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
+       "url": "https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "11:00",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    }
+   ]
+  },
+  {
+   "cat": "热点",
+   "en": "TRENDING",
+   "count": 22,
+   "sources": [
+    {
+     "name": "知乎热榜",
+     "count": 8,
+     "items": [
+      {
+       "title": "南京「零元面馆」殷巷店暂停营业，从免费到经营模式调整，停业是其必然结局吗？这类公益面馆落地有哪些难点？",
+       "url": "https://www.zhihu.com/question/2111909321026151920",
+       "summary": "新京报讯（记者秦冰 实习生冯浩倪）近日，位于南京市江宁区秣陵街道的“零元面馆”殷巷店已暂停营业。12月4日，新京报记者从秣陵街道办获悉，“暂停营业”系商家自主作出的经营决策，街道并未要求其暂停营业，目前恢复营业时间待定。…",
+       "time": "",
+       "hot": "热度 1"
+      },
+      {
+       "title": "手机天气预报显示12月多地出现31℃反常高温，是真的吗？这一气候信号背后有哪些值得警惕的风险？",
+       "url": "https://www.zhihu.com/question/2111675083508937299",
+       "summary": "不少网友今天被手机上显示的天气预报直接惊呆了，今天“初冬”，明天“小阳春”，下周直接“入夏”？ 网友纷纷表示：“周日直冲31℃”“12月和30℃这俩数字还能放一起吗？”“我在南半球还是在北半球？”“要入夏了”“在冬天里过…",
+       "time": "",
+       "hot": "热度 2"
+      },
+      {
+       "title": "新一代智能化枪械亮相珠海航展，实现自动锁敌、自动击发、自动毁伤，实战价值有多大？",
+       "url": "https://www.zhihu.com/question/2111981991000274495",
+       "summary": "IT之家 12 月 3 日消息，第 16 届中国航展 12 月 7 日至 13 日举办。据央视军事报道，我国自主研发的新一代智能化枪械亮相航展。 据介绍，只要在视窗之内，它就会自动捕捉目标、识别目标，然后自动锁定，不需要…",
+       "time": "",
+       "hot": "热度 3"
+      },
+      {
+       "title": "沈阳最帅保洁大叔入职家乡景区，仍选择保洁工作，如何看待他的选择？",
+       "url": "https://www.zhihu.com/question/2112665017787213643",
+       "summary": "极目新闻记者 陈洋洋 12月5日下午，沈阳“最帅保洁大叔”陈景福通过个人账号宣布，辞去保洁工作后，自己已经入职“小市一庄”景区。 陈景福直播时的截图 陈景福表示，这是一个重要的决定，因为自己还挺喜欢保洁的工作，这回找的活…",
+       "time": "",
+       "hot": "热度 4"
+      },
+      {
+       "title": "槟榔破坏口腔黏膜，康复新液修复口腔黏膜，那为啥这么多年过去槟榔公司还没推出康复新液版槟榔？",
+       "url": "https://www.zhihu.com/question/2111883353607763358",
+       "summary": "是因为康复新液是蟑螂味道的吗？ 或者换个问法：我一边吃槟榔一边喝康复新液有用吗？",
+       "time": "",
+       "hot": "热度 5"
+      },
+      {
+       "title": "刘冲带着Vogue时尚编辑精心搭配的优衣库系列，为什么会被说土？",
+       "url": "https://www.zhihu.com/question/2111968947083948444",
+       "summary": "刘冲带VOGUE编辑们去优衣库搭配衣服。时尚编辑们的冬季叠穿，为什么会被群嘲？是真的土还是大家已经对所谓的时尚编辑去魅了？普通人可以抄他们的思路吗？",
+       "time": "",
+       "hot": "热度 6"
+      },
+      {
+       "title": "鸿蒙智行五界11月交付38343台，哪些车型是交付主力军？环比增长14.3%同比下降53%如何解读？",
+       "url": "https://www.zhihu.com/question/2111131498166183406",
+       "summary": "鸿蒙智行2026年11月交付量同比下降53.16%；其同年10月交付量为33537辆，11月销量则环比增长14.33%，这组数据为准确数据。鸿蒙智行11月销量确认：本月共交付38343辆_车家号_发现车生活_汽车之家 1…",
+       "time": "",
+       "hot": "热度 7"
+      },
+      {
+       "title": "《家有儿女》主角一家的生活水平在中国社会算什么水平？",
+       "url": "https://www.zhihu.com/question/4298531159",
+       "summary": "",
+       "time": "",
+       "hot": "热度 8"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "百度热搜",
+     "count": 8,
+     "items": [
+      {
+       "title": "“婆婆妈妈公司”火了",
+       "url": "https://www.baidu.com/s?wd=%E2%80%9C%E5%A9%86%E5%A9%86%E5%A6%88%E5%A6%88%E5%85%AC%E5%8F%B8%E2%80%9D%E7%81%AB%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "因社区老旧且缺经费，象山社区于2025年起运营“社区公司”，提供保洁维修等有偿及无偿服务，被街坊称为“婆婆妈妈公司”。该公司通过居民人才库及外部平台提供低价服务，所得服务费用于社区公益，解决了公共设施维修难题。广东省委社会工作部表示将支持其…",
+       "time": "",
+       "hot": "780.81w"
+      },
+      {
+       "title": "华裔男子被殴打致死 美国华人愤怒了",
+       "url": "https://www.baidu.com/s?wd=%E5%8D%8E%E8%A3%94%E7%94%B7%E5%AD%90%E8%A2%AB%E6%AE%B4%E6%89%93%E8%87%B4%E6%AD%BB+%E7%BE%8E%E5%9B%BD%E5%8D%8E%E4%BA%BA%E6%84%A4%E6%80%92%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "成千上万美国华人在纽约举行抗议，为遭3名少年殴打致死的华裔厨师梁杰财呐喊。据悉，凶手或因未成年逃脱重罚、家属颠倒黑白及美公职人员冷漠，令华人出离愤怒。此前，梁杰财于11月25日晚在纽约地铁遭挑衅殴打，12月4日伤重不治。",
+       "time": "",
+       "hot": "771.35w"
+      },
+      {
+       "title": "持续提升！“数”看中国经济活力",
+       "url": "https://www.baidu.com/s?wd=%E6%8C%81%E7%BB%AD%E6%8F%90%E5%8D%87%EF%BC%81%E2%80%9C%E6%95%B0%E2%80%9D%E7%9C%8B%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E6%B4%BB%E5%8A%9B&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "本周，多领域发布最新数据。服务贸易稳步增长，新兴产业提速，物流业务量持续扩张，开放通道活力迸发。一组数据，尽显中国经济韧性与新动能。",
+       "time": "",
+       "hot": "761.9w"
+      },
+      {
+       "title": "阿勒泰鹅毛大雪竟然是地里长的",
+       "url": "https://www.baidu.com/s?wd=%E9%98%BF%E5%8B%92%E6%B3%B0%E9%B9%85%E6%AF%9B%E5%A4%A7%E9%9B%AA%E7%AB%9F%E7%84%B6%E6%98%AF%E5%9C%B0%E9%87%8C%E9%95%BF%E7%9A%84&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "近日，新疆阿勒泰降雪后，积雪表面“长”出密密麻麻的羽毛状冰晶，形似鹅毛火爆全网。专家称，这并非天上飘落的雪花，而是空气中的水蒸气在已有积雪表面直接变成冰晶长出的，其形态与冰雪物理学中的“雪面霜”高度吻合。",
+       "time": "",
+       "hot": "752.03w"
+      },
+      {
+       "title": "集体协商“谈”涨薪 全国总工会通报",
+       "url": "https://www.baidu.com/s?wd=%E9%9B%86%E4%BD%93%E5%8D%8F%E5%95%86%E2%80%9C%E8%B0%88%E2%80%9D%E6%B6%A8%E8%96%AA+%E5%85%A8%E5%9B%BD%E6%80%BB%E5%B7%A5%E4%BC%9A%E9%80%9A%E6%8A%A5&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "近日，在各地工会组织下，外卖员、快递员等劳动者正通过集体协商形式谈涨薪，推动产生新规则。全国总工会通报，四大行业18家重点平台企业已全部完成劳动规则和算法协商并签订协议，覆盖超2500万新就业形态劳动者。",
+       "time": "",
+       "hot": "742.54w"
+      },
+      {
+       "title": "《情深深雨濛濛》梦萍扮演者近况",
+       "url": "https://www.baidu.com/s?wd=%E3%80%8A%E6%83%85%E6%B7%B1%E6%B7%B1%E9%9B%A8%E6%BF%9B%E6%BF%9B%E3%80%8B%E6%A2%A6%E8%90%8D%E6%89%AE%E6%BC%94%E8%80%85%E8%BF%91%E5%86%B5&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "曾在《情深深雨濛濛》中出演“梦萍”的乐珈彤更新社媒发布游玩视频，其49岁“冻龄”状态引发热议。她于2005年与加拿大籍华人朱锐在香港注册结婚，婚后育有两子。",
+       "time": "",
+       "hot": "732.87w"
+      },
+      {
+       "title": "中国航展首公开无人机饱和攻击",
+       "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95%E9%A6%96%E5%85%AC%E5%BC%80%E6%97%A0%E4%BA%BA%E6%9C%BA%E9%A5%B1%E5%92%8C%E6%94%BB%E5%87%BB&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "在即将开幕的中国航展中国电子展台上，1100架无人机饱和攻击演示首次公开。通过三个无人机群对敌方目标实施1100架无人机饱和式攻击，以确保对目标杀伤。同时还公开了反无人机场景。",
+       "time": "",
+       "hot": "723.48w"
+      },
+      {
+       "title": "“橘子”写成“桔子”算不算错",
+       "url": "https://www.baidu.com/s?wd=%E2%80%9C%E6%A9%98%E5%AD%90%E2%80%9D%E5%86%99%E6%88%90%E2%80%9C%E6%A1%94%E5%AD%90%E2%80%9D%E7%AE%97%E4%B8%8D%E7%AE%97%E9%94%99&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "近日，《语言文字报》原主编杜永道解答读者疑问指出：橘（jú）与桔（jié）本义不同，桔并非橘的简化字，而是民间流行俗字。日常书写多受“桔”字笔画少影响，但正式文件宜用规范写法“橘子”。",
+       "time": "",
+       "hot": "714.18w"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "微博热搜",
+     "count": 6,
+     "items": [
+      {
+       "title": "省考",
+       "url": "https://s.weibo.com/weibo?q=%E7%9C%81%E8%80%83",
+       "summary": "",
+       "time": "",
+       "hot": "118.5w"
+      },
+      {
+       "title": "山东省考",
+       "url": "https://s.weibo.com/weibo?q=%E5%B1%B1%E4%B8%9C%E7%9C%81%E8%80%83",
+       "summary": "",
+       "time": "",
+       "hot": "87.0w"
+      },
+      {
+       "title": "中国深空探测新突破",
+       "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E6%B7%B1%E7%A9%BA%E6%8E%A2%E6%B5%8B%E6%96%B0%E7%AA%81%E7%A0%B4",
+       "summary": "",
+       "time": "",
+       "hot": "67.9w"
+      },
+      {
+       "title": "张凌赫跑过去和田曦薇合影",
+       "url": "https://s.weibo.com/weibo?q=%E5%BC%A0%E5%87%8C%E8%B5%AB%E8%B7%91%E8%BF%87%E5%8E%BB%E5%92%8C%E7%94%B0%E6%9B%A6%E8%96%87%E5%90%88%E5%BD%B1",
+       "summary": "",
+       "time": "",
+       "hot": "66.9w"
+      },
+      {
+       "title": "马航MH370今日重启搜寻",
+       "url": "https://s.weibo.com/weibo?q=%E9%A9%AC%E8%88%AAMH370%E4%BB%8A%E6%97%A5%E9%87%8D%E5%90%AF%E6%90%9C%E5%AF%BB",
+       "summary": "",
+       "time": "",
+       "hot": "65.7w"
+      },
+      {
+       "title": "阿Sa提议拉黑阿娇上后会友期",
+       "url": "https://s.weibo.com/weibo?q=%E9%98%BFSa%E6%8F%90%E8%AE%AE%E6%8B%89%E9%BB%91%E9%98%BF%E5%A8%87%E4%B8%8A%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F",
+       "summary": "",
+       "time": "",
+       "hot": "42.0w"
+      }
+     ],
+     "error": ""
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "total": 68,
+  "sources": 10,
+  "sections": 3
+ },
+ "errors": []
+}
