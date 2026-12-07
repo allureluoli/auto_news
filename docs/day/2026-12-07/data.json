@@ -1,0 +1,601 @@
+{
+ "date": "2026-12-07",
+ "weekday": "星期一",
+ "generated_at": "2026-12-07T12:06:13+08:00",
+ "brief": {
+  "date": "2026-12-07",
+  "tip": "大雪至，万物藏，积蓄力量静待春来，厚积沉淀，来日自有锋芒",
+  "items": [
+   "多个热门旅游城市酒店提前挂出 2027 年春节房价，有酒店标价从 459 元涨到 2589 元，涨幅达 5 倍",
+   "年末多家中小银行再掀存款降息潮，部分‌长期限利率‌与国有大行持平甚至‌倒挂‌",
+   "乘联分会崔东树：今年前 11 月新车共 144 款，自主品牌包揽 114 款",
+   "国际乒联混合团体世界杯：中国队 8 比 1 战胜日本，收获四连冠",
+   "多地整治婚介机构乱象：有红娘收 9999 元仅提供两个相亲对象微信号",
+   "微短剧专项治理举措落地，红果清理 “重生”“甜宠”“穿越” 等分类标签，大量同质化套路化劣质剧退场",
+   "湖南郴州 “永兴银楼” 再次流拍，据称由 5 万两白银打造，含纯银 1.75 吨，评估价 1204.7 万元",
+   "我国科研人员发布目前精度最高的 “地球重力图”，局部精度较此前国际最高水平最多提升约 37%",
+   "珠海航展 7 日开幕：近 50 个国家和地区的超 1100 家企业参展，参展装备超过 3000 件",
+   "美股步入 “不眠时代”：7 日上午 10 点起正式进入 “23 小时交易”‌，每日仅休市 1 小时",
+   "研究显示：今夏极端天气致欧洲经济活动损失 1120 亿欧元，系去年的约 2.6 倍",
+   "梅赛德斯 - 奔驰与工会达成初步协议：将保留德国全部工厂，员工同意延长工时",
+   "李在明夫妇正式入住青瓦台官邸，结束 1672 天 “龙山洞时代”",
+   "马航 MH370 航班失踪 12 年后重启搜寻，并与搜寻公司签 7000 万美元对赌协议，只有找到客机残片，才能获得报酬",
+   "美国一架 F-16 战机 4 日在霍尔木兹海峡附近坠毁，美媒称初步迹象显示系被己方误击"
+  ]
+ },
+ "sections": [
+  {
+   "cat": "科技资讯",
+   "en": "TECHNOLOGY",
+   "count": 25,
+   "sources": [
+    {
+     "name": "IT之家",
+     "count": 8,
+     "items": [
+      {
+       "title": "Khadas 加推 Mind Pro 迷你主机 Ultra X9 388H + 96GB 配置，3799 美元",
+       "url": "https://www.ithome.com/1/037/907.htm",
+       "summary": "开源硬件厂商 Khadas 本月初正式推出了 Mind Pro 迷你主机的英特尔酷睿 Ultra X9 处理器 388H + 96GB LPDDR5X-9600 + 2TB M.2 2230 PCIe Gen…",
+       "time": "03:30",
+       "hot": ""
+      },
+      {
+       "title": "地瓜机器人 CEO 王丛：芯片累计出货破 1000 万，明年将发三款“旭日 7”系列芯片",
+       "url": "https://www.ithome.com/1/037/903.htm",
+       "summary": "在今日的 DDC 2026 地瓜机器人开发者大会上，地瓜机器人 CEO 王丛公布了公司过去一年的业务进展，并披露了新一代芯片产品规划。按照计划，地瓜机器人将于明年上半年推出三款旭日 7 系列芯…",
+       "time": "03:27",
+       "hot": ""
+      },
+      {
+       "title": "让 AI 给最近 500 年的数万篇数学论文挑错，谷歌 DeepMind 开源 Formal Papers",
+       "url": "https://www.ithome.com/1/037/898.htm",
+       "summary": "据 X（推特）用户 Binkg 发现， 谷歌已经将自 1500 年到 2026 年的约 2 万 4 千篇数学与计算机科学论文用机器进行了形式化验证 。 Lean 形式化、文档以及逐篇论文说明均由 AI 系统自…",
+       "time": "03:25",
+       "hot": ""
+      },
+      {
+       "title": "荣耀推出 HONOR Life 便携式冲牙器 HKC1：提供 3 款喷头、续航达 140 天，260 元（国补后 199 元）",
+       "url": "https://www.ithome.com/1/037/884.htm",
+       "summary": "荣耀现已在京东上架 HONOR Life 便携式冲牙器，定价为 260 元，部分地区国补后低至 199 元。 京东 HONOR life 荣耀便携式冲牙器 HKC1 260 元 点此访问 该产品采用白色外观，…",
+       "time": "03:17",
+       "hot": ""
+      },
+      {
+       "title": "日企 mouse 发布无风扇 14\" 笔电：搭载英特尔酷睿 5 320，质量 1.27kg",
+       "url": "https://www.ithome.com/1/037/883.htm",
+       "summary": "日本 PC 企业 MouseComputer 近日推出了 14\" 无风扇被动散热 笔记本电脑 A4-I5U01SR-C。 其基于英特尔 酷睿 5 320 \"Wildcat Lake\" 六核处理器，配备 192…",
+       "time": "03:15",
+       "hot": ""
+      },
+      {
+       "title": "《守望先锋》游戏宣布联动《猪猪侠》，全新输出英雄哈德逊本周上线",
+       "url": "https://www.ithome.com/1/037/882.htm",
+       "summary": "《守望先锋》游戏 12 月 6 日宣布， 与《猪猪侠》的联动即将登场 。“化身猪猪侠，勇敢向前进，更多联动内容敬请期待。” 这一联动消息在 2026 守望先锋全球总决赛上首次公布。 2026 守望先锋全球总决…",
+       "time": "03:09",
+       "hot": ""
+      },
+      {
+       "title": "进一步打通苹果生态：华为鸿蒙 7 系统“130”版本再曝新特性，文件管理新增 iCloud 访问入口",
+       "url": "https://www.ithome.com/1/037/881.htm",
+       "summary": "华为鸿蒙 HarmonyOS 7.0.0.130 版本已开启陆续推送 ，首批适配机型覆盖 Mate 80 系列、Pura X Max、MatePad Mini 等。 ▲ IT之家开箱：华为 Mate 80…",
+       "time": "03:07",
+       "hot": ""
+      },
+      {
+       "title": "高驰 COROS VERTIX 4 智能手表发售：内置冷白光手电筒、10ATM 防水，5499 元（国补后 4999 元）",
+       "url": "https://www.ithome.com/1/037/880.htm",
+       "summary": "高驰旗下 COROS VERTIX 4 智能手表国行现已在京东发售，该产品主要面向户外探险与运动训练用途，主打手电筒、等高线地图及续航能力，定价 5499 元（标配 1+1 双表带），国补后 4999 元。…",
+       "time": "03:06",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "少数派",
+     "count": 6,
+     "items": [
+      {
+       "title": "LaunchOS：原生的启动台，给念旧的你",
+       "url": "https://sspai.com/post/103701",
+       "summary": "LaunchOS 是一个专为 macOS 26 及以上研发的启动台替代产品，可以通过它找回近乎一模一样的原生旧版启动台的使用体验。",
+       "time": "10:32",
+       "hot": ""
+      },
+      {
+       "title": "派早报：特斯拉 FSD 在中国落地",
+       "url": "https://sspai.com/post/120108",
+       "summary": "特斯拉 FSD 在中国落地 黄仁勋在美国国会受到严厉质询 税务总局明确个人折价出售闲置物品无需缴纳个税 美国国家安全局考虑限制 AI 密码学研究 因应潜在安全风险，Chrome 宣布弃用 ECDSA P-256 证书 《咬文嚼字》发布 20…",
+       "time": "07:28",
+       "hot": ""
+      },
+      {
+       "title": "OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求",
+       "url": "https://sspai.com/post/119330",
+       "summary": "",
+       "time": "15:16",
+       "hot": ""
+      },
+      {
+       "title": "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证",
+       "url": "https://sspai.com/prime/story/inside-release-notes-261205",
+       "summary": "[......] 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。",
+       "time": "17:01",
+       "hot": ""
+      },
+      {
+       "title": "浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款",
+       "url": "https://sspai.com/post/120053",
+       "summary": "我们又为你搜集了 7 款值得一试的浏览器扩展，其中既有派友自荐和社区分享的小工具，也有最近冒头的新面孔。",
+       "time": "15:57",
+       "hot": ""
+      },
+      {
+       "title": "本周看什么 | 最近值得一看的 9 部作品",
+       "url": "https://sspai.com/post/120038",
+       "summary": "☕️TL;DR近期佳作推荐：[电影]辩护倒数、[法剧]保罗、[动画]愚者之夜、[电影]每时每刻、[纪录片]泰森、[纪录片]马修·派瑞：老友最后的传记、🔦[纪录片]守护解放西·传承季、[真人秀]只是异性 ...",
+       "time": "18:39",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "Solidot",
+     "count": 6,
+     "items": [
+      {
+       "title": "ESA 寻求启动自己的载人航天计划",
+       "url": "https://www.solidot.org/story?sid=86091",
+       "summary": "ESA 将于 12 月 15 日在罗马召集 23 个成员国的政府部长，寻求批准启动欧洲自主载人航天计划的早期工作。ESA 将寻求授权将现有预算中的 1 亿欧元资金重新分配用于未来欧洲载人航天器的研究及早期技术开发。ESA 还将申请向一个公私…",
+       "time": "00:38",
+       "hot": ""
+      },
+      {
+       "title": "考古学家称发现亚历山大大帝的陵墓",
+       "url": "https://www.solidot.org/story?sid=86090",
+       "summary": "一位考古学家声称在埃及亚历山大港发现了亚历山大大帝的陵墓建筑群。其他考古学家对此持有异议，埃及旅游与文物部对此持谨慎立场。该考古学家团队发现了名为 Soma​​ 的皇家陵墓建筑群的一部分。根据史书记载，公元前 323 年，亚历山大大帝在巴比…",
+       "time": "00:00",
+       "hot": ""
+      },
+      {
+       "title": "Linux 5.x 系列内核终止支持",
+       "url": "https://www.solidot.org/story?sid=86089",
+       "summary": "稳定版内核维护者 Greg Kroah-Hartman 宣布释出了 Linux 5.x 系列长期支持内核的最后两个版本 5.15.227 和 5.10.276。Linux 5.x 系列于 2019 年 3 月释出，该系列的最后两个长期支持版…",
+       "time": "23:46",
+       "hot": ""
+      },
+      {
+       "title": "比特币币值跌至 4.1 万美元左右",
+       "url": "https://www.solidot.org/story?sid=86088",
+       "summary": "因最近几天与椭圆曲线加密标准相关的传言，基于椭圆曲线等加密技术的加密货币比特币的币值出现了巨幅震荡。虽然没有发生加密货币资产被盗或交易所出现问题，比特币币值跌至了 4.1 万美元左右，24 小时内有 36.2 亿美元的头寸被清算。投资者将世…",
+       "time": "22:02",
+       "hot": ""
+      },
+      {
+       "title": "天问二号完成首次小行星采样",
+       "url": "https://www.solidot.org/story?sid=86087",
+       "summary": "国家航天局报告，天问二号探测器于 2026 年 12 月 5 日对小行星 2016HO3 实施首次采样，成功获取到小行星样品。当天 07 时 30 分，探测器在距离小行星 30 米高度，通过自主导航与控制完成与小行星转动速度、姿态匹配和采样…",
+       "time": "21:30",
+       "hot": ""
+      },
+      {
+       "title": "加州居民有权要求与大公司的真人客服对话",
+       "url": "https://www.solidot.org/story?sid=86086",
+       "summary": "根据名为《The Right to Human Customer Service Act》的法律，从 2027 年 1 月 1 日起，加州居民将有权要求与真人客服进行通话。企业必须在用户提出与人工客服对话请求后的 15 分钟内给予响应，或者…",
+       "time": "21:13",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "The Verge",
+     "count": 5,
+     "items": [
+      {
+       "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+       "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+       "summary": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its d…",
+       "time": "09:05",
+       "hot": ""
+      },
+      {
+       "title": "Apple could build an App Store for AI agents",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+       "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party ser…",
+       "time": "03:11",
+       "hot": ""
+      },
+      {
+       "title": "The uncredited father of the CD has died",
+       "url": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
+       "summary": "James T. Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally…",
+       "time": "02:25",
+       "hot": ""
+      },
+      {
+       "title": "YouTube is demonetizing AI music",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+       "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms includin…",
+       "time": "00:21",
+       "hot": ""
+      },
+      {
+       "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+       "url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
+       "summary": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. B…",
+       "time": "16:42",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    }
+   ]
+  },
+  {
+   "cat": "技术社区",
+   "en": "DEVELOPERS",
+   "count": 21,
+   "sources": [
+    {
+     "name": "Hacker News",
+     "count": 8,
+     "items": [
+      {
+       "title": "LLM UI smells and how to avoid them",
+       "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+       "summary": "",
+       "time": "21:36",
+       "hot": "826 分 · 291 评论"
+      },
+      {
+       "title": "Making open-source models reliable research assistants for mathematicians",
+       "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+       "summary": "",
+       "time": "00:04",
+       "hot": "822 分 · 298 评论"
+      },
+      {
+       "title": "The bitter lesson for agent memory",
+       "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+       "summary": "",
+       "time": "08:06",
+       "hot": "585 分 · 180 评论"
+      },
+      {
+       "title": "Local models are good enough now",
+       "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+       "summary": "",
+       "time": "20:32",
+       "hot": "541 分 · 430 评论"
+      },
+      {
+       "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+       "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+       "summary": "",
+       "time": "04:21",
+       "hot": "527 分 · 314 评论"
+      },
+      {
+       "title": "Cracking the cryptogram in a Zürich law firm's window",
+       "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+       "summary": "",
+       "time": "00:20",
+       "hot": "457 分 · 76 评论"
+      },
+      {
+       "title": "I randomly started caring about coconut water",
+       "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+       "summary": "https://natewooding.com/coconut-water-data.html",
+       "time": "00:14",
+       "hot": "372 分 · 245 评论"
+      },
+      {
+       "title": "How Hot Are Mitochondria?",
+       "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
+       "summary": "",
+       "time": "23:58",
+       "hot": "314 分 · 124 评论"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "GitHub Trending",
+     "count": 8,
+     "items": [
+      {
+       "title": "Niko1221/Strata",
+       "url": "https://github.com/Niko1221/Strata",
+       "summary": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine s…",
+       "time": "",
+       "hot": "C++ · +1,170 stars today"
+      },
+      {
+       "title": "bitcoin/bitcoin",
+       "url": "https://github.com/bitcoin/bitcoin",
+       "summary": "Bitcoin Core integration/staging tree",
+       "time": "",
+       "hot": "C++ · +276 stars today"
+      },
+      {
+       "title": "andrewyng/openworker",
+       "url": "https://github.com/andrewyng/openworker",
+       "summary": "",
+       "time": "",
+       "hot": "Python · +427 stars today"
+      },
+      {
+       "title": "jundot/omlx",
+       "url": "https://github.com/jundot/omlx",
+       "summary": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu ba…",
+       "time": "",
+       "hot": "Python · +306 stars today"
+      },
+      {
+       "title": "jesdga95/basalt",
+       "url": "https://github.com/jesdga95/basalt",
+       "summary": "Local inference engine optimized for NVIDIA Blackwell",
+       "time": "",
+       "hot": "C++ · +304 stars today"
+      },
+      {
+       "title": "Infisical/infisical",
+       "url": "https://github.com/Infisical/infisical",
+       "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+       "time": "",
+       "hot": "TypeScript · +702 stars today"
+      },
+      {
+       "title": "ChromeDevTools/chrome-devtools-mcp",
+       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+       "summary": "Chrome DevTools for coding agents",
+       "time": "",
+       "hot": "TypeScript · +405 stars today"
+      },
+      {
+       "title": "RinDig/icm-architect",
+       "url": "https://github.com/RinDig/icm-architect",
+       "summary": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architectur…",
+       "time": "",
+       "hot": "Python · +2,723 stars today"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "InfoQ 中文",
+     "count": 5,
+     "items": [
+      {
+       "title": "快了 3 到 10 倍，但“Cursor”没了：马斯克把最受程序员欢迎的名字改成了 Grok Build",
+       "url": "https://www.infoq.cn/article/geGEpCAjKxRhcAyANPhu?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "12:01",
+       "hot": ""
+      },
+      {
+       "title": "AI 修 CI、AI 批 PR：开发者担心测试被悄悄削弱",
+       "url": "https://www.infoq.cn/article/JvTsTTauhx5oWuehW0fQ?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "12:00",
+       "hot": ""
+      },
+      {
+       "title": "用 AI 重写 Kafka 核心客户端，Confluent 踩坑三个月中间被迫推倒重来：单元测试全过、性能却崩了",
+       "url": "https://www.infoq.cn/article/Ju0WeLBphhs1rFGmVscB?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "11:53",
+       "hot": ""
+      },
+      {
+       "title": "企业自建 AI 应用开发平台，有哪些绕不开的工程问题？",
+       "url": "https://www.infoq.cn/video/Evrd1AiElIereBNsSaNu?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "11:52",
+       "hot": ""
+      },
+      {
+       "title": "让合成语音摆脱“AI 味”，讯飞 TTS 进化到哪一步了",
+       "url": "https://www.infoq.cn/article/GiFVJYtamrq1oowvsNA1?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "11:33",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    }
+   ]
+  },
+  {
+   "cat": "热点",
+   "en": "TRENDING",
+   "count": 22,
+   "sources": [
+    {
+     "name": "知乎热榜",
+     "count": 8,
+     "items": [
+      {
+       "title": "「天使女孩」蓝妮妮账号停更数月，家人称孩子大了不愿被拍，但没收入焦虑孩子未来，这种困境有啥办法解决吗？",
+       "url": "https://www.zhihu.com/question/2112164665505731398",
+       "summary": "“天使面孔”罕见病女孩蓝妮妮已10岁，智力只有1岁，至今不会说话。 其妈妈夏女士在“蓝妮妮是地球”账号上发布妮妮康复日常，收获超200万粉丝。但目前账号已停更两个月，妈妈回应称是妮妮长大了不愿意…",
+       "time": "",
+       "hot": "热度 1"
+      },
+      {
+       "title": "3 元苹果裹糖衣卖 20 元成网红爆款，这类网红甜品为何多是一阵风？",
+       "url": "https://www.zhihu.com/question/2111614666438881617",
+       "summary": "三块钱的苹果，穿上糖衣卖到二十几块？这个秋冬，甜品界又来了一位新人——苹果糖。价格比原料涨了好几倍，买的人却不少。 这门“甜生意”，在杭州已经火到什么程度了？近日，记者走访了下沙的炒货门店和夜市摊位。 一家光芒甘栗的门店…",
+       "time": "",
+       "hot": "热度 2"
+      },
+      {
+       "title": "巩俐 20 年前曾称电视剧制作比较粗糙，如今却官宣主演个人首部剧集，是什么促使她改变选择？",
+       "url": "https://www.zhihu.com/question/2111723127889848030",
+       "summary": "[3 张图片]",
+       "time": "",
+       "hot": "热度 3"
+      },
+      {
+       "title": "2026珠海航展开幕，一展三区、海上首展、无人装备成体系铺开，哪些看点值得关注？你被哪些装备惊艳？",
+       "url": "https://www.zhihu.com/question/2111515750603215847",
+       "summary": "第16届中国航展开幕，参展装备陆续抵达现场，帅气的战鹰、震撼的防空武器… 还有哪些精彩内容？足够先进，可以展示！",
+       "time": "",
+       "hot": "热度 4"
+      },
+      {
+       "title": "一个跟你关系不好的同事对你说「你是垃圾袋吗？这么能装」，该怎么回怼她？",
+       "url": "https://www.zhihu.com/question/9777050257",
+       "summary": "请问，一个跟你关系不好的同事对你说：“你是垃圾袋吗？这么能装。”该怎么回怼她，才能不落下风。",
+       "time": "",
+       "hot": "热度 5"
+      },
+      {
+       "title": "四川舰即将加入人民海军战斗序列，这对中国海军装备建设意味着什么？入列后还需要经历哪些阶段？",
+       "url": "https://www.zhihu.com/question/2112928339677667617",
+       "summary": "新华社快讯：按照既定计划，四川舰即将加入人民海军战斗序列。按照既定计划，四川舰即将加入人民海军战斗序列",
+       "time": "",
+       "hot": "热度 6"
+      },
+      {
+       "title": "如何看待食贫道新上线的纪录片《何以当归2》？从片中我们能窥见台湾青年怎样的精神状态？",
+       "url": "https://www.zhihu.com/question/2108304081697633321",
+       "summary": "这一次主要讲台湾青年的故事：一位发了财的台积电工程师，一位绿党的里长候选者，一位在台湾夜市里的打工人，一位深绿的女演员。他们的精神状态反映出怎样的台湾社会和选举生态？",
+       "time": "",
+       "hot": "热度 7"
+      },
+      {
+       "title": "姚安娜有什么品牌号召力，为什么那么多企业找她代言？",
+       "url": "https://www.zhihu.com/question/2109702846753121517",
+       "summary": "姚安娜的代言版图以华为系为核心，同时延伸到了汽车、美妆、茶饮和酒类等多个领域。 为什么这么多品牌愿意选择她？",
+       "time": "",
+       "hot": "热度 8"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "百度热搜",
+     "count": 8,
+     "items": [
+      {
+       "title": "教育部：中小学幼儿园100%设置护学岗",
+       "url": "https://www.baidu.com/s?wd=%E6%95%99%E8%82%B2%E9%83%A8%EF%BC%9A%E4%B8%AD%E5%B0%8F%E5%AD%A6%E5%B9%BC%E5%84%BF%E5%9B%AD100%25%E8%AE%BE%E7%BD%AE%E6%8A%A4%E5%AD%A6%E5%B2%97&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "教育部召开新闻发布会宣布，我国中小学幼儿园将100%设置公安机关护学岗。这意味着学生上下学时要求达到见警察、见警车、见警灯，未来家长无需再担心值班护学占用工作生活时间。",
+       "time": "",
+       "hot": "780.9w"
+      },
+      {
+       "title": "中国航展",
+       "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "",
+       "time": "",
+       "hot": "771.44w"
+      },
+      {
+       "title": "中国航展三十年的变与不变",
+       "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95%E4%B8%89%E5%8D%81%E5%B9%B4%E7%9A%84%E5%8F%98%E4%B8%8E%E4%B8%8D%E5%8F%98&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "第十六届中国国际航空航天博览会在广东珠海举办。中国航展已历经三十年发展。三十年来，中国航展见证了中国航空工业从跟踪仿制到自主创新的历史性跨越，也从国人“看世界”的场合变成了世界“看中国”的窗口。",
+       "time": "",
+       "hot": "761.7w"
+      },
+      {
+       "title": "江西萍乡一烟花爆竹厂发生爆炸",
+       "url": "https://www.baidu.com/s?wd=%E6%B1%9F%E8%A5%BF%E8%90%8D%E4%B9%A1%E4%B8%80%E7%83%9F%E8%8A%B1%E7%88%86%E7%AB%B9%E5%8E%82%E5%8F%91%E7%94%9F%E7%88%86%E7%82%B8&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "12月7日上午9时58分左右，江西萍乡芦溪县银河镇一烟花爆竹厂发生爆炸，目前伤亡情况不明，总台记者正赶赴现场。",
+       "time": "",
+       "hot": "752.14w"
+      },
+      {
+       "title": "人民日报三问线上售药乱象",
+       "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E4%B8%89%E9%97%AE%E7%BA%BF%E4%B8%8A%E5%94%AE%E8%8D%AF%E4%B9%B1%E8%B1%A1&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "近年来，药品网络销售快速发展，给消费者提供了便利。但问题也随之浮现，有读者反映，某居民小区注册了多家“幽灵药房”，有的消字号、健字号产品“撞脸”药品，误导消费者；部分线上医生“秒开处方”，其专业性与安全性令人担忧……对此，记者展开了调查。",
+       "time": "",
+       "hot": "742.69w"
+      },
+      {
+       "title": "特朗普回应华人厨师被殴身亡",
+       "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E5%9B%9E%E5%BA%94%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E8%A2%AB%E6%AE%B4%E8%BA%AB%E4%BA%A1&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "",
+       "time": "",
+       "hot": "733.36w"
+      },
+      {
+       "title": "感冒服用阿莫西林住进ICU",
+       "url": "https://www.baidu.com/s?wd=%E6%84%9F%E5%86%92%E6%9C%8D%E7%94%A8%E9%98%BF%E8%8E%AB%E8%A5%BF%E6%9E%97%E4%BD%8F%E8%BF%9BICU&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "近日，一患者因感冒自行服用阿莫西林，发生严重过敏性休克被送进ICU抢救，五天后转至普通病房。专家解读称，阿莫西林实为抗菌药物而非消炎药，对80%以上由病毒引起的感冒无效。盲目服用存在过敏及破坏肠道菌群风险，提醒公众勿自行服药，应交由医生评估…",
+       "time": "",
+       "hot": "723.5w"
+      },
+      {
+       "title": "显示“退款成功”为何钱没回自己账户",
+       "url": "https://www.baidu.com/s?wd=%E6%98%BE%E7%A4%BA%E2%80%9C%E9%80%80%E6%AC%BE%E6%88%90%E5%8A%9F%E2%80%9D%E4%B8%BA%E4%BD%95%E9%92%B1%E6%B2%A1%E5%9B%9E%E8%87%AA%E5%B7%B1%E8%B4%A6%E6%88%B7&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "近日，多名消费者反映在使用共享寄存柜、充电宝时遭遇退押金不畅。系统提示“退款成功”钱款却未原路返回，滞留平台余额或需多次催问才到账。专家指出，此举涉嫌虚假宣传并限制消费者取回资金的权利，实质是将遗忘风险转嫁给消费者以获取“遗忘收益”，呼吁完…",
+       "time": "",
+       "hot": "714.36w"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "微博热搜",
+     "count": 6,
+     "items": [
+      {
+       "title": "女子辞职后发现怀孕仲裁复职被驳",
+       "url": "https://s.weibo.com/weibo?q=%E5%A5%B3%E5%AD%90%E8%BE%9E%E8%81%8C%E5%90%8E%E5%8F%91%E7%8E%B0%E6%80%80%E5%AD%95%E4%BB%B2%E8%A3%81%E5%A4%8D%E8%81%8C%E8%A2%AB%E9%A9%B3",
+       "summary": "",
+       "time": "",
+       "hot": "133.5w"
+      },
+      {
+       "title": "特朗普回应华人厨师被殴打后身亡",
+       "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E5%9B%9E%E5%BA%94%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E8%A2%AB%E6%AE%B4%E6%89%93%E5%90%8E%E8%BA%AB%E4%BA%A1",
+       "summary": "",
+       "time": "",
+       "hot": "133.0w"
+      },
+      {
+       "title": "大雪节气氛围感拉满",
+       "url": "https://s.weibo.com/weibo?q=%E5%A4%A7%E9%9B%AA%E8%8A%82%E6%B0%94%E6%B0%9B%E5%9B%B4%E6%84%9F%E6%8B%89%E6%BB%A1",
+       "summary": "",
+       "time": "",
+       "hot": "80.1w"
+      },
+      {
+       "title": "丞磊只发和王楚然合照引粉丝不满",
+       "url": "https://s.weibo.com/weibo?q=%E4%B8%9E%E7%A3%8A%E5%8F%AA%E5%8F%91%E5%92%8C%E7%8E%8B%E6%A5%9A%E7%84%B6%E5%90%88%E7%85%A7%E5%BC%95%E7%B2%89%E4%B8%9D%E4%B8%8D%E6%BB%A1",
+       "summary": "",
+       "time": "",
+       "hot": "79.8w"
+      },
+      {
+       "title": "比特币",
+       "url": "https://s.weibo.com/weibo?q=%E6%AF%94%E7%89%B9%E5%B8%81",
+       "summary": "",
+       "time": "",
+       "hot": "79.5w"
+      },
+      {
+       "title": "大雪",
+       "url": "https://s.weibo.com/weibo?q=%E5%A4%A7%E9%9B%AA",
+       "summary": "",
+       "time": "",
+       "hot": "78.7w"
+      }
+     ],
+     "error": ""
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "total": 68,
+  "sources": 10,
+  "sections": 3
+ },
+ "errors": []
+}
