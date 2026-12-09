@@ -1,0 +1,587 @@
+{
+ "date": "2026-12-09",
+ "weekday": "星期三",
+ "generated_at": "2026-12-09T15:32:47+08:00",
+ "brief": {
+  "date": "",
+  "tip": "",
+  "items": []
+ },
+ "sections": [
+  {
+   "cat": "科技资讯",
+   "en": "TECHNOLOGY",
+   "count": 25,
+   "sources": [
+    {
+     "name": "IT之家",
+     "count": 8,
+     "items": [
+      {
+       "title": "英特尔酷睿 Ultra 9 4950K 早期 CPU 跑分曝光：单核已超越 285K",
+       "url": "https://www.ithome.com/1/039/166.htm",
+       "summary": "英特尔酷睿 Ultra 9 4950K 的早期跑分数据陆续曝光。继 NPU AI 跑分之后，Geekbench CPU 跑分也已经被挖出。 这款旗舰处理器采用 Nova Lake-S 架构、拥有 28 颗物理…",
+       "time": "07:22",
+       "hot": ""
+      },
+      {
+       "title": "腾讯混元发布智能拓扑模型 Hy3D PolyGen 3.0，一键直出美术级低模",
+       "url": "https://www.ithome.com/1/039/165.htm",
+       "summary": "腾讯混元 3D 今日发布智能拓扑模型 Hy3D PolyGen 3.0 ，旗舰版与快速版（Hy3D PolyGen 3.0 flash）同步上线，最快 15 秒即可生成高质量的原生四边面中低模。 官方推荐先用…",
+       "time": "07:17",
+       "hot": ""
+      },
+      {
+       "title": "英国政府宣布投入 25 亿英镑，提升进攻性网络能力",
+       "url": "https://www.ithome.com/1/039/164.htm",
+       "summary": "英国政府当地时间周三表示，将投入 25 亿英镑 （IT之家注：现汇率约合 217.13 亿元人民币） 的资金，在四年内增强其进攻性网络能力，以应对敌对势力并提高针对英国发动攻击的代价。 此项投资…",
+       "time": "07:15",
+       "hot": ""
+      },
+      {
+       "title": "蔚来 ES9 累计交付新车超 4 万台，连续六个月 50 万级纯电车型市场销量第一",
+       "url": "https://www.ithome.com/1/039/162.htm",
+       "summary": "蔚来官方今日分享了中国汽车流通协会乘用车市场信息联席分会发布的 2026 年 11 月最新市场数据。其中， 蔚来 ES9 连续六个月 50 万级纯电车型市场销量第一 。 蔚来官方宣布，截至目前， 蔚来 ES9…",
+       "time": "07:08",
+       "hot": ""
+      },
+      {
+       "title": "暴涨 500%！2026 年 Linux 内核安全修复创纪录，首席维护者称“今年太难熬了”",
+       "url": "https://www.ithome.com/1/039/161.htm",
+       "summary": "Linux 内核首席维护者 Greg Kroah-Hartman 昨日（12 月 8 日）在论坛发帖，分享了一张计划在日本开源峰会（OSS Japan）演讲用的幻灯片， 公布了一组 2026 年内核开发的统计…",
+       "time": "07:03",
+       "hot": ""
+      },
+      {
+       "title": "法拉利 CEO 维尼亚：当初首款纯电车型 Luce 发布，不应该选择浅蓝色",
+       "url": "https://www.ithome.com/1/039/159.htm",
+       "summary": "当地时间 8 日，法拉利 CEO 贝内代托 · 维尼亚表示，法拉利首款电动汽车 Luce 发布时选择的蓝色是个错误。他在接受意大利《24 小时太阳报》采访时直言：“ 我们这次选错了。毫无疑问 。” 在他看来，…",
+       "time": "06:59",
+       "hot": ""
+      },
+      {
+       "title": "VR 游戏《蝙蝠侠：阿卡姆之影》开发商 Camouflaj 脱离 Meta 独立后，又回去给 Meta 做游戏了",
+       "url": "https://www.ithome.com/1/039/158.htm",
+       "summary": "VR 游戏开发商 Camouflaj 在脱离 Meta 独立后，又回去给 Meta 做游戏了。 Camouflaj 工作室曾经做出过 2024 年 TGA 年度最佳 VR / AR 游戏《蝙蝠侠：阿卡姆之影》…",
+       "time": "06:54",
+       "hot": ""
+      },
+      {
+       "title": "消息称任天堂为 Switch 2 研发 NDSR 图像升频技术，多款第一方游戏已采用",
+       "url": "https://www.ithome.com/1/039/157.htm",
+       "summary": "任天堂数据挖掘者 OatmealDome 昨日发布新报告，称任天堂为 Switch 2 游戏机研发了 NDSR 图像升频技术，多款第一方游戏已经采用。 据介绍，NDSR 是一款专为 Switch 2 打造的神…",
+       "time": "06:54",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "少数派",
+     "count": 6,
+     "items": [
+      {
+       "title": "城市漫步指南｜四探霓虹：东京、箱根、金泽和名古屋",
+       "url": "https://sspai.com/post/120073",
+       "summary": "",
+       "time": "10:41",
+       "hot": ""
+      },
+      {
+       "title": "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等",
+       "url": "https://sspai.com/post/120249",
+       "summary": "北京试点智驾专属车险，魅族发布魅蓝 30 等。",
+       "time": "08:30",
+       "hot": ""
+      },
+      {
+       "title": "社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票",
+       "url": "https://sspai.com/post/120201",
+       "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...",
+       "time": "17:00",
+       "hot": ""
+      },
+      {
+       "title": "我的 2026 年度好物",
+       "url": "https://sspai.com/post/120162",
+       "summary": "完美的商品并不存在。",
+       "time": "15:21",
+       "hot": ""
+      },
+      {
+       "title": "论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南",
+       "url": "https://sspai.com/post/120065",
+       "summary": "",
+       "time": "11:09",
+       "hot": ""
+      },
+      {
+       "title": "派早报：英国政府将于明年五月启动社交平台未成年人禁令等",
+       "url": "https://sspai.com/post/120177",
+       "summary": "的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买少数派iOS客户端现已适配iPhoneDuo。下载看看 ...",
+       "time": "08:15",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "Solidot",
+     "count": 6,
+     "items": [
+      {
+       "title": "科学家发现一种隐藏生物钟与月球相关",
+       "url": "https://www.solidot.org/story?sid=86116",
+       "summary": "人体生物钟被普遍认为是在演化压力下形成的。根据发表在 PNAS 期刊上的一项研究，一个隐藏生物钟与月球相关。研究团队分析了三个不同群体 12,597 个夜晚的睡眠数据。这三个群体分别为：美国华盛顿西雅图的 116 位居民，阿根廷 Toba/…",
+       "time": "22:57",
+       "hot": ""
+      },
+      {
+       "title": "《战争雷霆》论坛关闭",
+       "url": "https://www.solidot.org/story?sid=86115",
+       "summary": "曾经多次泄露军事机密的《战争雷霆》论坛宣布关闭。《战争雷霆》开发商 Gaijin Entertainment 称，在线环境始终在变，在游戏开发早期专门的论坛是玩家在网上进行交流的主要方式。最近几年情况发生了变化，官方论坛正逐渐被更快捷的网络…",
+       "time": "22:25",
+       "hot": ""
+      },
+      {
+       "title": "Paradox 承认《Crusader Kings 3》DLC 包含 AI 辅助文本",
+       "url": "https://www.solidot.org/story?sid=86114",
+       "summary": "Paradox 最近发布的《Crusader Kings 3》DLC《Silk and Silver》 在玩家中间引发了争议，原因是其文本被怀疑是 LLM 撰写的。上周五游戏总监 Alexander Oltner 在官方论坛承认在 AI 帮…",
+       "time": "21:03",
+       "hot": ""
+      },
+      {
+       "title": "Roman 望远镜发布首批图像",
+       "url": "https://www.solidot.org/story?sid=86113",
+       "summary": "NASA 公布了 Nancy Grace Roman 太空望远镜发回的首批七张照片。Roman 望远镜耗资 43 亿美元，于 8 月 30 日使用 SpaceX 重型火箭 Falcon Heavy 成功发射，之后花了三个月时间飞抵日地之间的…",
+       "time": "18:03",
+       "hot": ""
+      },
+      {
+       "title": "调查显示八成科技从业者认为 AI 增加了工作量和工作压力",
+       "url": "https://www.solidot.org/story?sid=86112",
+       "summary": "非营利组织 TechEquity 的一项调查显示，近八成科技从业者认为 AI 增加了工作量和工作压力。TechEquity 调查了 373 名科技行业从业者，半数在职，三分之一经历过裁员。调查显示，AI 在科技行业已广泛使用，64% 的受访…",
+       "time": "17:45",
+       "hot": ""
+      },
+      {
+       "title": "微软允许用户通过 Google 或苹果账号登陆 Xbox",
+       "url": "https://www.solidot.org/story?sid=86111",
+       "summary": "微软正允许用户通过 Google 或苹果账号登陆 Xbox，而不像以前只能用微软账号注册。微软 Xbox 业务 CEO Asha Sharma 公布的视频显示，以前的注册方法繁琐，还需要证明注册者是否是真人，整个过程耗时 26.9 秒，新的…",
+       "time": "17:07",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "The Verge",
+     "count": 5,
+     "items": [
+      {
+       "title": "Skydance’s co-CEO thinks it could be as big as YouTube",
+       "url": "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube",
+       "summary": "Skydance co-CEO Ynon Kreiz says he believes the newly merged company will be able to keep up with YouTube's viewership.…",
+       "time": "06:37",
+       "hot": ""
+      },
+      {
+       "title": "Brand-new PS5 games can ship on disc in 2028",
+       "url": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
+       "summary": "Sony announced in July that it would stop producing PlayStation discs for new games starting in January 2028, and it has…",
+       "time": "05:31",
+       "hot": ""
+      },
+      {
+       "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+       "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet…",
+       "time": "05:31",
+       "hot": ""
+      },
+      {
+       "title": "Apple’s robot HomeView may launch next year",
+       "url": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+       "summary": "Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloo…",
+       "time": "05:25",
+       "hot": ""
+      },
+      {
+       "title": "With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case",
+       "url": "https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case",
+       "summary": "When Mophie's famous Juice Pack returned in 2024, it had barely changed - still a boring black bumper with a big battery…",
+       "time": "04:31",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    }
+   ]
+  },
+  {
+   "cat": "技术社区",
+   "en": "DEVELOPERS",
+   "count": 21,
+   "sources": [
+    {
+     "name": "Hacker News",
+     "count": 8,
+     "items": [
+      {
+       "title": "Nano Banana 3",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+       "summary": "",
+       "time": "01:03",
+       "hot": "996 分 · 489 评论"
+      },
+      {
+       "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+       "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+       "summary": "",
+       "time": "22:48",
+       "hot": "822 分 · 555 评论"
+      },
+      {
+       "title": "Ask HN: I'm burned out",
+       "url": "https://news.ycombinator.com/item?id=50808749",
+       "summary": "I don't think I'm alone, or at least I don't want to think that I am, when I say that I'm equally excited abou…",
+       "time": "22:25",
+       "hot": "817 分 · 450 评论"
+      },
+      {
+       "title": "The EU is sneaking Chat Control through the backdoor",
+       "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+       "summary": "",
+       "time": "00:59",
+       "hot": "798 分 · 301 评论"
+      },
+      {
+       "title": "Security Update Regarding HashiCorp CI Systems",
+       "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+       "summary": "",
+       "time": "20:57",
+       "hot": "774 分 · 332 评论"
+      },
+      {
+       "title": "State of AI, 2026",
+       "url": "https://openrouter.ai/state-of-ai/2026",
+       "summary": "",
+       "time": "01:00",
+       "hot": "425 分 · 147 评论"
+      },
+      {
+       "title": "Vega",
+       "url": "https://www.nianticspatial.com/blog/vega",
+       "summary": "",
+       "time": "03:19",
+       "hot": "378 分 · 90 评论"
+      },
+      {
+       "title": "Local LLM development is here?",
+       "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+       "summary": "",
+       "time": "19:43",
+       "hot": "336 分 · 321 评论"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "GitHub Trending",
+     "count": 8,
+     "items": [
+      {
+       "title": "ChromeDevTools/chrome-devtools-mcp",
+       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+       "summary": "Chrome DevTools for coding agents",
+       "time": "",
+       "hot": "TypeScript · +398 stars today"
+      },
+      {
+       "title": "helm/helm",
+       "url": "https://github.com/helm/helm",
+       "summary": "The Kubernetes Package Manager",
+       "time": "",
+       "hot": "Go · +23 stars today"
+      },
+      {
+       "title": "RinDig/icm-architect",
+       "url": "https://github.com/RinDig/icm-architect",
+       "summary": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architectur…",
+       "time": "",
+       "hot": "Python · +1,709 stars today"
+      },
+      {
+       "title": "ruvnet/ruflo",
+       "url": "https://github.com/ruvnet/ruflo",
+       "summary": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and bui…",
+       "time": "",
+       "hot": "TypeScript · +129 stars today"
+      },
+      {
+       "title": "prettier/prettier",
+       "url": "https://github.com/prettier/prettier",
+       "summary": "Prettier is an opinionated code formatter.",
+       "time": "",
+       "hot": "JavaScript · +19 stars today"
+      },
+      {
+       "title": "fluxcd/flux2",
+       "url": "https://github.com/fluxcd/flux2",
+       "summary": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+       "time": "",
+       "hot": "Go · +13 stars today"
+      },
+      {
+       "title": "rohitg00/ai-engineering-from-scratch",
+       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+       "summary": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+       "time": "",
+       "hot": "Python · +219 stars today"
+      },
+      {
+       "title": "thesysdev/openui",
+       "url": "https://github.com/thesysdev/openui",
+       "summary": "The Open Standard for Generative UI",
+       "time": "",
+       "hot": "TypeScript · +1,187 stars today"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "InfoQ 中文",
+     "count": 5,
+     "items": [
+      {
+       "title": "从使用插件到创造插件，体验 JiuwenAgentOS 的自我扩展能力",
+       "url": "https://www.infoq.cn/article/w5ANeToYmfJ3vmkF2WGJ?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "15:25",
+       "hot": ""
+      },
+      {
+       "title": "从单点提效到组织效能：企业服务运营的 Agent 规模化实践｜AICon北京",
+       "url": "https://www.infoq.cn/article/VoTkApP0QAOtEV39F1xr?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "15:00",
+       "hot": ""
+      },
+      {
+       "title": "AgentOps：基于 Amazon Bedrock AgentCore 实现 Agentic AI 规模化运营",
+       "url": "https://www.infoq.cn/article/xO2db4iKuCfm1XISKOBh?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "14:08",
+       "hot": ""
+      },
+      {
+       "title": "基于 Amazon Bedrock AgentCore，SailPoint 如何实现 AI Agent 的身份安全治理",
+       "url": "https://www.infoq.cn/article/4f6lMwhr64pRY1hEo9FZ?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "14:07",
+       "hot": ""
+      },
+      {
+       "title": "DigitalOcean MicroVM 正式可用：通过隔离、可恢复的虚拟机简化智能体工作流",
+       "url": "https://www.infoq.cn/article/qDA1wQ4PuCjesyjQjSKq?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "14:00",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    }
+   ]
+  },
+  {
+   "cat": "热点",
+   "en": "TRENDING",
+   "count": 22,
+   "sources": [
+    {
+     "name": "知乎热榜",
+     "count": 8,
+     "items": [
+      {
+       "title": "中国厨师遇害后纽约再现袭击华人事件，在美华人应该如何保护自己免受不法侵害？",
+       "url": "https://www.zhihu.com/question/2113633130120794879",
+       "summary": "据人民日报海客新闻，据当地媒体7日报道，在华裔厨师遇袭去世后，纽约再次发生针对华裔群体的暴力袭击事件。纽约下东区一名华裔美甲店店主Qin Loiang（英文名Angel）在自家店内遭到一名24岁黑人女性暴力袭击。 据报道…",
+       "time": "",
+       "hot": "热度 1"
+      },
+      {
+       "title": "12月7日中央政治局会议释放了哪些信号？对普通人有何影响？",
+       "url": "https://www.zhihu.com/question/2113292723277120243",
+       "summary": "中共中央政治局12月7日召开会议,分析研究2027年经济工作。会议指出,推动经济转型发展,加快建设现代化产业体系。推动房地产发展新模式基础制度平稳落地,努力稳住房地产市场。统筹发展和安全,有序化解存量风险,有效防范增量风…",
+       "time": "",
+       "hot": "热度 2"
+      },
+      {
+       "title": "如何评价《流浪地球 3》首支片段？",
+       "url": "https://www.zhihu.com/question/2113935981166475077",
+       "summary": "终于发出来了 预告指路导演@郭帆的想法~",
+       "time": "",
+       "hot": "热度 3"
+      },
+      {
+       "title": "明知道100℃开水几十秒不能杀菌，人们饭前还是坚持用开水烫碗筷的原因是什么？",
+       "url": "https://www.zhihu.com/question/2112213200116650101",
+       "summary": "",
+       "time": "",
+       "hot": "热度 4"
+      },
+      {
+       "title": "在美遇害的中国公民梁杰财已获捐 630 多万美元，杨紫琼吴彦祖相继发声，怎么看待海外华人的集体声援？",
+       "url": "https://www.zhihu.com/question/2113667863542351746",
+       "summary": "近日，在美国纽约遭无端暴力袭击的梁杰财，经9天全力抢救无效不幸离世，众星纷纷为其发声。截至8日，网友发现梁杰财已获捐630多万美元，2002年出生的中国职业高尔夫运动员殷若宁捐款5万美元，殷若…",
+       "time": "",
+       "hot": "热度 5"
+      },
+      {
+       "title": "腾讯音乐被曝流失 6400 万月活，是真的吗？为啥用户流失了这么多？",
+       "url": "https://www.zhihu.com/question/2113732610417504694",
+       "summary": "据腾讯音乐2025年财报，营收329亿元，同比增15.8%；净利润113.53亿元，同比增66.4%。但核心用户指标承压，在线音乐月活（MAU）同比下滑5%至5.28亿，连续三年下滑。 其中，腾讯音乐付费用户达1.274…",
+       "time": "",
+       "hot": "热度 6"
+      },
+      {
+       "title": "网友称不要给 AI 乱传文件，容易泄露隐私并被拿去训练，真有这么严重吗？用AI时需要注意哪些隐私安全？",
+       "url": "https://www.zhihu.com/question/2063358431243630519",
+       "summary": "网友： 纯属胡说八道 首先你写的那点东西，AI不屑的用，大部分属于污染数据库 其次大模型训练不会用用户文件的 最后国内用户这么多，都保存？我不敢想企业得花多少钱买硬盘 文件上传到AI是有保密机制的，但是只是相对的安全，如…",
+       "time": "",
+       "hot": "热度 7"
+      },
+      {
+       "title": "教育部提出将扩大 2027 届硕士研究生招生规模，哪些专业和领域有望成为扩招重点？此举将带来哪些影响？",
+       "url": "https://www.zhihu.com/question/2113625920615608822",
+       "summary": "日前，教育部印发《关于做好2027届全国普通高校毕业生就业工作的通知》，要求稳定扩大升学招录规模。扩大硕士研究生招生规模，笔试成绩2027年1月底前发布。做好专升本和第二学士学位招录工作，专升本考试4月底前完成，第二学士…",
+       "time": "",
+       "hot": "热度 8"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "百度热搜",
+     "count": 8,
+     "items": [
+      {
+       "title": "国台办：决不允许把台湾变成“地狱”",
+       "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%8F%B0%E5%8A%9E%EF%BC%9A%E5%86%B3%E4%B8%8D%E5%85%81%E8%AE%B8%E6%8A%8A%E5%8F%B0%E6%B9%BE%E5%8F%98%E6%88%90%E2%80%9C%E5%9C%B0%E7%8B%B1%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "",
+       "time": "",
+       "hot": "780.82w"
+      },
+      {
+       "title": "“卖导弹的小姐姐”又来中国航展了",
+       "url": "https://www.baidu.com/s?wd=%E2%80%9C%E5%8D%96%E5%AF%BC%E5%BC%B9%E7%9A%84%E5%B0%8F%E5%A7%90%E5%A7%90%E2%80%9D%E5%8F%88%E6%9D%A5%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "",
+       "time": "",
+       "hot": "771.42w"
+      },
+      {
+       "title": "向“新”转型 为世界提供发展新范式",
+       "url": "https://www.baidu.com/s?wd=%E5%90%91%E2%80%9C%E6%96%B0%E2%80%9D%E8%BD%AC%E5%9E%8B+%E4%B8%BA%E4%B8%96%E7%95%8C%E6%8F%90%E4%BE%9B%E5%8F%91%E5%B1%95%E6%96%B0%E8%8C%83%E5%BC%8F&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "",
+       "time": "",
+       "hot": "761.74w"
+      },
+      {
+       "title": "两张相隔30年的照片让人绷不住了",
+       "url": "https://www.baidu.com/s?wd=%E4%B8%A4%E5%BC%A0%E7%9B%B8%E9%9A%9430%E5%B9%B4%E7%9A%84%E7%85%A7%E7%89%87%E8%AE%A9%E4%BA%BA%E7%BB%B7%E4%B8%8D%E4%BD%8F%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "",
+       "time": "",
+       "hot": "752.34w"
+      },
+      {
+       "title": "“请4休9”拼假模式走红",
+       "url": "https://www.baidu.com/s?wd=%E2%80%9C%E8%AF%B74%E4%BC%919%E2%80%9D%E6%8B%BC%E5%81%87%E6%A8%A1%E5%BC%8F%E8%B5%B0%E7%BA%A2&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "",
+       "time": "",
+       "hot": "742.63w"
+      },
+      {
+       "title": "《流浪地球3》首支片段发布",
+       "url": "https://www.baidu.com/s?wd=%E3%80%8A%E6%B5%81%E6%B5%AA%E5%9C%B0%E7%90%833%E3%80%8B%E9%A6%96%E6%94%AF%E7%89%87%E6%AE%B5%E5%8F%91%E5%B8%83&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "",
+       "time": "",
+       "hot": "733.31w"
+      },
+      {
+       "title": "“178厘米儿子不满14岁还得挂儿科”",
+       "url": "https://www.baidu.com/s?wd=%E2%80%9C178%E5%8E%98%E7%B1%B3%E5%84%BF%E5%AD%90%E4%B8%8D%E6%BB%A114%E5%B2%81%E8%BF%98%E5%BE%97%E6%8C%82%E5%84%BF%E7%A7%91%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "",
+       "time": "",
+       "hot": "723.47w"
+      },
+      {
+       "title": "现在的馒头界早已是next level",
+       "url": "https://www.baidu.com/s?wd=%E7%8E%B0%E5%9C%A8%E7%9A%84%E9%A6%92%E5%A4%B4%E7%95%8C%E6%97%A9%E5%B7%B2%E6%98%AFnext+level&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "",
+       "time": "",
+       "hot": "714.31w"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "微博热搜",
+     "count": 6,
+     "items": [
+      {
+       "title": "顺丰被曝明知骗局仍配合发货",
+       "url": "https://s.weibo.com/weibo?q=%E9%A1%BA%E4%B8%B0%E8%A2%AB%E6%9B%9D%E6%98%8E%E7%9F%A5%E9%AA%97%E5%B1%80%E4%BB%8D%E9%85%8D%E5%90%88%E5%8F%91%E8%B4%A7",
+       "summary": "",
+       "time": "",
+       "hot": "123.4w"
+      },
+      {
+       "title": "国防部回应解放军2027年攻台",
+       "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E9%98%B2%E9%83%A8%E5%9B%9E%E5%BA%94%E8%A7%A3%E6%94%BE%E5%86%9B2027%E5%B9%B4%E6%94%BB%E5%8F%B0",
+       "summary": "",
+       "time": "",
+       "hot": "85.2w"
+      },
+      {
+       "title": "新模式新业态激发就业新机遇",
+       "url": "https://s.weibo.com/weibo?q=%E6%96%B0%E6%A8%A1%E5%BC%8F%E6%96%B0%E4%B8%9A%E6%80%81%E6%BF%80%E5%8F%91%E5%B0%B1%E4%B8%9A%E6%96%B0%E6%9C%BA%E9%81%87",
+       "summary": "",
+       "time": "",
+       "hot": "71.1w"
+      },
+      {
+       "title": "苏醒回应被后会友期换掉",
+       "url": "https://s.weibo.com/weibo?q=%E8%8B%8F%E9%86%92%E5%9B%9E%E5%BA%94%E8%A2%AB%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E6%8D%A2%E6%8E%89",
+       "summary": "",
+       "time": "",
+       "hot": "69.9w"
+      },
+      {
+       "title": "大众理想小米三足鼎立",
+       "url": "https://s.weibo.com/weibo?q=%E5%A4%A7%E4%BC%97%E7%90%86%E6%83%B3%E5%B0%8F%E7%B1%B3%E4%B8%89%E8%B6%B3%E9%BC%8E%E7%AB%8B",
+       "summary": "",
+       "time": "",
+       "hot": "69.7w"
+      },
+      {
+       "title": "王子璇当了6天领队留下1100块钱",
+       "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E5%AD%90%E7%92%87%E5%BD%93%E4%BA%866%E5%A4%A9%E9%A2%86%E9%98%9F%E7%95%99%E4%B8%8B1100%E5%9D%97%E9%92%B1",
+       "summary": "",
+       "time": "",
+       "hot": "68.4w"
+      }
+     ],
+     "error": ""
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "total": 68,
+  "sources": 10,
+  "sections": 3
+ },
+ "errors": [
+  "每日 60 秒: HTTP 429"
+ ]
+}
