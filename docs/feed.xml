@@ -5,7 +5,14 @@
   <link>https://allureluoli.github.io/auto_news/</link>
   <description>每天 7 点自动汇总的科技、技术与热榜速览</description>
   <language>zh-CN</language>
-  <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0800</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0800</lastBuildDate>
+  <item>
+    <title>12.10 新闻早报</title>
+    <link>https://allureluoli.github.io/auto_news/day/2026-12-10/</link>
+    <guid isPermaLink="true">https://allureluoli.github.io/auto_news/day/2026-12-10/</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
+    <description>68 条 · 全国铁路 12 月 28 日起实行新的列车运行图；京沪高铁再提速，列车将全部按时速 350 公里高标运行</description>
+  </item>
   <item>
     <title>12.09 新闻早报</title>
     <link>https://allureluoli.github.io/auto_news/day/2026-12-09/</link>
@@ -207,13 +214,6 @@
     <link>https://allureluoli.github.io/auto_news/day/2026-11-10/</link>
     <guid isPermaLink="true">https://allureluoli.github.io/auto_news/day/2026-11-10/</guid>
     <pubDate>Tue, 10 Nov 2026 00:00:00 +0800</pubDate>
-    <description>68 条 · </description>
-  </item>
-  <item>
-    <title>11.09 新闻早报</title>
-    <link>https://allureluoli.github.io/auto_news/day/2026-11-09/</link>
-    <guid isPermaLink="true">https://allureluoli.github.io/auto_news/day/2026-11-09/</guid>
-    <pubDate>Mon, 09 Nov 2026 00:00:00 +0800</pubDate>
     <description>68 条 · </description>
   </item>
 </channel>

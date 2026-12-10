@@ -1,0 +1,601 @@
+{
+ "date": "2026-12-10",
+ "weekday": "星期四",
+ "generated_at": "2026-12-10T19:09:25+08:00",
+ "brief": {
+  "date": "2026-12-10",
+  "tip": "与其追马不如种草，让自己变得更优秀，当你盛开时蝴蝶自来，美好也会不期而遇",
+  "items": [
+   "全国铁路 12 月 28 日起实行新的列车运行图；京沪高铁再提速，列车将全部按时速 350 公里高标运行",
+   "统计局：11 月份居民消费价格同比上涨 0.6%；工业生产者出厂价格同比上涨 5.3%",
+   "黄金饰品价格由上月上涨 4.5% 转为下降 8.5%，为 2022 年 3 月以来首次转降",
+   "多地推进闲置公物再利用：从千吨级科考船到铝合金窗框，材尽其用",
+   "余额宝 7 日年化收益率跌破 0.8%：1 万元日收益仅 0.22 元左右，12 年前万元日收益一度接近 1.8 元",
+   "我国商业核聚变再迎突破：实现 11339 秒稳态运行，运行时长较年初提升 7.5 倍",
+   "元宇宙领域首个国标立项，我国将建立全国统一的数字人身份标识体系",
+   "月球上有液态水活动记录，南大科研团队从一粒微米级月壤中找到关键线索",
+   "香港联交所宣布 12 月 14 日上午 9 时起取消恒大汽车上市地位",
+   "瑞银亿万富豪报告：中国内地亿万富豪增至 562 位，比 2025 年增加 92 人，总财富增长 29.3%",
+   "韩国宇宙航空厅宣布，韩国将建造第二座航天中心，发展可重复使用火箭",
+   "研究显示：全球约有 6.35 亿人受到腰痛困扰，占全球人口近 8%，女性患病率比男性高约 63%",
+   "马来西亚拟建两套 AI 系统，一套用中国技术，另一套用美国技术",
+   "美国纽约加强地铁安全：每日增派 100 名警员，国民警卫队覆盖超 200 座车站",
+   "特朗普 “战争部” 改名计划告吹：美国 “战争部” 更名条款被删除，改名耗资可能高达 1.25 亿美元"
+  ]
+ },
+ "sections": [
+  {
+   "cat": "科技资讯",
+   "en": "TECHNOLOGY",
+   "count": 25,
+   "sources": [
+    {
+     "name": "IT之家",
+     "count": 8,
+     "items": [
+      {
+       "title": "通义千问发布 Qwen-SVG：用纯 SVG 代码统一生成图像、视频、文字与音频",
+       "url": "https://www.ithome.com/1/040/101.htm",
+       "summary": "通义千问团队今日发文，提出新的技术思路，也就是 Qwen-SVG 技术。这是一种以纯代码统一生成视觉、语言与音频的多模态技术方案。 该技术通过结构化代码描述图像、视频、文字和声音，并将四类内容整合到同一份…",
+       "time": "11:08",
+       "hot": ""
+      },
+      {
+       "title": "小米卢伟冰：2026 年手机行业迎来前所未有的挑战，过去一年内存成本暴涨近 4 倍",
+       "url": "https://www.ithome.com/1/040/100.htm",
+       "summary": "在今晚的小米 18 旗舰新品发布会上，小米集团合伙人 / 总裁、手机部总裁、小米品牌总经理卢伟冰登台主讲。 卢伟冰表示， 2026 年，手机行业迎来了前所未有的挑战 。他分享的数据显示， 过去一年内存成本暴…",
+       "time": "11:06",
+       "hot": ""
+      },
+      {
+       "title": "低过连续包年：QQ 音乐豪华绿钻 144 元 / 年、12 元 / 月官方再返场",
+       "url": "https://www.ithome.com/1/040/099.htm",
+       "summary": "QQ 音乐豪华绿钻会员年卡官方售价为 240 元，日常连续包年大促价 158 元（第二年自动续费价 180 元）。 今日下单到手仅需 144 元，折合 12 元 / 月： 天猫 QQ 音乐 豪华绿钻年卡 折合 12 元 / 月 144 元…",
+       "time": "11:02",
+       "hot": ""
+      },
+      {
+       "title": "2799 元：雷蛇飓兽 V3 专业版 Signature Edition 手柄开售，支持 PS5/PC",
+       "url": "https://www.ithome.com/1/040/098.htm",
+       "summary": "雷蛇飓兽 V3 专业版 Signature Edition 手柄今日于京东平台开售，新品拥有 PlayStation 官方认证，兼容 PS5/PC 平台， 售价 2799 元 。 据介绍，这款手柄采用锻造镁…",
+       "time": "10:57",
+       "hot": ""
+      },
+      {
+       "title": "宜家首款智能恒温器 Liljebagge 发售，支持 Matter over Thread",
+       "url": "https://www.ithome.com/1/040/096.htm",
+       "summary": "宜家（IKEA）首款智能恒温器 Liljebagge 已经在德国等市场发售，德国官网目前标价为 14.99 欧元 （IT之家注：现汇率约合 109 元人民币） ，瑞典市场为 199 瑞典克朗。 Liljeb…",
+       "time": "10:53",
+       "hot": ""
+      },
+      {
+       "title": "全志科技：已经实现 12nm 产品量产并积极推进 6nm 平台开发",
+       "url": "https://www.ithome.com/1/040/094.htm",
+       "summary": "珠海全志科技股份有限公司今日发布投资者关系活动记录表，有投资者提问公司在支撑端侧 AI 的产品平台上有什么布局。 全志科技官方回应称，公司正持续推进 12nm、6nm 等工艺平台产品的研发与落地。目前， 公…",
+       "time": "10:42",
+       "hot": ""
+      },
+      {
+       "title": "雷诺与吉利扩大合作，将在阿根廷、韩国和巴西拓展汽车品牌分销业务",
+       "url": "https://www.ithome.com/1/040/093.htm",
+       "summary": "雷诺集团今天宣布与吉利汽车集团签署新战略合作协议，进一步加强双方的合作伙伴关系。 IT之家从官方新闻稿获悉，雷诺阿根廷将成为吉利汽车品牌新能源车型（包含混合动力、插电式混合动力和纯电动车型）在阿根廷的官方经…",
+       "time": "10:38",
+       "hot": ""
+      },
+      {
+       "title": "联发科 11 月销售额 715 亿元新台币，同比增长 52.5%",
+       "url": "https://www.ithome.com/1/040/079.htm",
+       "summary": "联发科今日发布公告，2026 年 11 月销售额 715 亿元新台币 （IT之家注：现汇率约合 144.64 亿元人民币） ， 同比增长 52.5% 。 联发科 2026 年 1~11 月累计销售额 5,9…",
+       "time": "10:27",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "少数派",
+     "count": 6,
+     "items": [
+      {
+       "title": "一日一技｜借 ESP8266 实现 NAS 远程开机",
+       "url": "https://sspai.com/post/117393",
+       "summary": "用 Cloudflare Worker 当外网按钮和状态机，用一块 ESP8266 当信使发 Wake-on-LAN。",
+       "time": "14:10",
+       "hot": ""
+      },
+      {
+       "title": "冬天也不用裹成球，这是你需要了解的冬季穿衣指南",
+       "url": "https://sspai.com/post/93614",
+       "summary": "你必须要知道的秋衣外穿和 ECWCS 穿衣系统的细节。",
+       "time": "11:32",
+       "hot": ""
+      },
+      {
+       "title": "派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等",
+       "url": "https://sspai.com/post/120288",
+       "summary": "字节扣子将更名为 TRAE 轻量版、昆仑万维发布全球首个全音频一体化模型 SkyAudio 等。",
+       "time": "08:15",
+       "hot": ""
+      },
+      {
+       "title": "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法",
+       "url": "https://sspai.com/post/120244",
+       "summary": "在近期举行的一场AppleatWork活动上，咖啡品牌三顿半向我们讲起了一件看似简单的事：在品牌发起的回收咖啡空罐的长期计划「返航计划」中，如何数清从用户手中回收上来的咖啡空罐。不过，三顿半的咖啡空罐 ...",
+       "time": "17:30",
+       "hot": ""
+      },
+      {
+       "title": "当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事",
+       "url": "https://sspai.com/post/120224",
+       "summary": "由中央广播电视总台联合广东省人民政府打造的2026鸿蒙星光盛典在深圳湾体育中心「春茧」落幕。操作系统向来是藏在屏幕背后、晦涩枯燥的底层工程，把这样一件事连续两年搬上大众文艺晚会的舞台，本 ...",
+       "time": "15:00",
+       "hot": ""
+      },
+      {
+       "title": "城市漫步指南｜四探霓虹：东京、箱根、金泽和名古屋",
+       "url": "https://sspai.com/post/120073",
+       "summary": "",
+       "time": "10:41",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "Solidot",
+     "count": 6,
+     "items": [
+      {
+       "title": "Anthropic CEO Dario Amodei 亲自批准从影子图书馆 BT 下载盗版电子书",
+       "url": "https://www.solidot.org/story?sid=86134",
+       "summary": "Dario Amodei 在任职 OpenAI 以及联合创办 Anthropic 期间亲自批准了从影子图书馆如 LibGen 下载盗版电子书。根据最新解密法庭文件和诉状：Dario Amodei 在 OpenAI 任职期间直接访问了 Lib…",
+       "time": "18:52",
+       "hot": ""
+      },
+      {
+       "title": "Google 称 13 台量子计算机能在 21 秒内破解一个比特币私钥",
+       "url": "https://www.solidot.org/story?sid=86133",
+       "summary": "Google Quantum AI 和瑞典皇家理工学院的研究人员发表论文估计，13 台联网量子计算机可在 21 秒内破解比特币私钥；将在交易确认前恢复私钥的理论概率从 61.4% 提高至 96.6%。当然目前量子计算机还不存在，而比特币开发…",
+       "time": "17:37",
+       "hot": ""
+      },
+      {
+       "title": "《Spaceballs：The New One》将于 2027 年 4 月上映",
+       "url": "https://www.solidot.org/story?sid=86132",
+       "summary": "1987 年上映的邪典电影《太空炮弹（Spaceballs）》在 40 年后迎来了它的续集。续集《Spaceballs：The New One》公布了首支预告片，它将于 2027 年 4 月 23 日上映。第一部原班人马再次回归，其中包括…",
+       "time": "16:43",
+       "hot": ""
+      },
+      {
+       "title": "Toba 超级火山部分区域有再次喷发潜力",
+       "url": "https://www.solidot.org/story?sid=86131",
+       "summary": "大约 7.4 万年前，苏门答腊岛 Toba 火山口发生了一次导致地球温度下降数摄氏度的超级火山喷发，这次喷发被认为是过去 260 万年规模最大的一次火山喷发。这次喷发喷出了约 5,300 立方公里的岩浆，东南亚大部分地区被火山灰和火山岩浮石…",
+       "time": "15:34",
+       "hot": ""
+      },
+      {
+       "title": "上海公司称其超导托卡马克装置等离子体稳态运行三小时",
+       "url": "https://www.solidot.org/story?sid=86130",
+       "summary": "总部位于上海的能量奇点发表新闻稿称，“全球首台全高温超导托卡马克洪荒70取得重大实验进展，成功实现 1000 万度、11339 秒稳态长脉冲等离子体运行。该结果在洪荒70第 10534 次实验中取得：等离子体连续运行约 3 小时 9 分钟，…",
+       "time": "14:29",
+       "hot": ""
+      },
+      {
+       "title": "Valve 更新 Steam 客户端支持后量子加密",
+       "url": "https://www.solidot.org/story?sid=86128",
+       "summary": "Valve 公司对 NSA 以及 AI 公司发出的警告和建议迅速做出反应，它释出了 Steam 客户端的 Beta 版本，主要变化是更新了加密算法，在持久客户端连接中支持后量子 ML-KEM 密钥交换算法。这是进行中的 Steam 向后量子…",
+       "time": "22:06",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "The Verge",
+     "count": 5,
+     "items": [
+      {
+       "title": "Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs",
+       "url": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
+       "summary": "Nvidia is finally releasing its new latency-reducing technology, Reflex 2, almost two years after first announcing it. W…",
+       "time": "17:27",
+       "hot": ""
+      },
+      {
+       "title": "House House confirms it pulled Untitled Goose Game from Xbox",
+       "url": "https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott",
+       "summary": "Untitled Goose Game developer House House has delisted the game from the Xbox Store in line with the Palestinian-led BDS…",
+       "time": "08:46",
+       "hot": ""
+      },
+      {
+       "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+       "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in…",
+       "time": "07:19",
+       "hot": ""
+      },
+      {
+       "title": "Dune: Part Three ends the trilogy in breathtaking form",
+       "url": "https://www.theverge.com/entertainment/1052942/dune-part-three-review",
+       "summary": "With each of his previous Dune films, Denis Villeneuve managed to realize Frank Herbert's fantastical world of spice-fue…",
+       "time": "05:43",
+       "hot": ""
+      },
+      {
+       "title": "Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out",
+       "url": "https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered",
+       "summary": "Last year, Baseus introduced a dash cam designed to record incidents outside your vehicle while it was left parked and u…",
+       "time": "05:30",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    }
+   ]
+  },
+  {
+   "cat": "技术社区",
+   "en": "DEVELOPERS",
+   "count": 21,
+   "sources": [
+    {
+     "name": "Hacker News",
+     "count": 8,
+     "items": [
+      {
+       "title": "The internet needs new locks. Don't let NSA pick them",
+       "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+       "summary": "",
+       "time": "02:16",
+       "hot": "1113 分 · 430 评论"
+      },
+      {
+       "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+       "url": "https://twitter.com/i/trending/2130681329087906197",
+       "summary": "https://torrentfreak.com/images/concord-anthropic-tac.pdf",
+       "time": "02:43",
+       "hot": "999 分 · 546 评论"
+      },
+      {
+       "title": "After Oakland installed classroom air purifiers, kids missed less school",
+       "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+       "summary": "",
+       "time": "05:16",
+       "hot": "616 分 · 296 评论"
+      },
+      {
+       "title": "Theta – A foundation model trained on neural network weights directly",
+       "url": "https://weightspacelabs.ai/theta/",
+       "summary": "",
+       "time": "22:59",
+       "hot": "556 分 · 180 评论"
+      },
+      {
+       "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+       "url": "https://olo-desktop.com/",
+       "summary": "",
+       "time": "05:29",
+       "hot": "453 分 · 225 评论"
+      },
+      {
+       "title": "Ask HN: What are the best resources/examples for writing well?",
+       "url": "https://news.ycombinator.com/item?id=50820868",
+       "summary": "In this age of AI and machine-written text, it can be hard to find suitable resources and examples to learn fr…",
+       "time": "18:29",
+       "hot": "375 分 · 229 评论"
+      },
+      {
+       "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+       "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+       "summary": "",
+       "time": "12:24",
+       "hot": "349 分 · 249 评论"
+      },
+      {
+       "title": "Run iOS 27 as an App on Android",
+       "url": "https://github.com/tiann/iDroid",
+       "summary": "",
+       "time": "12:39",
+       "hot": "305 分 · 114 评论"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "GitHub Trending",
+     "count": 8,
+     "items": [
+      {
+       "title": "langbot-app/LangBot",
+       "url": "https://github.com/langbot-app/LangBot",
+       "summary": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for…",
+       "time": "",
+       "hot": "Python · +265 stars today"
+      },
+      {
+       "title": "magnitudedev/magnitude",
+       "url": "https://github.com/magnitudedev/magnitude",
+       "summary": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs an…",
+       "time": "",
+       "hot": "Rust · +1,598 stars today"
+      },
+      {
+       "title": "mksglu/context-mode",
+       "url": "https://github.com/mksglu/context-mode",
+       "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 s…",
+       "time": "",
+       "hot": "JavaScript · +114 stars today"
+      },
+      {
+       "title": "forcedotcom/sf-skills",
+       "url": "https://github.com/forcedotcom/sf-skills",
+       "summary": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, com…",
+       "time": "",
+       "hot": "Python · +4 stars today"
+      },
+      {
+       "title": "NousResearch/hermes-agent",
+       "url": "https://github.com/NousResearch/hermes-agent",
+       "summary": "The agent that grows with you",
+       "time": "",
+       "hot": "Python · +376 stars today"
+      },
+      {
+       "title": "hindsightai/hindsight",
+       "url": "https://github.com/hindsightai/hindsight",
+       "summary": "Hindsight: Agent Memory That Learns",
+       "time": "",
+       "hot": "Python · +1,573 stars today"
+      },
+      {
+       "title": "XiaomingX/ai-money-maker-handbook",
+       "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+       "summary": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to lever…",
+       "time": "",
+       "hot": "CSS · +232 stars today"
+      },
+      {
+       "title": "zed-industries/gpui",
+       "url": "https://github.com/zed-industries/gpui",
+       "summary": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+       "time": "",
+       "hot": "Rust · +918 stars today"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "InfoQ 中文",
+     "count": 5,
+     "items": [
+      {
+       "title": "跑分不及GPT Image 2.6，但网友实测发现 Nano Banana 3 更有生产力",
+       "url": "https://www.infoq.cn/article/PZOkZFrteRTrU2H4XtDH?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "18:41",
+       "hot": ""
+      },
+      {
+       "title": "AI 时代的设计生产一体化：企业级 UI 代码高可用交付实践｜AICon北京",
+       "url": "https://www.infoq.cn/article/Z5w2Ny3cGuYqV0XBjkPv?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "15:00",
+       "hot": ""
+      },
+      {
+       "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+       "url": "https://www.infoq.cn/article/ISMkoZNtxhHdZz5YcRG0?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "14:57",
+       "hot": ""
+      },
+      {
+       "title": "Claude 写了 800 行脚完成迁移，备份却挂了 48 小时：Yelp 复盘 EKS 上云的隐藏风险",
+       "url": "https://www.infoq.cn/article/CNexhxQG6zPA3WLMQH6K?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "14:00",
+       "hot": ""
+      },
+      {
+       "title": "Vercel 为 Agent 重做 UI 基础设施：React、Vue、Svelte 共用一套行为",
+       "url": "https://www.infoq.cn/article/WWjEM1e1DwkN2rurjtje?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "13:00",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    }
+   ]
+  },
+  {
+   "cat": "热点",
+   "en": "TRENDING",
+   "count": 22,
+   "sources": [
+    {
+     "name": "知乎热榜",
+     "count": 8,
+     "items": [
+      {
+       "title": "为什么普通的中国厨师在美国纽约遭殴打致死，会引发纽约市长、美国总统和首富伊隆•马斯克的关注？",
+       "url": "https://www.zhihu.com/question/2113327399152764553",
+       "summary": "华人厨师遭少年围殴致死，特朗普：纽约当局若求助，我们就会立即行动，让纽约摆脱犯罪。 华人厨师梁杰财之死：亚裔为何走上纽约街头_凤凰网https://original.ifeng.com/c/8yiN1eHJLAK 特朗普…",
+       "time": "",
+       "hot": "热度 1"
+      },
+      {
+       "title": "怎样看待泰山挑山工抬3000斤变压器上南天门这件事？",
+       "url": "https://www.zhihu.com/question/2113635062289847234",
+       "summary": "1、多数人感动于团结就是力量，人心齐泰山移，是令人敬佩的行为。 2、60多人的队伍里基本都是老人，两鬓斑白，还要为生计奔波，看上去让人很心疼。 3、也有人认为拿钱办事，这个任务给了挑山工挣钱的机会。 4、也有人质疑202…",
+       "time": "",
+       "hot": "热度 2"
+      },
+      {
+       "title": "中国选手张云翼在Excel世界锦标赛决赛中夺冠，Excel竞赛究竟比什么？为啥也能成为一项竞技运动？",
+       "url": "https://www.zhihu.com/question/2113966645064623805",
+       "summary": "大象新闻记者 刘鑫 12个人，40分钟，用Excel修复一台坏掉的游戏机。 当地时间12月2日，2026年微软Excel世界锦标赛决赛在美国拉斯维加斯举行。中国选手张云翼在最后不到两分钟的时间里，从780分跃至840分，…",
+       "time": "",
+       "hot": "热度 3"
+      },
+      {
+       "title": "公司承诺工作满十年发黄金胸章，拖了半年没发，女子称金价降了已亏几千块，希望把差价补上，公司应该补吗？",
+       "url": "https://www.zhihu.com/question/2113958733361438845",
+       "summary": "近日，在杭州一家医疗器械公司当操作工的冯女士向记者介绍道，公司有员工长期服务奖励，目前她已经工作十一年，应获得一枚10克的黄金胸章，4月份公司开年会的时候曾向员工承诺会发，但是，目前距离年会结束已半年多，自己仍未收到。…",
+       "time": "",
+       "hot": "热度 4"
+      },
+      {
+       "title": "美国顶流主播「甲亢哥」吃西湖醋鱼吃到后空翻，称这是完美的菜，这道菜符合多数外国食客的口味吗？",
+       "url": "https://www.zhihu.com/question/2113713744870166806",
+       "summary": "【#甲亢哥西湖醋鱼吃到后空翻##甲亢哥说美国人会喜欢西湖醋鱼# 】12月8日，美国顶流主播“甲亢哥”来到杭州。当天下午，他在社交平台上开启直播。视频中，他特意换上古装，坐在西湖游船里打卡了三潭印月、雷峰塔，还品尝了西湖醋…",
+       "time": "",
+       "hot": "热度 5"
+      },
+      {
+       "title": "美国众议院全体起立，为梁杰财默哀，多名亚裔手持梁杰财黑白照片，为什么说「梁杰财全国行动日」很有必要？",
+       "url": "https://www.zhihu.com/question/2114030240708220268",
+       "summary": "美国众议院全体起立，为梁杰财默哀，多名亚裔手持梁杰财黑白照片；12月12日美国将举行“梁杰财全国行动日”_中国_工作_华裔https://m.sohu.com/a/1112305244_121443915?scm=100…",
+       "time": "",
+       "hot": "热度 6"
+      },
+      {
+       "title": "为什么很多年纪大的人夹菜喜欢在盘子里翻来覆去，夹起来又放下去，反复几次才夹起来吃？",
+       "url": "https://www.zhihu.com/question/6386058711",
+       "summary": "",
+       "time": "",
+       "hot": "热度 7"
+      },
+      {
+       "title": "「夹紧屁股」网红助眠法引热议，这种方法真的有用吗？背后原理是什么？",
+       "url": "https://www.zhihu.com/question/2113285132669010428",
+       "summary": "翻来覆去、脑子不停“放电影”，数羊数到羊都“下班”了，自己却依然清醒。最近，网上流传一个零成本的助眠小方法：睡不着，试试夹紧屁股。不少人乍一听觉得好笑——这个说法听着有点离谱，它究竟是靠谱的放松技巧，还是博眼球的段子？…",
+       "time": "",
+       "hot": "热度 8"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "百度热搜",
+     "count": 8,
+     "items": [
+      {
+       "title": "华春莹代表中国政府赠送“和韵梅瓶”",
+       "url": "https://www.baidu.com/s?wd=%E5%8D%8E%E6%98%A5%E8%8E%B9%E4%BB%A3%E8%A1%A8%E4%B8%AD%E5%9B%BD%E6%94%BF%E5%BA%9C%E8%B5%A0%E9%80%81%E2%80%9C%E5%92%8C%E9%9F%B5%E6%A2%85%E7%93%B6%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "9日，中国外交部副部长华春莹在香港代表中国政府向国际调解院赠送“和韵梅瓶”。该瓷瓶采用龙泉青瓷技艺制作，寓意和合共生、韵致悠长。华春莹表示，希望国际调解院在磨砺中积累声誉，成为担当重任的国际争端解决“大器”。",
+       "time": "",
+       "hot": "780.98w"
+      },
+      {
+       "title": "抢跑胖东来 郑州酒店老板们杀疯了",
+       "url": "https://www.baidu.com/s?wd=%E6%8A%A2%E8%B7%91%E8%83%96%E4%B8%9C%E6%9D%A5+%E9%83%91%E5%B7%9E%E9%85%92%E5%BA%97%E8%80%81%E6%9D%BF%E4%BB%AC%E6%9D%80%E7%96%AF%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "目前，关于郑州胖东来最新的说法是2027年3、4月或将开业。为抢抓胖东来流量，郑州东站周边酒店老板们提前全链路卡位，有商户甚至一次性交清十年房租拼服务。此前，该商圈因高铁枢纽优势竞争已白热化。",
+       "time": "",
+       "hot": "771.35w"
+      },
+      {
+       "title": "中式生活何以走红海外",
+       "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%BC%8F%E7%94%9F%E6%B4%BB%E4%BD%95%E4%BB%A5%E8%B5%B0%E7%BA%A2%E6%B5%B7%E5%A4%96&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "从喝热水、穿拖鞋，到看国产剧、学习中文、来华旅游，海外社交媒体上的“Becoming Chinese”（成为中国人）热潮正让更多人关注中国文化。",
+       "time": "",
+       "hot": "761.82w"
+      },
+      {
+       "title": "适当提高退休人员基本养老金",
+       "url": "https://www.baidu.com/s?wd=%E9%80%82%E5%BD%93%E6%8F%90%E9%AB%98%E9%80%80%E4%BC%91%E4%BA%BA%E5%91%98%E5%9F%BA%E6%9C%AC%E5%85%BB%E8%80%81%E9%87%91&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "中央经济工作会议在北京举行。会议部署明年经济工作，强调加强民生保障与促进共同富裕。会议明确，将提高劳动报酬和居民收入“两个比重”，适当提高城乡居民基础养老金和退休人员基本养老金，年底前向几类困难群众发放一次性生活补助。",
+       "time": "",
+       "hot": "752.19w"
+      },
+      {
+       "title": "中央经济工作会议：大力提振消费",
+       "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%EF%BC%9A%E5%A4%A7%E5%8A%9B%E6%8F%90%E6%8C%AF%E6%B6%88%E8%B4%B9&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "中央经济工作会议在北京举行。会议指出，要全面客观认识经济发展实际状况，切实增强高质量发展底气。会议要求抓好明年经济工作任务落实，扩大优质商品和服务供给，大力提振消费，积极扩大有效投资，推动产业提质升级，并防范化解重点领域…",
+       "time": "",
+       "hot": "742.6w"
+      },
+      {
+       "title": "“打飞的”上下班的时代要来了吗",
+       "url": "https://www.baidu.com/s?wd=%E2%80%9C%E6%89%93%E9%A3%9E%E7%9A%84%E2%80%9D%E4%B8%8A%E4%B8%8B%E7%8F%AD%E7%9A%84%E6%97%B6%E4%BB%A3%E8%A6%81%E6%9D%A5%E4%BA%86%E5%90%97&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "2026年，记者探访2026中国航展发现，已有众多新型航空器制造完成。针对低空经济时代何时到来、eVTOL（电动垂直起降航空器）何时“上路”及适用场景等疑问，视频对“空中通勤”离普通人的距离进行了探讨。",
+       "time": "",
+       "hot": "733.39w"
+      },
+      {
+       "title": "国医大师许润三逝世 享年100岁",
+       "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%8C%BB%E5%A4%A7%E5%B8%88%E8%AE%B8%E6%B6%A6%E4%B8%89%E9%80%9D%E4%B8%96+%E4%BA%AB%E5%B9%B4100%E5%B2%81&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "国医大师许润三工作室12月9日发布讣告：第三届国医大师、首都国医名师、著名中医妇科专家，中日友好医院中医妇科创建者、原主任、主任医师，全国老中医药专家学术经验继承工作指导老师，享受国务院政府特殊津贴专家许润三教授，因病于2026年12月8日…",
+       "time": "",
+       "hot": "723.37w"
+      },
+      {
+       "title": "东北人把冰玩出了花",
+       "url": "https://www.baidu.com/s?wd=%E4%B8%9C%E5%8C%97%E4%BA%BA%E6%8A%8A%E5%86%B0%E7%8E%A9%E5%87%BA%E4%BA%86%E8%8A%B1&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "东北人在冬天展现出惊人的创意与乐趣。他们利用零下二十多度的严寒，将水冻成冰，制作出带有榫卯结构的立式大冰箱、能转动的纯冰滚筒洗衣机、马卡龙色的滑盖大冰柜以及小冰桌凳等。",
+       "time": "",
+       "hot": "714.05w"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "微博热搜",
+     "count": 6,
+     "items": [
+      {
+       "title": "网红让老人喝西梅汁致其腹泻并录像",
+       "url": "https://s.weibo.com/weibo?q=%E7%BD%91%E7%BA%A2%E8%AE%A9%E8%80%81%E4%BA%BA%E5%96%9D%E8%A5%BF%E6%A2%85%E6%B1%81%E8%87%B4%E5%85%B6%E8%85%B9%E6%B3%BB%E5%B9%B6%E5%BD%95%E5%83%8F",
+       "summary": "",
+       "time": "",
+       "hot": "111.5w"
+      },
+      {
+       "title": "梁杰财表弟最新发声",
+       "url": "https://s.weibo.com/weibo?q=%E6%A2%81%E6%9D%B0%E8%B4%A2%E8%A1%A8%E5%BC%9F%E6%9C%80%E6%96%B0%E5%8F%91%E5%A3%B0",
+       "summary": "",
+       "time": "",
+       "hot": "110.7w"
+      },
+      {
+       "title": "AI赋能千行百业激活消费新动能",
+       "url": "https://s.weibo.com/weibo?q=AI%E8%B5%8B%E8%83%BD%E5%8D%83%E8%A1%8C%E7%99%BE%E4%B8%9A%E6%BF%80%E6%B4%BB%E6%B6%88%E8%B4%B9%E6%96%B0%E5%8A%A8%E8%83%BD",
+       "summary": "",
+       "time": "",
+       "hot": "109.1w"
+      },
+      {
+       "title": "被解聘老师称感到寒心丢人",
+       "url": "https://s.weibo.com/weibo?q=%E8%A2%AB%E8%A7%A3%E8%81%98%E8%80%81%E5%B8%88%E7%A7%B0%E6%84%9F%E5%88%B0%E5%AF%92%E5%BF%83%E4%B8%A2%E4%BA%BA",
+       "summary": "",
+       "time": "",
+       "hot": "107.1w"
+      },
+      {
+       "title": "豆包向全国教师赠送6个月会员",
+       "url": "https://s.weibo.com/weibo?q=%E8%B1%86%E5%8C%85%E5%90%91%E5%85%A8%E5%9B%BD%E6%95%99%E5%B8%88%E8%B5%A0%E9%80%816%E4%B8%AA%E6%9C%88%E4%BC%9A%E5%91%98",
+       "summary": "",
+       "time": "",
+       "hot": "103.6w"
+      },
+      {
+       "title": "烟台科技学院 师生互扇巴掌",
+       "url": "https://s.weibo.com/weibo?q=%E7%83%9F%E5%8F%B0%E7%A7%91%E6%8A%80%E5%AD%A6%E9%99%A2%20%E5%B8%88%E7%94%9F%E4%BA%92%E6%89%87%E5%B7%B4%E6%8E%8C",
+       "summary": "",
+       "time": "",
+       "hot": "102.3w"
+      }
+     ],
+     "error": ""
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "total": 68,
+  "sources": 10,
+  "sections": 3
+ },
+ "errors": []
+}
