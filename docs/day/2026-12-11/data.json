@@ -1,0 +1,477 @@
+{
+ "date": "2026-12-11",
+ "weekday": "星期五",
+ "generated_at": "2026-12-11T19:57:25+08:00",
+ "brief": {
+  "date": "",
+  "tip": "",
+  "items": []
+ },
+ "sections": [
+  {
+   "cat": "科技资讯",
+   "en": "TECHNOLOGY",
+   "count": 25,
+   "sources": [
+    {
+     "name": "IT之家",
+     "count": 8,
+     "items": [
+      {
+       "title": "消息称苹果新测 4 款 Pro 机型，明年 iPhone 新机数量或刷记录",
+       "url": "https://www.ithome.com/1/040/733.htm",
+       "summary": "博主 @数码闲聊站 今日爆料，苹果新测了 4 款 Pro 机型， 除了已知的两个无边四曲屏，还会有两个直屏版 ，如果最终量产这个方案，明年 iPhone 新机型的数量有望刷新记录。 IT之家注意到，今日早些…",
+       "time": "11:26",
+       "hot": ""
+      },
+      {
+       "title": "一句话让机器人学会绘画、下棋：宇树 UnitreeRobotSkills 技能库开源，无需训练模型",
+       "url": "https://www.ithome.com/1/040/732.htm",
+       "summary": "宇树科技今日宣布开源机器人技能框架 Unitree RobotSkills ，支持 R1-A7-D 等机器人在开放、复杂的现实环境中完全自主完成多种任务，并进行自我提升。 现在，简单编写一个技能，就能让机器…",
+       "time": "11:21",
+       "hot": ""
+      },
+      {
+       "title": "消息称字节预计先推 Seedance 2.6 模型，接招阿里 HappyWan",
+       "url": "https://www.ithome.com/1/040/731.htm",
+       "summary": "阿里巴巴本周推出 AI 视频生成模型 HappyWan，引发外界关注。据蓝鲸科技今日报道，Seedance 已经在酝酿新模型应战，知情人士称新版本预计不会直接推出 3.0， 而是先推出 Seedance 2…",
+       "time": "11:20",
+       "hot": ""
+      },
+      {
+       "title": "全新雷诺 Kangoo 车型 2027 年 1 月 8 日布鲁塞尔车展全球首发，纯电 Trafic Van E-Tech 同台展出",
+       "url": "https://www.ithome.com/1/040/730.htm",
+       "summary": "雷诺汽车宣布将于 2027 年 1 月 8 日在布鲁塞尔车展上全球首发全新一代 Kangoo 车型。这款轻型商用车将成为雷诺 2027 年的重要新品之一。 2027 年布鲁塞尔车展将于 1 月 8 日至 1…",
+       "time": "11:19",
+       "hot": ""
+      },
+      {
+       "title": "微软 .NET Framework 远程代码执行漏洞已遭利用，国家互联网应急中心发布提醒",
+       "url": "https://www.ithome.com/1/040/723.htm",
+       "summary": "微软 .NET Framework 高危远程代码执行漏洞 CVE-2026-142748（又称 NemesIIS）已出现实际攻击活动，未经身份验证的攻击者可通过发送特制 HTTP 请求，在目标服务器执行任意…",
+       "time": "11:07",
+       "hot": ""
+      },
+      {
+       "title": "仅 887.5g：七彩虹发布 Epoch Air 14 SE 轻薄本，搭载酷睿 5 处理器 315",
+       "url": "https://www.ithome.com/1/040/691.htm",
+       "summary": "七彩虹 (Colorful) 今日面向海外市场发布了 Epoch Air 14 SE 轻薄笔记本电脑。其搭载英特尔酷睿 5 处理器 315， 质量仅 887.5g ， 厚度仅 14.85mm 。 Epoch…",
+       "time": "11:00",
+       "hot": ""
+      },
+      {
+       "title": "大众官宣与合作伙伴联合开发下一代汽车定制芯片，命名 Lambda 51°",
+       "url": "https://www.ithome.com/1/040/689.htm",
+       "summary": "大众汽车集团今日发布公告，计划与技术合作伙伴共同开发面向下一代汽车的定制化芯片。 该芯片系列命名为 Lambda 51° ，将经过设计以满足集团的特定车辆需求。 大众汽车集团将不再针对标准芯片进行软件适配…",
+       "time": "10:57",
+       "hot": ""
+      },
+      {
+       "title": "Anthropic CEO 达里奥谈减压秘诀：把重大决定讲给自己的马听",
+       "url": "https://www.ithome.com/1/040/688.htm",
+       "summary": "Anthropic CEO 达里奥 · 阿莫代伊当选《时代》杂志 2026 年年度人物。 在《时代》为其撰写的长篇人物特写中，达里奥透露了他自身一个不同寻常的习惯：每当前往意大利的度假屋时，他会把一些重大决…",
+       "time": "10:52",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "少数派",
+     "count": 6,
+     "items": [
+      {
+       "title": "本周看什么 | 最近值得一看的 11 部作品",
+       "url": "https://sspai.com/post/120420",
+       "summary": "☕️TL;DR近期佳作推荐：[韩剧]第二个信号、[电影]目击者约瑟芬、[电影]悲惨世界、[英剧]斯特莱克探案集：奔跑的坟墓、[美剧]伦敦只有谋杀、[英剧]账单全包、[电影]蚊子杯：最后一役、[电影]荒 ...",
+       "time": "18:43",
+       "hot": ""
+      },
+      {
+       "title": "Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案",
+       "url": "https://sspai.com/post/84834",
+       "summary": "",
+       "time": "15:00",
+       "hot": ""
+      },
+      {
+       "title": "AI 时代，孩子还需要培养阅读能力吗？",
+       "url": "https://sspai.com/post/118462",
+       "summary": "人会选择最省力的路径。那时，不仅是 AI 的工作原理，连 AI 的工作产出本身，也将变成「黑箱」。",
+       "time": "10:45",
+       "hot": ""
+      },
+      {
+       "title": "派早报：小米推出多款新品等",
+       "url": "https://sspai.com/post/120372",
+       "summary": "大上科技发布彩色墨水屏手机投屏器 Link2C 等。",
+       "time": "08:43",
+       "hot": ""
+      },
+      {
+       "title": "一日一技｜借 ESP8266 实现 NAS 远程开机",
+       "url": "https://sspai.com/post/117393",
+       "summary": "用 Cloudflare Worker 当外网按钮和状态机，用一块 ESP8266 当信使发 Wake-on-LAN。",
+       "time": "14:10",
+       "hot": ""
+      },
+      {
+       "title": "冬天也不用裹成球，这是你需要了解的冬季穿衣指南",
+       "url": "https://sspai.com/post/93614",
+       "summary": "你必须要知道的秋衣外穿和 ECWCS 穿衣系统的细节。",
+       "time": "11:32",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "Solidot",
+     "count": 6,
+     "items": [
+      {
+       "title": "一高危 Windows 漏洞正被大规模利用",
+       "url": "https://www.solidot.org/story?sid=86144",
+       "summary": "微软本周二释出的例行安全更新修复了一个高危漏洞 CVE-2026-142748 aka NemesIIS。该漏洞影响基于 .NET Framework 的 Web 框架 Microsoft IIS ASP.NET——被用于构建自定义应用。作…",
+       "time": "17:40",
+       "hot": ""
+      },
+      {
+       "title": "旅行者 1 号恢复发送工程数据",
+       "url": "https://www.solidot.org/story?sid=86143",
+       "summary": "12 月 8 日 NASA 旅行者 1 号探测器恢复向地球传回工程数据。该探测器于 11 月 14 日意外停止传输数据，但仍持续发射无法解读的载波信号。这次恢复传回的工程数据/遥测数据能反映探测器当前的运行状态和健康状况。在任务团队对飞行数…",
+       "time": "16:26",
+       "hot": ""
+      },
+      {
+       "title": "泰国反对党领导人成为间谍软件的目标",
+       "url": "https://www.solidot.org/story?sid=86142",
+       "summary": "加拿大多伦多大学公民实验室报告，泰国反对党人民党领导人 Natthaphong Ruengpanyawut 的 iPhone 手机在 2026 年遭到多次入侵。公民实验室的分析认为，手机遭到了 Paragon 公司间谍软件的入侵。从 202…",
+       "time": "16:10",
+       "hot": ""
+      },
+      {
+       "title": "时代杂志年度人物是 Dario Amodei",
+       "url": "https://www.solidot.org/story?sid=86141",
+       "summary": "《时代》杂志的年度人物是 Anthropic 联合创始人兼 CEO Dario Amodei。现年 43 岁的 Amodei 毕业于斯坦福大学。在从 OpenAI 离职后他在 2021 年与妹妹共同创办了 Anthropic。仅仅相隔不到六…",
+       "time": "15:37",
+       "hot": ""
+      },
+      {
+       "title": "《影之刃零》赢得 TGA 最佳动作游戏",
+       "url": "https://www.solidot.org/story?sid=86140",
+       "summary": "《影之刃零》获 TGA 最佳动作游戏奖，成为继 2024 年《黑神话：悟空》之后，第二款获得该奖项的中国国产游戏。《影之刃零》由灵游坊（S-Game）开发，于 10 月 29 日正式发售，是一款融合中国武侠与蒸汽朋克元素的暗黑武侠动作游戏，…",
+       "time": "15:00",
+       "hot": ""
+      },
+      {
+       "title": "亚马逊原住民 750 年前就会制作面包",
+       "url": "https://www.solidot.org/story?sid=86139",
+       "summary": "根据发表在《科学》期刊上的一项亚马逊雨林考古研究，至少在 750 年前原住民社区就已经在用木薯、本地块茎植物和玉米制作并保存面包。面包是人类最古老的食物加工技术之一。来自近东和地中海地区的考古证据表明，面包制作的历史至少可追溯至 1 万 4…",
+       "time": "14:29",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "The Verge",
+     "count": 5,
+     "items": [
+      {
+       "title": "After outcry, Chamberlain decides it doesn’t own your data",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+       "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anyth…",
+       "time": "17:07",
+       "hot": ""
+      },
+      {
+       "title": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
+       "url": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
+       "summary": "Big Walk games studio House House just won the Games for Impact award at The Game Awards, and developer Jake Strasser ha…",
+       "time": "12:51",
+       "hot": ""
+      },
+      {
+       "title": "The Game Awards 2026: All the biggest news and trailers",
+       "url": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements",
+       "summary": "Another edition of The Game Awards has come and gone, and this year it was a jam-packed showcase in more ways than one.…",
+       "time": "12:29",
+       "hot": ""
+      },
+      {
+       "title": "Fallout season 3 streams in the summer",
+       "url": "https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video",
+       "summary": "It's looking like a post-apocalyptic summer in 2027. Amazon revealed that season 3 of its live-action Fallout series wil…",
+       "time": "10:38",
+       "hot": ""
+      },
+      {
+       "title": "The next BioShock is a new shooter called Memento Mori",
+       "url": "https://www.theverge.com/games/1054313/bioshock-memento-mori-remake",
+       "summary": "BioShock is back in a big way. At The Game Awards, 2K announced details about two upcoming BioShock titles: a new game c…",
+       "time": "10:12",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    }
+   ]
+  },
+  {
+   "cat": "技术社区",
+   "en": "DEVELOPERS",
+   "count": 21,
+   "sources": [
+    {
+     "name": "Hacker News",
+     "count": 8,
+     "items": [
+      {
+       "title": "New Danish social network Theta reaches 86k users in two days",
+       "url": "https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/",
+       "summary": "",
+       "time": "19:14",
+       "hot": "955 分 · 436 评论"
+      },
+      {
+       "title": "Evangelion UI",
+       "url": "https://www.ff.bio/ui/evangelion",
+       "summary": "",
+       "time": "02:28",
+       "hot": "797 分 · 145 评论"
+      },
+      {
+       "title": "GitLab pushes a prompt injection to every instance",
+       "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+       "summary": "",
+       "time": "04:13",
+       "hot": "668 分 · 366 评论"
+      },
+      {
+       "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+       "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+       "summary": "",
+       "time": "10:39",
+       "hot": "662 分 · 339 评论"
+      },
+      {
+       "title": "Attention really is all you need",
+       "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+       "summary": "",
+       "time": "04:01",
+       "hot": "642 分 · 210 评论"
+      },
+      {
+       "title": "Is your son an open source AI hacker?",
+       "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+       "summary": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon...",
+       "time": "13:00",
+       "hot": "542 分 · 111 评论"
+      },
+      {
+       "title": "Gemini Transcribe 1",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+       "summary": "",
+       "time": "01:17",
+       "hot": "531 分 · 280 评论"
+      },
+      {
+       "title": "Bring back netbooks please",
+       "url": "https://jetgirl.art/bring-back-netbooks-please/",
+       "summary": "",
+       "time": "04:48",
+       "hot": "448 分 · 443 评论"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "GitHub Trending",
+     "count": 8,
+     "items": [
+      {
+       "title": "mksglu/context-mode",
+       "url": "https://github.com/mksglu/context-mode",
+       "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 s…",
+       "time": "",
+       "hot": "JavaScript · +469 stars today"
+      },
+      {
+       "title": "cloudflare/security-audit-skill",
+       "url": "https://github.com/cloudflare/security-audit-skill",
+       "summary": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+       "time": "",
+       "hot": "JavaScript · +453 stars today"
+      },
+      {
+       "title": "langbot-app/LangBot",
+       "url": "https://github.com/langbot-app/LangBot",
+       "summary": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE…",
+       "time": "",
+       "hot": "Python · +1,555 stars today"
+      },
+      {
+       "title": "koala73/worldmonitor",
+       "url": "https://github.com/koala73/worldmonitor",
+       "summary": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, s…",
+       "time": "",
+       "hot": "TypeScript · +673 stars today"
+      },
+      {
+       "title": "KKKKhazix/khazix-skills",
+       "url": "https://github.com/KKKKhazix/khazix-skills",
+       "summary": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer…",
+       "time": "",
+       "hot": "Python · +175 stars today"
+      },
+      {
+       "title": "hindsightai/hindsight",
+       "url": "https://github.com/hindsightai/hindsight",
+       "summary": "Hindsight: Agent Memory That Learns",
+       "time": "",
+       "hot": "Python · +1,288 stars today"
+      },
+      {
+       "title": "forcedotcom/sf-skills",
+       "url": "https://github.com/forcedotcom/sf-skills",
+       "summary": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, com…",
+       "time": "",
+       "hot": "Python · +213 stars today"
+      },
+      {
+       "title": "MiniMax-AI/minimax-code",
+       "url": "https://github.com/MiniMax-AI/minimax-code",
+       "summary": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+       "time": "",
+       "hot": "TypeScript · +413 stars today"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "InfoQ 中文",
+     "count": 5,
+     "items": [
+      {
+       "title": "AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？",
+       "url": "https://www.infoq.cn/article/FQXLC0c3MgVK2xqKQfvf?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "15:48",
+       "hot": ""
+      },
+      {
+       "title": "业务都在自己搭 Agent，技术团队该做什么？一次 Quick 共创实验",
+       "url": "https://www.infoq.cn/article/xPe4iaMpK3USmh5iTu0b?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "15:37",
+       "hot": ""
+      },
+      {
+       "title": "企业级自研 Agent 平台如何从 0 到 1、从 1 到 10：HClaw 货拉拉实践｜AICon北京",
+       "url": "https://www.infoq.cn/article/LVSBYo4UEY6mai0XfOOf?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "15:00",
+       "hot": ""
+      },
+      {
+       "title": "DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了",
+       "url": "https://www.infoq.cn/article/kgAOT6gg1xsOzKKoGUsp?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "14:00",
+       "hot": ""
+      },
+      {
+       "title": "让物联网设备能听会说，讯飞 AIKit 三项离线语音能力实测",
+       "url": "https://www.infoq.cn/article/VMW1G42rGAsSGtdYRTVc?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "13:36",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    }
+   ]
+  },
+  {
+   "cat": "热点",
+   "en": "TRENDING",
+   "count": 8,
+   "sources": [
+    {
+     "name": "知乎热榜",
+     "count": 8,
+     "items": [
+      {
+       "title": "大众汽车目标裁员10万人，员工离职除赔偿外还能再拿36万补偿，大众为何会走到砸钱请员工离职这一步？",
+       "url": "https://www.zhihu.com/question/2114328287409467941",
+       "summary": "快科技12月9日消息，大众汽车集团宣布，将推出一项名为“冲刺奖金”的员工离职激励计划。根据新方案，符合条件的员工如果在规定期限内主动与公司达成离职协议，除了能够获得原有的离职补偿外，还可以额外领取最高5万欧元的奖金。（约…",
+       "time": "",
+       "hot": "热度 1"
+      },
+      {
+       "title": "山东阳谷供暖延误超20天，十余万居民受影响，为何迟迟未能供暖？目前当地情况怎么样？",
+       "url": "https://www.zhihu.com/question/2113970988941587693",
+       "summary": "中央广播电视总台《焦点访谈》栏目报道阳谷县供暖相关问题后，山东省发改委、省能源局、省住建厅会同聊城市立即成立省市联合调查组，督促阳谷县抓好保暖保供后续整改工作，查清事实和原因，依法依规严肃追责问责。聊城市委…",
+       "time": "",
+       "hot": "热度 2"
+      },
+      {
+       "title": "长沙公安称「摩托车是引发事故的主要车种」暂不解禁，该判定的依据是否充分？",
+       "url": "https://www.zhihu.com/question/2112930088551453244",
+       "summary": "长沙公安回应“禁摩”问题：摩托车是引发事故的主要车种，暂不解禁",
+       "time": "",
+       "hot": "热度 3"
+      },
+      {
+       "title": "纽约游民入室杀害62岁华裔妇女，为何纽约作为世界级城市，接连被曝出极为恶劣的针对华裔暴力事件？",
+       "url": "https://www.zhihu.com/question/2114356895775584847",
+       "summary": "纽约曼哈顿华埠62岁华裔妇女余金(Yu Jin, 音译)上月在住所内遇害，涉嫌犯案的25岁游民弗洛兰蒂诺(Alexander Florentino)被大陪审团起诉，9日在曼哈顿州高等法院出庭应讯。曼哈顿地检办公室亦宣布，…",
+       "time": "",
+       "hot": "热度 4"
+      },
+      {
+       "title": "恒大破产初步核查显示总负债超 1 万亿元货币资金，资金不足 4 亿元，如何解读这一数据？债权人怎么办？",
+       "url": "https://www.zhihu.com/question/2114295966706700752",
+       "summary": "恒大系境内清算工作进入收尾阶段。12月8日上午，恒大地产集团有限公司破产清算案第一次债权人会议召开。 财新获悉，在债权人会议上，管理人称，根据目前财产调查及债权核查情况，初步判定恒大地产已资不抵债。若无人提出重整或和解申…",
+       "time": "",
+       "hot": "热度 5"
+      },
+      {
+       "title": "同一个医院同一个医生，挂他的专家号要300，普通号只要30。二者有什么区别？",
+       "url": "https://www.zhihu.com/question/2110488010412265769",
+       "summary": "不太有这样的经历，求教一下。",
+       "time": "",
+       "hot": "热度 6"
+      },
+      {
+       "title": "女子证件照放置两个月后面部晕染变形，直呼「像女鬼一样」，从业人员分析是墨滴移位，这是啥原理？",
+       "url": "https://www.zhihu.com/question/2110794693432943265",
+       "summary": "近日，李女士找出2个月前打印的证件照时竟发现照片“画风突变”。只见照片中面部出现晕染渗色和变形，还有一定程度的变色。李女士表示当场被吓了一跳，直呼“像女鬼一样”。 发帖求助后，评论区从事冲印工作的网友科普，部分低价快印使…",
+       "time": "",
+       "hot": "热度 7"
+      },
+      {
+       "title": "山东艺考被曝多名考生睫毛被剪掉，具体是什么情况？艺考仅要求卸妆、不戴美瞳，要求剪睫毛是否矫枉过正了？",
+       "url": "https://www.zhihu.com/question/2114323739173320127",
+       "summary": "2026年12月山东2027届艺考统考现场，多名考生因睫毛过翘被考务人员当场剪掉原生睫毛，不论天生还是夹翘均被剪掉，而考试院文件并未授权此举，引发公平与边界争议 播音等专业多名考生反映，只要睫毛翘或长就会被剪，有考生称“…",
+       "time": "",
+       "hot": "热度 8"
+      }
+     ],
+     "error": ""
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "total": 54,
+  "sources": 8,
+  "sections": 3
+ },
+ "errors": [
+  "百度热搜: HTTP 429",
+  "微博热搜: HTTP 429",
+  "每日 60 秒: HTTP 429"
+ ]
+}
