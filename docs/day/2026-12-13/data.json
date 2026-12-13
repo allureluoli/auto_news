@@ -1,0 +1,587 @@
+{
+ "date": "2026-12-13",
+ "weekday": "星期日",
+ "generated_at": "2026-12-13T17:56:17+08:00",
+ "brief": {
+  "date": "",
+  "tip": "",
+  "items": []
+ },
+ "sections": [
+  {
+   "cat": "科技资讯",
+   "en": "TECHNOLOGY",
+   "count": 25,
+   "sources": [
+    {
+     "name": "IT之家",
+     "count": 8,
+     "items": [
+      {
+       "title": "魅族将于 2027 年起停止海外地区的 Flyme 云服务",
+       "url": "https://www.ithome.com/1/041/212.htm",
+       "summary": "魅族在其海外官网宣布，因业务调整，自 2027 年 1 月 1 日 00:00（UTC+8）起， Flyme 云服务将在相关地区停止运营，届时云端数据将被删除。 即日起，云同步功能将停止…",
+       "time": "09:42",
+       "hot": ""
+      },
+      {
+       "title": "国盾量子发布国产量子计算操作系统 ez-Q OS，两条指令完成量子比特翻转再测量",
+       "url": "https://www.ithome.com/1/041/211.htm",
+       "summary": "国盾量子在 2026 量子科技和产业大会上正式发布国产量子计算操作系统 ez-Q OS，该项成果技术来源于中国科学技术大学。 报道提到，长期以来，量子计算实验高度依赖科…",
+       "time": "09:34",
+       "hot": ""
+      },
+      {
+       "title": "消息称比亚迪天神之眼辅助驾驶明年将在欧洲正式启用，包含城市领航",
+       "url": "https://www.ithome.com/1/041/198.htm",
+       "summary": "博主 @向北不断电 今日爆料称，明年（2027 年）天神之眼将在欧洲正式启用，包含城市领航。 据IT之家此前报道，比亚迪汽车于 11 月 14 日公布的最新数据显示， 其辅助驾驶车型保有量已超过 419 万…",
+       "time": "09:17",
+       "hot": ""
+      },
+      {
+       "title": "长三角首个“华龙一号”核电项目，中广核浙江三澳 2 号机组首次并网成功",
+       "url": "https://www.ithome.com/1/041/197.htm",
+       "summary": "据“苍南核电”公众号，2026 年 12 月 13 日 12 时 38 分，长三角首个“华龙一号”核电项目 —— 中广核浙江 三澳核电项目 2 号机组首次并网成功，发出第一度电，标志着机组正式具备向电网输入…",
+       "time": "09:15",
+       "hot": ""
+      },
+      {
+       "title": "三星 Galaxy Watch 9、Galaxy Watch Ultra 2 高尔夫特别版手表曝光，有望近期发布",
+       "url": "https://www.ithome.com/1/041/196.htm",
+       "summary": "科技媒体 Sammobile 今日发文，报道称三星正开发 Galaxy Watch 9 Golf Edition 和 Galaxy Watch Ultra 2 Golf Edition，这两款高尔夫特别版手…",
+       "time": "09:14",
+       "hot": ""
+      },
+      {
+       "title": "腾讯 WorkBuddy：教师认证奖励从 1000 积分升级至 2000 积分",
+       "url": "https://www.ithome.com/1/041/195.htm",
+       "summary": "今年 9 月，腾讯 WorkBuddy 推出教师积分福利，通过“中国教师”小程序完成认证的各级各类学校在职教师，即可免费领取 1000 积分。 腾讯 WorkBuddy 今日宣布，即日起， 认证奖励将从 1…",
+       "time": "09:07",
+       "hot": ""
+      },
+      {
+       "title": "LG Display 将于 CES 2027 展示新型机器人显示屏，专为人形机器人打造",
+       "url": "https://www.ithome.com/1/041/194.htm",
+       "summary": "LG Display 昨日宣布，公司将于明年 1 月在美国拉斯维加斯的 CES 2027 展会上，展示全球首款专为人形机器人打造的 Real-Face Display（真实面孔显示屏），同步展示新一代显示解…",
+       "time": "09:03",
+       "hot": ""
+      },
+      {
+       "title": "补贴到手价约 1439.1 元：铁威马 F2-213 两盘位 NAS 开售，RK3576 八核处理器",
+       "url": "https://www.ithome.com/1/041/191.htm",
+       "summary": "铁威马 F2-213 两盘位 NAS 现已在京东开售， 补贴到手价约 1439.1 元 。该产品采用八核处理器，最高可扩容至 64TB。 据介绍，该产品具备两个 SATA 盘位，总容量可达 64TB，可存储…",
+       "time": "08:52",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "少数派",
+     "count": 6,
+     "items": [
+      {
+       "title": "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告",
+       "url": "https://sspai.com/post/118271",
+       "summary": "如果一台设备在物理上属于你，在软件和固件层面却始终由厂商决定你能做什么，那么你究竟拥有了这台设备的多少？",
+       "time": "10:48",
+       "hot": ""
+      },
+      {
+       "title": "如何看待可穿戴设备给出的健康建议？",
+       "url": "https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices",
+       "summary": "自从6年前入手第一个Fitbit，可穿戴设备已经变成了我生活中不可缺少的一部分。从最开始只是运动的时候每天戴，到现在两三个设备双管齐下，「能实时观测身体数据」这件事总让能让我安心。今年最让我期待的新玩 ... 查看全文 本文为会员文章，出自…",
+       "time": "15:53",
+       "hot": ""
+      },
+      {
+       "title": "2026 全球主流 AI 大模型实测盘点",
+       "url": "https://sspai.com/post/120297",
+       "summary": "从模型能力、订阅价格到用量额度，今年国内和海外大模型都在卷什么？",
+       "time": "14:40",
+       "hot": ""
+      },
+      {
+       "title": "本周看什么 | 最近值得一看的 11 部作品",
+       "url": "https://sspai.com/post/120420",
+       "summary": "☕️TL;DR近期佳作推荐：[韩剧]第二个信号、[电影]目击者约瑟芬、[电影]悲惨世界、[英剧]斯特莱克探案集：奔跑的坟墓、[美剧]伦敦只有谋杀、[英剧]账单全包、[电影]蚊子杯：最后一役、[电影]荒 ...",
+       "time": "18:43",
+       "hot": ""
+      },
+      {
+       "title": "Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案",
+       "url": "https://sspai.com/post/84834",
+       "summary": "",
+       "time": "15:00",
+       "hot": ""
+      },
+      {
+       "title": "AI 时代，孩子还需要培养阅读能力吗？",
+       "url": "https://sspai.com/post/118462",
+       "summary": "人会选择最省力的路径。那时，不仅是 AI 的工作原理，连 AI 的工作产出本身，也将变成「黑箱」。",
+       "time": "10:45",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "Solidot",
+     "count": 6,
+     "items": [
+      {
+       "title": "德州拟建数据中心项目大部分未找到客户",
+       "url": "https://www.solidot.org/story?sid=86153",
+       "summary": "德州电网运营商 The Electric Reliability Council of Texa 表示，拟建数据中心项目大部分未找到客户，引发了 AI 热中数据中心项目财务可行性上的质疑。在申请电力供应的 429 个拟建项目中 67% 属于…",
+       "time": "00:55",
+       "hot": ""
+      },
+      {
+       "title": "OpenWrt 项目缩短稳定版本的支持时间",
+       "url": "https://www.solidot.org/story?sid=86152",
+       "summary": "OpenWrt 项目以人手资源有限宣布缩短稳定版本的支持时间。如果有企业依赖于 OpenWrt 的旧版本，不妨投入资金资助 LTS 版本。以前 OpenWrt 项目稳定版本释出之后会提供一年支持，在新稳定版本发布之后还会继续支持旧版本 6…",
+       "time": "00:37",
+       "hot": ""
+      },
+      {
+       "title": "捷克政府因网络攻击关闭 IT 系统",
+       "url": "https://www.solidot.org/story?sid=86151",
+       "summary": "捷克政府因网络攻击关闭了它的 IT 系统。受影响的服务包括了 Citizen Portal、PVS 和 eDoklady。政府表示正努力恢复服务。所有涉及人口登记、身份证件、旅行文件及驾执的相关办理流程都暂时停止。捷克政府未确认攻击的类型或…",
+       "time": "00:07",
+       "hot": ""
+      },
+      {
+       "title": "在音乐节上蚊子对缺少责任感的人更感兴趣",
+       "url": "https://www.solidot.org/story?sid=86150",
+       "summary": "根据发表在《PLOS Neglected Tropical Diseases》期刊上的一项研究，参加音乐节等大型活动的人为减少被蚊子叮咬，可能需要少喝啤酒或者少与人同床共枕，虽然这么做可能会减少生活的乐趣。研究人员邀请荷兰 Lowlands…",
+       "time": "23:59",
+       "hot": ""
+      },
+      {
+       "title": "科学家揭示灯塔水母返老还童的秘密",
+       "url": "https://www.solidot.org/story?sid=86149",
+       "summary": "灯塔水母（Turritopsis dohrnii）当遭遇环境压力或自身衰老时，成年的水母体会停止正常生命进程，身体萎缩并变成一个包囊，最终重新生长出幼年的水螅体群体，完成一次返老还童的逆向发育，理论上可以不老不死。研究团队从意大利海域采集了…",
+       "time": "23:29",
+       "hot": ""
+      },
+      {
+       "title": "Dario Amodei 想要杀死开放权重模型",
+       "url": "https://www.solidot.org/story?sid=86148",
+       "summary": "美国两党议员提出了新法案 TRACE Act，明确要求 Hugging Face 和 GitHub 等平台必须对其托管的特定模型及工具的用户进行注册登记。该法案显然针对开放权重模型。提出法案的两名议员——新泽西民主党众议员 Josh Got…",
+       "time": "23:23",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "The Verge",
+     "count": 5,
+     "items": [
+      {
+       "title": "Researchers derailed AI cyberattacks with video games",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+       "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cybe…",
+       "time": "03:13",
+       "hot": ""
+      },
+      {
+       "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+       "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+       "summary": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fac…",
+       "time": "02:01",
+       "hot": ""
+      },
+      {
+       "title": "OpenAI’s new water and power numbers are missing the big picture",
+       "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+       "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actual…",
+       "time": "01:24",
+       "hot": ""
+      },
+      {
+       "title": "Ledger tells Taproot users to move funds",
+       "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+       "summary": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addres…",
+       "time": "01:20",
+       "hot": ""
+      },
+      {
+       "title": "Boys Noize on his tech obsessions and investing in yourself",
+       "url": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
+       "summary": "Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative alb…",
+       "time": "05:16",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    }
+   ]
+  },
+  {
+   "cat": "技术社区",
+   "en": "DEVELOPERS",
+   "count": 21,
+   "sources": [
+    {
+     "name": "Hacker News",
+     "count": 8,
+     "items": [
+      {
+       "title": "How Diplomats See the World",
+       "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+       "summary": "",
+       "time": "09:09",
+       "hot": "749 分 · 183 评论"
+      },
+      {
+       "title": "The abc conjecture [pdf]",
+       "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+       "summary": "",
+       "time": "02:11",
+       "hot": "557 分 · 523 评论"
+      },
+      {
+       "title": "I found re-used images in Alzheimer's papers",
+       "url": "https://science.caseyhandmer.com/alzheimers/",
+       "summary": "",
+       "time": "05:44",
+       "hot": "526 分 · 241 评论"
+      },
+      {
+       "title": "Ask HN: What are your favorite niche books?",
+       "url": "https://news.ycombinator.com/item?id=50865757",
+       "summary": "In any domain, it could be learning a subject (e.g. A short history of chemistry by Asimov) or just general fi…",
+       "time": "22:19",
+       "hot": "394 分 · 444 评论"
+      },
+      {
+       "title": "The extended Riemann hypothesis",
+       "url": "https://math.mit.edu/~drew/erh/",
+       "summary": "",
+       "time": "06:48",
+       "hot": "371 分 · 189 评论"
+      },
+      {
+       "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+       "url": "https://github.com/McFredward/TableTop-Beamer",
+       "summary": "",
+       "time": "01:02",
+       "hot": "341 分 · 70 评论"
+      },
+      {
+       "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+       "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+       "summary": "",
+       "time": "01:42",
+       "hot": "339 分 · 98 评论"
+      },
+      {
+       "title": "Cat Petting Simulator",
+       "url": "https://pet-the-cat.pages.dev/",
+       "summary": "",
+       "time": "04:19",
+       "hot": "299 分 · 95 评论"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "GitHub Trending",
+     "count": 8,
+     "items": [
+      {
+       "title": "mksglu/context-mode",
+       "url": "https://github.com/mksglu/context-mode",
+       "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 s…",
+       "time": "",
+       "hot": "JavaScript · +1,274 stars today"
+      },
+      {
+       "title": "zed-industries/gpui",
+       "url": "https://github.com/zed-industries/gpui",
+       "summary": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+       "time": "",
+       "hot": "Rust · +649 stars today"
+      },
+      {
+       "title": "langbot-app/LangBot",
+       "url": "https://github.com/langbot-app/LangBot",
+       "summary": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE…",
+       "time": "",
+       "hot": "Python · +927 stars today"
+      },
+      {
+       "title": "BaaRai/ARTEX",
+       "url": "https://github.com/BaaRai/ARTEX",
+       "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Commun…",
+       "time": "",
+       "hot": "Go · +1,090 stars today"
+      },
+      {
+       "title": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+       "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+       "summary": "",
+       "time": "",
+       "hot": "Lua · +108 stars today"
+      },
+      {
+       "title": "cloudflare/security-audit-skill",
+       "url": "https://github.com/cloudflare/security-audit-skill",
+       "summary": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+       "time": "",
+       "hot": "JavaScript · +1,416 stars today"
+      },
+      {
+       "title": "koala73/worldmonitor",
+       "url": "https://github.com/koala73/worldmonitor",
+       "summary": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, s…",
+       "time": "",
+       "hot": "TypeScript · +607 stars today"
+      },
+      {
+       "title": "CopilotKit/OpenBot",
+       "url": "https://github.com/CopilotKit/OpenBot",
+       "summary": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into ev…",
+       "time": "",
+       "hot": "TypeScript · +229 stars today"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "InfoQ 中文",
+     "count": 5,
+     "items": [
+      {
+       "title": "AiNative 时代，重塑研发团队的“注意力机制”｜AICon北京",
+       "url": "https://www.infoq.cn/article/k8Pa7iX4G8FVdmioRy9p?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "15:00",
+       "hot": ""
+      },
+      {
+       "title": "openJiuwen CoRSI 首发 FAST-Evolve：提出「三权分立」理念，刷新算法进化多项 SOTA",
+       "url": "https://www.infoq.cn/article/My3VNkA7CfubpAhXgbKX?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "13:00",
+       "hot": ""
+      },
+      {
+       "title": "用了 AI，为什么还不是 AI Native？从 FDE 到研发团队的组织重构｜AICon北京",
+       "url": "https://www.infoq.cn/article/HudecAvLqT7KaIJ8dtKr?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "12:00",
+       "hot": ""
+      },
+      {
+       "title": "CircleCI 扩展智能测试能力，降低 CICD 成本、加速 AI 驱动开发",
+       "url": "https://www.infoq.cn/article/q3t1Hl9l6I6jbFSPvClt?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "11:00",
+       "hot": ""
+      },
+      {
+       "title": "机密计算赋能智能体可信的技术探索与实践｜AICon北京",
+       "url": "https://www.infoq.cn/article/ZES8LizghMsKKrd3RfF0?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "10:00",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    }
+   ]
+  },
+  {
+   "cat": "热点",
+   "en": "TRENDING",
+   "count": 22,
+   "sources": [
+    {
+     "name": "知乎热榜",
+     "count": 8,
+     "items": [
+      {
+       "title": "王楚钦 3-4 不敌巴西选手雨果，无缘 2026 WTT 香港总决赛男单决赛，怎样评价本场比赛？",
+       "url": "https://www.zhihu.com/question/2115454265313583803",
+       "summary": "WTT总决赛男单半决赛，王楚钦3-4憾负巴西选手雨果，1-3落后连扳2局，决胜局连追4个赛点遗憾告负，连续两年无缘WTT总决赛男单决赛！ 七局比分（王楚钦在前）：2-11、11-13、12-10、9-11、11-9、11…",
+       "time": "",
+       "hot": "热度 1"
+      },
+      {
+       "title": "匡威等帆布鞋头部品牌营收暴跌，为什么曾经人手一双的帆布鞋不香了？",
+       "url": "https://www.zhihu.com/question/2104983362112902658",
+       "summary": "从人手一双到无人买单，营收惨遭腰斩：曾经的帆布鞋鼻祖，为何活成弃子？_资讯-蓝鲸财经从人手一双到无人买单，营收惨遭腰斩：曾经的帆布鞋鼻祖，为何活成弃子？_资讯-蓝鲸财经 很长一段时间，匡威（Converse）的帆布鞋、范…",
+       "time": "",
+       "hot": "热度 2"
+      },
+      {
+       "title": "民航局公开征求意见，拟禁止在飞机上使用充电宝，如何看待这项调整？安全和出行便利该如何平衡？",
+       "url": "https://www.zhihu.com/question/2114768718823679989",
+       "summary": "中国民航局就《中国民航局关于旅客携带充电宝乘机的规定（征求意见稿）》向社会公开征求意见。 其中提到，充电宝只能在手提行李中携带或随身携带，严禁在托运行李中携带。 禁止携带未标明额定能量的充电宝。充电宝额定能…",
+       "time": "",
+       "hot": "热度 3"
+      },
+      {
+       "title": "野猪群和狼群交战时，小猪为什么不躲起来，反而会跟随大猪冲锋？",
+       "url": "https://www.zhihu.com/question/2104594693237498154",
+       "summary": "这也太危险了吧",
+       "time": "",
+       "hot": "热度 4"
+      },
+      {
+       "title": "如何看待华为昇腾UBL128与某竞品（疑似为英伟达NVL72）的推理效率差距？",
+       "url": "https://www.zhihu.com/question/2111198110630295372",
+       "summary": "信息来源于Deepseek微信公众号发布的文章《DeepSeek 开源生产级昇腾推理代码：国产算力换挡提速》https://mp.weixin.qq.com/s/8Y1J1SYx3F6qTCtIlD3pWg",
+       "time": "",
+       "hot": "热度 5"
+      },
+      {
+       "title": "南京大屠杀惨案 89 周年，12 月 13 日是国家公祭日，我们该如何铭记这段历史？",
+       "url": "https://www.zhihu.com/question/2115360759978972207",
+       "summary": "1937年12月13日，惨绝人寰的南京大屠杀惨案发生。在长达六周的时间里，30万同胞惨遭杀戮，平均每12秒就有一条生命逝去。虽岁月流逝，但一桩桩史实、一份份证言，早已深深镌刻进民族记忆。 12月13日，国家公祭仪式举行，…",
+       "time": "",
+       "hot": "热度 6"
+      },
+      {
+       "title": "为什么东北的女性对穿貂儿如此的执着，有个貂儿对东北女人到底意味着什么？",
+       "url": "https://www.zhihu.com/question/22600905",
+       "summary": "有朋友说在东北一个女生如果不能拥有一个貂，她的人生就不完整。。。 为什么貂会对女孩子造成如此巨大的吸引力呢。。。 （真的也好喜欢貂啊。。。） 请问貂皮大衣在东北真的如题主以及各位答主说得这么普及而且必需吗？ 但是，真实的…",
+       "time": "",
+       "hot": "热度 7"
+      },
+      {
+       "title": "金山软件公告雷军与求伯君终止投票同意协议，此举对公司治理有哪些实际影响？",
+       "url": "https://www.zhihu.com/question/2112238324408640253",
+       "summary": "【金山软件公告：雷军、求伯君终止投票同意协议】金山软件自愿公告，雷军与求伯君原有的投票同意安排已于2026年12月4日经友好协商终止。此前求伯君持有金山软件9000万股，占总股本约6.55%，按协议需和雷军保持一致投票；…",
+       "time": "",
+       "hot": "热度 8"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "百度热搜",
+     "count": 8,
+     "items": [
+      {
+       "title": "人民日报：对蛮横霸座者就该霸气出击",
+       "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%9A%E5%AF%B9%E8%9B%AE%E6%A8%AA%E9%9C%B8%E5%BA%A7%E8%80%85%E5%B0%B1%E8%AF%A5%E9%9C%B8%E6%B0%94%E5%87%BA%E5%87%BB&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "西安铁路公安处通报称，女子马某某在列车上霸座且拒不让出，已被处以行政拘留。此前，马某某霸占陈女士座位不听劝阻，还怒吼“我养了128个人”，列车员劝导无果后只能为陈女士调换座位。评论指出，对蛮横霸座者法律就该霸气出击，依法严惩以…",
+       "time": "",
+       "hot": "780.81w"
+      },
+      {
+       "title": "国家公祭日南京地铁有1站只过不停",
+       "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%AE%B6%E5%85%AC%E7%A5%AD%E6%97%A5%E5%8D%97%E4%BA%AC%E5%9C%B0%E9%93%81%E6%9C%891%E7%AB%99%E5%8F%AA%E8%BF%87%E4%B8%8D%E5%81%9C&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "因国家公祭日安保需要，南京地铁2号线云锦路站7时至12时临时关闭，列车只经过不停车。对此，网友感慨：“今天的南京很挤，有30万人要回家。”",
+       "time": "",
+       "hot": "771.33w"
+      },
+      {
+       "title": "G20峰会看点前瞻",
+       "url": "https://www.baidu.com/s?wd=G20%E5%B3%B0%E4%BC%9A%E7%9C%8B%E7%82%B9%E5%89%8D%E7%9E%BB&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "应美利坚合众国总统特朗普邀请，国家主席习近平于12月13日至16日赴迈阿密出席二十国集团领导人第二十一次峰会。哪些信息值得关注？一起来看。",
+       "time": "",
+       "hot": "761.87w"
+      },
+      {
+       "title": "理发35元 顾客转账1035元潇洒离开",
+       "url": "https://www.baidu.com/s?wd=%E7%90%86%E5%8F%9135%E5%85%83+%E9%A1%BE%E5%AE%A2%E8%BD%AC%E8%B4%A61035%E5%85%83%E6%BD%87%E6%B4%92%E7%A6%BB%E5%BC%80&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "近日，浙江义乌江东新村理发师都洪欲寻找一位顾客退还多付的1000元。此前，都洪理发时接电话称需用信用卡转账1000元解决家事。顾客误以为其经济困难，结账时将35元理发费转成1035元后离开。都洪称十分动容，但目前希望能找到该顾客当面退款致谢…",
+       "time": "",
+       "hot": "752.13w"
+      },
+      {
+       "title": "“日本右翼围攻中使馆账号 作死！”",
+       "url": "https://www.baidu.com/s?wd=%E2%80%9C%E6%97%A5%E6%9C%AC%E5%8F%B3%E7%BF%BC%E5%9B%B4%E6%94%BB%E4%B8%AD%E4%BD%BF%E9%A6%86%E8%B4%A6%E5%8F%B7+%E4%BD%9C%E6%AD%BB%EF%BC%81%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "中国驻日使馆发帖纪念南京大屠杀死难者遭日本右翼规模围攻。此前，使馆发布国家公祭日帖文，日本右翼散布否认大屠杀等谣言并发起定向围攻。媒体评论指出，右翼的集体围攻反而促使海外网民查证真相，替历史铁证做了宣传。",
+       "time": "",
+       "hot": "742.71w"
+      },
+      {
+       "title": "专家提醒：这类人最好滴酒不沾",
+       "url": "https://www.baidu.com/s?wd=%E4%B8%93%E5%AE%B6%E6%8F%90%E9%86%92%EF%BC%9A%E8%BF%99%E7%B1%BB%E4%BA%BA%E6%9C%80%E5%A5%BD%E6%BB%B4%E9%85%92%E4%B8%8D%E6%B2%BE&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "",
+       "time": "",
+       "hot": "732.91w"
+      },
+      {
+       "title": "刘震云：网上我的视频99.9%都是假的",
+       "url": "https://www.baidu.com/s?wd=%E5%88%98%E9%9C%87%E4%BA%91%EF%BC%9A%E7%BD%91%E4%B8%8A%E6%88%91%E7%9A%84%E8%A7%86%E9%A2%9199.9%25%E9%83%BD%E6%98%AF%E5%81%87%E7%9A%84&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "中国人民大学文学院教授刘震云近日表示，网上关于他的视频99.9%都是假的。",
+       "time": "",
+       "hot": "723.7w"
+      },
+      {
+       "title": "财政部：将适当提高养老金",
+       "url": "https://www.baidu.com/s?wd=%E8%B4%A2%E6%94%BF%E9%83%A8%EF%BC%9A%E5%B0%86%E9%80%82%E5%BD%93%E6%8F%90%E9%AB%98%E5%85%BB%E8%80%81%E9%87%91&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "近日，财政部召开党组会议传达学习中央经济工作会议精神，明确2027年财政工作十大要点。会议指出明年要实施更积极有效的财政政策，发行超长期特别国债，化解地方债风险，并适当提高城乡居民基础养老金和退休人员基本养老金。",
+       "time": "",
+       "hot": "713.55w"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "微博热搜",
+     "count": 6,
+     "items": [
+      {
+       "title": "奥迪A4L跌到19.5万",
+       "url": "https://s.weibo.com/weibo?q=%E5%A5%A5%E8%BF%AAA4L%E8%B7%8C%E5%88%B019.5%E4%B8%87",
+       "summary": "",
+       "time": "",
+       "hot": "116.5w"
+      },
+      {
+       "title": "仅3C认证的充电宝或不能登机",
+       "url": "https://s.weibo.com/weibo?q=%E4%BB%853C%E8%AE%A4%E8%AF%81%E7%9A%84%E5%85%85%E7%94%B5%E5%AE%9D%E6%88%96%E4%B8%8D%E8%83%BD%E7%99%BB%E6%9C%BA",
+       "summary": "",
+       "time": "",
+       "hot": "84.4w"
+      },
+      {
+       "title": "多项举措推动经济持续向新向优向好",
+       "url": "https://s.weibo.com/weibo?q=%E5%A4%9A%E9%A1%B9%E4%B8%BE%E6%8E%AA%E6%8E%A8%E5%8A%A8%E7%BB%8F%E6%B5%8E%E6%8C%81%E7%BB%AD%E5%90%91%E6%96%B0%E5%90%91%E4%BC%98%E5%90%91%E5%A5%BD",
+       "summary": "",
+       "time": "",
+       "hot": "64.7w"
+      },
+      {
+       "title": "邓亚萍谈王楚钦3比4雨果",
+       "url": "https://s.weibo.com/weibo?q=%E9%82%93%E4%BA%9A%E8%90%8D%E8%B0%88%E7%8E%8B%E6%A5%9A%E9%92%A63%E6%AF%944%E9%9B%A8%E6%9E%9C",
+       "summary": "",
+       "time": "",
+       "hot": "42.2w"
+      },
+      {
+       "title": "国家公祭日南京地铁有1站只过不停",
+       "url": "https://s.weibo.com/weibo?q=%E5%9B%BD%E5%AE%B6%E5%85%AC%E7%A5%AD%E6%97%A5%E5%8D%97%E4%BA%AC%E5%9C%B0%E9%93%81%E6%9C%891%E7%AB%99%E5%8F%AA%E8%BF%87%E4%B8%8D%E5%81%9C",
+       "summary": "",
+       "time": "",
+       "hot": "34.3w"
+      },
+      {
+       "title": "友且仅友",
+       "url": "https://s.weibo.com/weibo?q=%E5%8F%8B%E4%B8%94%E4%BB%85%E5%8F%8B",
+       "summary": "",
+       "time": "",
+       "hot": "33.9w"
+      }
+     ],
+     "error": ""
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "total": 68,
+  "sources": 10,
+  "sections": 3
+ },
+ "errors": [
+  "每日 60 秒: HTTP 429"
+ ]
+}

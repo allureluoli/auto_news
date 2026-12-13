@@ -5,7 +5,14 @@
   <link>https://allureluoli.github.io/auto_news/</link>
   <description>每天 7 点自动汇总的科技、技术与热榜速览</description>
   <language>zh-CN</language>
-  <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0800</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 00:00:00 +0800</lastBuildDate>
+  <item>
+    <title>12.13 新闻早报</title>
+    <link>https://allureluoli.github.io/auto_news/day/2026-12-13/</link>
+    <guid isPermaLink="true">https://allureluoli.github.io/auto_news/day/2026-12-13/</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 +0800</pubDate>
+    <description>68 条 · </description>
+  </item>
   <item>
     <title>12.12 新闻早报</title>
     <link>https://allureluoli.github.io/auto_news/day/2026-12-12/</link>
@@ -208,13 +215,6 @@
     <guid isPermaLink="true">https://allureluoli.github.io/auto_news/day/2026-11-13/</guid>
     <pubDate>Fri, 13 Nov 2026 00:00:00 +0800</pubDate>
     <description>68 条 · 14 日至 18 日两股冷空气接连南下：我国大部地区降温 6~10℃，内蒙古、东北等局地降温超 12℃</description>
-  </item>
-  <item>
-    <title>11.12 新闻早报</title>
-    <link>https://allureluoli.github.io/auto_news/day/2026-11-12/</link>
-    <guid isPermaLink="true">https://allureluoli.github.io/auto_news/day/2026-11-12/</guid>
-    <pubDate>Thu, 12 Nov 2026 00:00:00 +0800</pubDate>
-    <description>68 条 · 多地最低工资标准上调：最低涨 100 元，最高涨超 200 元，全国各省、自治区、直辖市第一档最低工资均已超过 2000 元</description>
   </item>
 </channel>
 </rss>
