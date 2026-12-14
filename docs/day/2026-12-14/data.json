@@ -1,0 +1,477 @@
+{
+ "date": "2026-12-14",
+ "weekday": "星期一",
+ "generated_at": "2026-12-14T18:33:43+08:00",
+ "brief": {
+  "date": "",
+  "tip": "",
+  "items": []
+ },
+ "sections": [
+  {
+   "cat": "科技资讯",
+   "en": "TECHNOLOGY",
+   "count": 25,
+   "sources": [
+    {
+     "name": "IT之家",
+     "count": 8,
+     "items": [
+      {
+       "title": "蔚来能源实现山东换电县县通，265 座换电站覆盖 136 个区县",
+       "url": "https://www.ithome.com/1/041/682.htm",
+       "summary": "蔚来宣布，12 月 14 日，枣庄台儿庄区蔚来换电站上线， 蔚来能源正式实现山东换电县县通 ，全省 136 个区县，每个区县都有蔚来换电站。 据介绍，自 2018 年山东第一座蔚来换电站上线至今，蔚来能源在…",
+       "time": "10:10",
+       "hot": ""
+      },
+      {
+       "title": "民航局拟升级充电宝登机门槛，消息称多家头部厂商已启动或提前布局切换产线",
+       "url": "https://www.ithome.com/1/041/681.htm",
+       "summary": "中国民航局就“旅客携带充电宝乘机规定”公开征求意见，其中提到禁止携带未标明额定能量、没有 CCC 标识充电宝等等，所有旅客携带境内购买的充电宝均须符合新国标。 针对《征求意见稿》，多家头…",
+       "time": "10:09",
+       "hot": ""
+      },
+      {
+       "title": "蓝宝石日本发布神秘警告：想买 Radeon 显卡的玩家请尽早下手",
+       "url": "https://www.ithome.com/1/041/680.htm",
+       "summary": "蓝宝石日本官方社交媒体账号今日发布一则提醒：“如果一直关注 Radeon 显卡价格走势，或许能明白其中的门道。对 Radeon 显卡而言，现在就是入手的最佳时机。正打算组 PC 的朋友，请尽早行动。” 虽然…",
+       "time": "10:05",
+       "hot": ""
+      },
+      {
+       "title": "内存飙涨冲击 AI 芯片成本：消息称韩企 HyperAccel 拟将加速器预期定价上调 50%",
+       "url": "https://www.ithome.com/1/041/679.htm",
+       "summary": "韩媒 THE ELEC 当地时间 11 日报道称，该国 AI ASIC 设计企业 HyperAccel 计划将其人工智能加速器新品 Bertha 的 PCIe AIC 预期定价从 5000 美元左右提升至最…",
+       "time": "10:04",
+       "hot": ""
+      },
+      {
+       "title": "豆包工作上线 Seed 2.2 Preview 模型：增加音频输入，多模态理解能力进一步增强",
+       "url": "https://www.ithome.com/1/041/678.htm",
+       "summary": "豆包工作今日宣布上线全新模型 Seed 2.2 Preview。 官方表示，Seed 2.2 Preview 相较于上一代模型 增加音频输入 ， 多模态理解能力进一步增强 。在面向专业工作的 Agent 能…",
+       "time": "10:02",
+       "hot": ""
+      },
+      {
+       "title": "日产全新一代 Skyline 官图公布：3.0 升 V6 双涡轮 + 6 速手动，2027 年春发布",
+       "url": "https://www.ithome.com/1/041/677.htm",
+       "summary": "日产汽车今日先行公开全新一代 Skyline 运动轿车，新车搭载 3.0 升 V6 双涡轮增压发动机与后驱布局，提供 6 速手动与 9 速自动变速箱， 正式发表定于 2027 年春季 。 官方介绍称，新车采…",
+       "time": "09:58",
+       "hot": ""
+      },
+      {
+       "title": "美团创始人王兴连续 8 个交易日减持理想汽车股票，套现超 8 亿港元",
+       "url": "https://www.ithome.com/1/041/675.htm",
+       "summary": "港交所披露的权益变动信息显示，12 月 1 日至 12 月 10 日，王兴连续 8 个交易日减持理想汽车 A 类普通股，累计减持 1,866.82 万股， 套现金额约 8.28…",
+       "time": "09:54",
+       "hot": ""
+      },
+      {
+       "title": "CounterPoint 预计 2027 年超 5000 万部智能手机将采用翻新回收内存，成本优势达 40%-60%",
+       "url": "https://www.ithome.com/1/041/672.htm",
+       "summary": "受内存价格高企、存储厂商产能优先倾斜 AI 与服务器应用影响，越来越多智能手机厂商开始采用翻新回收 DRAM 以控制物料成本、缓解供应风险。 Counterpoint Research 估算， 2026 年…",
+       "time": "09:47",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "少数派",
+     "count": 6,
+     "items": [
+      {
+       "title": "从 iPhone Duo 到触摸屏 Mac，听开发者聊 Apple 游戏体验",
+       "url": "https://sspai.com/post/120661",
+       "summary": "在iPhone、iPad和Mac这些屏幕尺寸、交互方式各不相同的设备上玩游戏，体验上有什么区别？最近，我们有机会体验到了几款国内外开发商出品的游戏，其中不少还专门为iPhoneDuo做了适配。借着这个 ...",
+       "time": "16:12",
+       "hot": ""
+      },
+      {
+       "title": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
+       "url": "https://sspai.com/post/120610",
+       "summary": "常年与王家卫合作的摄影指导杜可风，在接受《FilmandDigitalTimes》采访时，把灯光比作空间里的「风水」，他认为光线是最容易操控的元素，可以用来营造舒适感，而演员一旦因此和空间有了默契，动 ...",
+       "time": "10:00",
+       "hot": ""
+      },
+      {
+       "title": "派早报：民航局将充电宝 3C 要求扩大到境内始发国际航班",
+       "url": "https://sspai.com/post/120643",
+       "summary": "民航局将充电宝 3C 要求扩大到境内始发国际航班 OpenAI 发布 GPT-6.3 Astra TGA 2026 奖项公布 澳大利亚青少年社交媒体禁令实施半年效果不佳 闲鱼禁售境外大模型账号及境内外 API、Token 中转服务 苹果计划…",
+       "time": "07:31",
+       "hot": ""
+      },
+      {
+       "title": "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告",
+       "url": "https://sspai.com/post/118271",
+       "summary": "如果一台设备在物理上属于你，在软件和固件层面却始终由厂商决定你能做什么，那么你究竟拥有了这台设备的多少？",
+       "time": "10:48",
+       "hot": ""
+      },
+      {
+       "title": "如何看待可穿戴设备给出的健康建议？",
+       "url": "https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices",
+       "summary": "自从6年前入手第一个Fitbit，可穿戴设备已经变成了我生活中不可缺少的一部分。从最开始只是运动的时候每天戴，到现在两三个设备双管齐下，「能实时观测身体数据」这件事总让能让我安心。今年最让我期待的新玩 ... 查看全文 本文为会员文章，出自…",
+       "time": "15:53",
+       "hot": ""
+      },
+      {
+       "title": "2026 全球主流 AI 大模型实测盘点",
+       "url": "https://sspai.com/post/120297",
+       "summary": "从模型能力、订阅价格到用量额度，今年国内和海外大模型都在卷什么？",
+       "time": "14:40",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "Solidot",
+     "count": 6,
+     "items": [
+      {
+       "title": "法国计划新建 14 座核反应堆",
+       "url": "https://www.solidot.org/story?sid=86160",
+       "summary": "法国在 2022 年 2 月宣布将新建六座反应堆，现在法国总统 Emmanuel Macron 确认再建造八座新一代欧洲压水反应堆。新建核反应堆总数达到 14 座。Macron 称法国的核能复兴计划对增强法国的工业竞争力、创造就业机会以及实…",
+       "time": "17:10",
+       "hot": ""
+      },
+      {
+       "title": "调查显示 92% 的 Web 开发者使用 AI",
+       "url": "https://www.solidot.org/story?sid=86159",
+       "summary": "一项对 291 名开发者、设计师、内容编辑等 CMS 用户的小规模 CMS 现状调查发现，92% 的受访者将 AI 与 CMS 结合使用，6% 的受访者甚至表示会让一个智能体发布所有内容。66% 的受访者表示为了在 ChatGPT、Perp…",
+       "time": "15:59",
+       "hot": ""
+      },
+      {
+       "title": "Meta 旗下服务发生大规模宕机",
+       "url": "https://www.solidot.org/story?sid=86158",
+       "summary": "根据 Downdetector.com 的报告，Meta 旗下服务 Instagram、Facebook、WhatsApp 以及 AI 智能体 Muse 在美国发生大规模宕机事故。截至 12 月 14 日 12:32 a.m. ET (05…",
+       "time": "15:35",
+       "hot": ""
+      },
+      {
+       "title": "微软 Azure 云储存服务宕机 11 小时",
+       "url": "https://www.solidot.org/story?sid=86157",
+       "summary": "微软云服务再次发生大规模宕机事故。微软称，多个区域的 Azure Storage 云储存基础设施发生问题，导致部分部分存储资源不可用，用户访问这些资源时会报错。故障始于 12 月 13 日 17:30 UTC 左右。受影响的服务包括：Azu…",
+       "time": "15:19",
+       "hot": ""
+      },
+      {
+       "title": "当遇到无法解决的问题时狗比猫更早寻求人类的帮助",
+       "url": "https://www.solidot.org/story?sid=86156",
+       "summary": "家犬和家猫是人类最亲密的动物伴侣，但它们的演化历史和社会组织结构都存在显著差异。犬是从一个高度社会化的祖先驯化而来，而猫的祖先则是独居物种，它们与人类的互动关系存在显著差异。研究人员训练了 68 只犬和 65 只猫，学会从一个装置中获取食物…",
+       "time": "00:41",
+       "hot": ""
+      },
+      {
+       "title": "家里的生态系统",
+       "url": "https://www.solidot.org/story?sid=86155",
+       "summary": "人们通常不会把自己的家看作生态系统。但一项迄今为止规模最大的室内生物多样性调查已识别出栖息于加拿大和美国住宅、办公室及其他室内空间的近 2100 种生物。该项目约有 3000 名志愿者参与，分别记录下在自家客厅、地下室和厨房中发现的野生昆虫…",
+       "time": "23:29",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "The Verge",
+     "count": 5,
+     "items": [
+      {
+       "title": "Justice made more music for GTA VI than the rest of their albums combined",
+       "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
+       "summary": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever…",
+       "time": "03:43",
+       "hot": ""
+      },
+      {
+       "title": "My favorite albums of 2026",
+       "url": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026",
+       "summary": "Every year I sit down and put together a list of my personal favorite albums. It's a thing I've done pretty regularly si…",
+       "time": "02:13",
+       "hot": ""
+      },
+      {
+       "title": "Boox’s Picco takes the tiny e-reader crown",
+       "url": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
+       "summary": "Boox’s phone-sized Palma was one of the first pocketable e-readers, and Xteink’s devices quickly became a popular altern…",
+       "time": "00:08",
+       "hot": ""
+      },
+      {
+       "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
+       "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
+       "summary": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now throug…",
+       "time": "23:34",
+       "hot": ""
+      },
+      {
+       "title": "Sega wants players to vote on what franchise to bring back in 2027",
+       "url": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027",
+       "summary": "Alex Kidd? Space Harrier? D? Ecco? Sega is asking the public which classic franchise it should bring back. The company i…",
+       "time": "23:28",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    }
+   ]
+  },
+  {
+   "cat": "技术社区",
+   "en": "DEVELOPERS",
+   "count": 21,
+   "sources": [
+    {
+     "name": "Hacker News",
+     "count": 8,
+     "items": [
+      {
+       "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+       "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+       "summary": "",
+       "time": "05:18",
+       "hot": "612 分 · 197 评论"
+      },
+      {
+       "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+       "url": "https://gravitylinux.org/blog/m4-release/",
+       "summary": "",
+       "time": "03:39",
+       "hot": "559 分 · 252 评论"
+      },
+      {
+       "title": "First steps on a new server",
+       "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+       "summary": "",
+       "time": "22:28",
+       "hot": "540 分 · 251 评论"
+      },
+      {
+       "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+       "url": "https://vurt.org/articles/leaving-canonical/",
+       "summary": "",
+       "time": "07:31",
+       "hot": "425 分 · 107 评论"
+      },
+      {
+       "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+       "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+       "summary": "",
+       "time": "23:54",
+       "hot": "363 分 · 157 评论"
+      },
+      {
+       "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+       "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+       "summary": "",
+       "time": "22:14",
+       "hot": "363 分 · 150 评论"
+      },
+      {
+       "title": "Ask HN: Best podcasts of 2026?",
+       "url": "https://news.ycombinator.com/item?id=50876124",
+       "summary": "For me: - TBPN - World War II with Tom Hanks - Bear Hunt - Prof G Markets - Philosphize This! - Stratechery -…",
+       "time": "21:22",
+       "hot": "350 分 · 407 评论"
+      },
+      {
+       "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+       "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+       "summary": "",
+       "time": "22:26",
+       "hot": "301 分 · 42 评论"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "GitHub Trending",
+     "count": 8,
+     "items": [
+      {
+       "title": "mksglu/context-mode",
+       "url": "https://github.com/mksglu/context-mode",
+       "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 s…",
+       "time": "",
+       "hot": "JavaScript · +1,059 stars today"
+      },
+      {
+       "title": "DietrichGebert/ponytail",
+       "url": "https://github.com/DietrichGebert/ponytail",
+       "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+       "time": "",
+       "hot": "JavaScript · +1,316 stars today"
+      },
+      {
+       "title": "cloudflare/security-audit-skill",
+       "url": "https://github.com/cloudflare/security-audit-skill",
+       "summary": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+       "time": "",
+       "hot": "JavaScript · +820 stars today"
+      },
+      {
+       "title": "twobirdsfly/Hentai-Park",
+       "url": "https://github.com/twobirdsfly/Hentai-Park",
+       "summary": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images,…",
+       "time": "",
+       "hot": "TypeScript · +1,646 stars today"
+      },
+      {
+       "title": "koala73/worldmonitor",
+       "url": "https://github.com/koala73/worldmonitor",
+       "summary": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, s…",
+       "time": "",
+       "hot": "TypeScript · +604 stars today"
+      },
+      {
+       "title": "KeygraphHQ/shannon",
+       "url": "https://github.com/KeygraphHQ/shannon",
+       "summary": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vect…",
+       "time": "",
+       "hot": "TypeScript · +83 stars today"
+      },
+      {
+       "title": "AlexsJones/llmfit",
+       "url": "https://github.com/AlexsJones/llmfit",
+       "summary": "Hundreds of models & providers. One command to find what runs on your hardware.",
+       "time": "",
+       "hot": "Rust · +202 stars today"
+      },
+      {
+       "title": "NousResearch/hermes-agent",
+       "url": "https://github.com/NousResearch/hermes-agent",
+       "summary": "The agent that grows with you",
+       "time": "",
+       "hot": "Python · +576 stars today"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "InfoQ 中文",
+     "count": 5,
+     "items": [
+      {
+       "title": "不抽帧、不上云，如何让多模态大模型实时看懂视频？",
+       "url": "https://www.infoq.cn/article/WSolFmmYpsRoNhxjjFqw?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "16:31",
+       "hot": ""
+      },
+      {
+       "title": "谷歌开源 ABFS，助力大型 Git 仓库加速开发",
+       "url": "https://www.infoq.cn/article/lsr2E99zlKesegS5Lgzo?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "16:00",
+       "hot": ""
+      },
+      {
+       "title": "Think Tasks, Not Tokens：重新思考 Agent 时代的云计算",
+       "url": "https://www.infoq.cn/article/lfD7RfLSYeh12eFzVFb1?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "15:58",
+       "hot": ""
+      },
+      {
+       "title": "TDSQL-C 新架构 2.0：AI时代全新升级的云数据库底座",
+       "url": "https://www.infoq.cn/article/0z1hV8ueiMVvkqjhXT1L?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "15:21",
+       "hot": ""
+      },
+      {
+       "title": "亚马逊云科技推出 Greenlight，用于为 AI 智能体生成策略并完成形式化验证",
+       "url": "https://www.infoq.cn/article/CUUoEbxcVXDQERH7Sewp?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "15:00",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    }
+   ]
+  },
+  {
+   "cat": "热点",
+   "en": "TRENDING",
+   "count": 8,
+   "sources": [
+    {
+     "name": "知乎热榜",
+     "count": 8,
+     "items": [
+      {
+       "title": "甘肃会宁 5.8 级地震已致 62人遇难、百余人受伤，目前救援进展如何？还有哪些信息值得关注？",
+       "url": "https://www.zhihu.com/question/2115708293750583412",
+       "summary": "记者从甘肃省有关部门获悉，截至17时20分，会宁5.8级地震已导致甘肃60人遇难，宁夏2人遇难。 （总台记者 张磊 卢山）更多资讯请下载央视新闻客户端 记者从甘肃省会宁县、宁夏回族自治区西吉县相关部门获悉，会宁5.8级地…",
+       "time": "",
+       "hot": "热度 1"
+      },
+      {
+       "title": "西安一小学家长群接龙驱逐 9 岁转校生，校方被判存在过错，为何会演变至此？哪些环节本可避免矛盾升级？",
+       "url": "https://www.zhihu.com/question/2115590852017927909",
+       "summary": "2025年4月28日，西安市一小学B班的体育课上，学生鹿某（化名）踩伤了同学赫某（化名）手指，事后赫某被诊断为指骨骨折。但在后续费用的垫付上，鹿某母亲张女士和赫某母亲杜女士迟迟未能协商一致。这件原本可通过诉讼解决的民事纠…",
+       "time": "",
+       "hot": "热度 2"
+      },
+      {
+       "title": "如何看待中科院官网撤下陈学思、徐红星两名院士的简历？",
+       "url": "https://www.zhihu.com/question/2115526323699453975",
+       "summary": "光明日报社“光明科学+”12月13日报道，据知社学术圈消息，截至2026年12月12日，中国科学院官网“全体院士名单”中已查询不到陈学思、徐红星院士，其个人信息疑似已被撤下。 公开资料显示，陈学思，男，1959年12月出…",
+       "time": "",
+       "hot": "热度 3"
+      },
+      {
+       "title": "《狂徒末路》剧组伪造公章调用警力，第一出品方为假国企，成都公安已介入调查，涉事各方将承担哪些责任？",
+       "url": "https://www.zhihu.com/question/2115392452337202821",
+       "summary": "2026年12月12日，公安部新闻传媒中心（下称传媒中心）发布声明称，电影《狂徒末路》剧组冒用该中心名义，持虚假文件、伪造公章，违规调用警力。声明同时明确，该中心并非《狂徒末路》的指导单位，从未参与该影片的摄制。 界面新…",
+       "time": "",
+       "hot": "热度 4"
+      },
+      {
+       "title": "画家李晨切土豆插画被质疑用 AI 创作，写实画风遭误认，手绘创作者该如何自证？",
+       "url": "https://www.zhihu.com/question/2113287899252891819",
+       "summary": "近日，知名画家李晨因一幅人物插图被卷入“是否使用AI创作”的争议。 他在社交平台分享画作后，有网友注意到画中人物“切土豆丝”的动作顺序与现实操作不符，进而质疑其“误用了AI照片素材做临摹参考”。 面对“发绘画流程自证清白…",
+       "time": "",
+       "hot": "热度 5"
+      },
+      {
+       "title": "母亲吐槽 178 厘米儿子不到 14 岁还得挂儿科，医生称儿科就诊看年龄不看身高，这背后有啥医学依据？",
+       "url": "https://www.zhihu.com/question/2113961924429869956",
+       "summary": "近日，广东一位母亲在网上分享自己的经历引发不少家长共鸣：孩子才14岁不到，身高已经长到178厘米，看着和成年人差不多，就医却依然要挂儿科。据了解，综合医院儿科常以14周岁作为常规分界，部分儿童专科医院延伸至18周岁，背后…",
+       "time": "",
+       "hot": "热度 6"
+      },
+      {
+       "title": "怎么看安全公司发现，用俄罗斯方块等游戏就能拖住前沿 AI Agent 的攻击，甚至耗尽算力？",
+       "url": "https://www.zhihu.com/question/2115751957419792180",
+       "summary": "近日，网络安全公司 Tracebit 公布了一项有趣的研究：通过在模拟网络安全环境中引入俄罗斯方块、国际象棋、地牢游戏等挑战，研究人员成功让多个前沿 AI 模型偏离原本的任务。 实验中，Kimi K3 将同一个俄罗斯方块…",
+       "time": "",
+       "hot": "热度 7"
+      },
+      {
+       "title": "李连江痛批「非升即走」是毁灭人才：为什么国内的预聘制变成了1个坑招20个人？",
+       "url": "https://www.zhihu.com/question/2113225323785490771",
+       "summary": "港大李连江教授在访谈中提出批评：原版美国终身教职轨是 “一个萝卜一个坑”，学校招人时默认对方有机会留下来；但国内部分高校的预聘制、非升即走已经走样，明明最终只有一个长聘名额，却同时招十几、二十人进场赛马，把原本保护青年学…",
+       "time": "",
+       "hot": "热度 8"
+      }
+     ],
+     "error": ""
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "total": 54,
+  "sources": 8,
+  "sections": 3
+ },
+ "errors": [
+  "百度热搜: HTTP 429",
+  "微博热搜: HTTP 429",
+  "每日 60 秒: HTTP 429"
+ ]
+}
