@@ -1,0 +1,477 @@
+{
+ "date": "2026-12-16",
+ "weekday": "星期三",
+ "generated_at": "2026-12-16T00:31:34+08:00",
+ "brief": {
+  "date": "",
+  "tip": "",
+  "items": []
+ },
+ "sections": [
+  {
+   "cat": "科技资讯",
+   "en": "TECHNOLOGY",
+   "count": 25,
+   "sources": [
+    {
+     "name": "IT之家",
+     "count": 8,
+     "items": [
+      {
+       "title": "漫威电影《复仇者联盟 5》今日上映：预售破 3 亿，口碑两极分化",
+       "url": "https://www.ithome.com/1/042/514.htm",
+       "summary": "漫威新片《复仇者联盟 5：毁灭之日》今日在中国内地正式上映，比北美提前两天。 据灯塔专业版实时数据，截至 12 月 15 日 21 时 14 分，该片预售总票房突破 3 亿元。城市票房方面，上海、北京、广州…",
+       "time": "16:00",
+       "hot": ""
+      },
+      {
+       "title": "谷歌分析 6000 万次 AI 交互：年轻人引领全球 AI 普及，AI 已渗透多数职业",
+       "url": "https://www.ithome.com/1/042/513.htm",
+       "summary": "谷歌官方今日发布《AI 与经济图谱 2.0》研究报告， 分析 Gemini 应用程序、谷歌搜索 AI Mode 和 Gemini API 的 6000 万次去标识化交互数据 ，数据源覆盖 151 个国家 /…",
+       "time": "15:46",
+       "hot": ""
+      },
+      {
+       "title": "Omdia：通用 DRAM 内存价格将在 2028 年转跌 12%，2029 年再跌 30%",
+       "url": "https://www.ithome.com/1/042/512.htm",
+       "summary": "路透社报道称，市场研究公司 Omdia 高级首席分析师 MS Song 在当地时间今日于韩国首尔举行的一场论坛上表示， 预计 通用 DRAM 价格将在 2028 年转向下跌 。 分析师在报告中指出，大宗内存…",
+       "time": "15:44",
+       "hot": ""
+      },
+      {
+       "title": "塔防游戏《植物大战僵尸 2》鸿蒙版官宣明日上线，号称“还是原来的味道”",
+       "url": "https://www.ithome.com/1/042/511.htm",
+       "summary": "塔防游戏《植物大战僵尸 2》官方今日宣布， 本作的鸿蒙版本将于 12 月 16 日上线 ，号称“还是原来的味道”。 据IT之家此前报道，2024 年 2 月， 拓维信息宣布启动《植物大战僵尸 2》鸿蒙原生应…",
+       "time": "15:34",
+       "hot": ""
+      },
+      {
+       "title": "OpenAI：2027 年将成为智能体企业元年",
+       "url": "https://www.ithome.com/1/042/501.htm",
+       "summary": "OpenAI 今日发文称，2027 年将成为智能体企业元年，届时企业将围绕人类与 AI 智能体的工作模式，重新设计工作流程。 IT之家注意到，OpenAI 认为 AI 的发展十分迅速，前进路线基本可以预测。…",
+       "time": "15:32",
+       "hot": ""
+      },
+      {
+       "title": "梅赛德斯-AMG GLC 53 纯电 SUV 发布：671 马力，续航超 600 公里",
+       "url": "https://www.ithome.com/1/042/497.htm",
+       "summary": "梅赛德斯-AMG 今日在美国正式发布了 2028 款高性能 SUV 纯电车型 AMG GLC 53 4MATIC Electric。 类似于上周发布的 C53 轿车，新 SUV 搭载前后双电机，综合功率 6…",
+       "time": "15:21",
+       "hot": ""
+      },
+      {
+       "title": "Steam 新一周游戏销量榜：《酒鬼女神的酒诡》登顶，《GTA 5 增强版》依然在榜",
+       "url": "https://www.ithome.com/1/042/496.htm",
+       "summary": "Steam 平台现已公布了最新一周游戏销量排行榜（2026 年 12 月 8 日 - 2026 年 12 月 15 日，剔除免费游戏），新作《酒鬼女神的酒诡》空降全球收费游戏榜首。 同时，上周冠军《战锤 4…",
+       "time": "15:20",
+       "hot": ""
+      },
+      {
+       "title": "全球仅 2077 块，玩家称希捷擅自丢弃送保的《赛博朋克 2077》限量版 SSD 并拒赔",
+       "url": "https://www.ithome.com/1/042/495.htm",
+       "summary": "Reddit 网友 u/Avrona 今日发文，分享自己将希捷《赛博朋克 2077》联名固态硬盘寄回维修的不愉快经历。 这名用户表示，他手里这块 SSD 不久前出现故障，由于还在保修期内，他将硬盘寄给希捷售…",
+       "time": "15:17",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "少数派",
+     "count": 6,
+     "items": [
+      {
+       "title": "社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物",
+       "url": "https://sspai.com/post/120727",
+       "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...",
+       "time": "17:03",
+       "hot": ""
+      },
+      {
+       "title": "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性",
+       "url": "https://sspai.com/post/120587",
+       "summary": "如果你一直在等国行Apple智能上线，那么今天凌晨推送的iOS27.3，可能是今年下半年最值得你关注的一次系统更新。除了国行Apple智能终于落地，在iOS27.2测试期间短暂露面又被撤回的新版健康A ...",
+       "time": "15:37",
+       "hot": ""
+      },
+      {
+       "title": "这个跨年夜，来贵阳和科技一起过节",
+       "url": "https://sspai.com/post/120730",
+       "summary": "今年年末，由贵阳阿云朵仓（AYDC）发起，少数派、节庆系统设计团队nńñ、舞台现场体验设计团队「响AHEM」联合共创2026–2027跨年企划「盛筵将至FEASTINCOMING」。这次聚会你不会看到 ...",
+       "time": "11:57",
+       "hot": ""
+      },
+      {
+       "title": "国行 Apple 智能正式发布：这些功能已经准备好",
+       "url": "https://sspai.com/post/118404",
+       "summary": "iOS 27.3 Beta 带来了姗姗来迟的国行版 Apple 智能，这些细节你值得了解。",
+       "time": "10:45",
+       "hot": ""
+      },
+      {
+       "title": "派早报：vivo 发布 vivo S70 系列新机等",
+       "url": "https://sspai.com/post/120722",
+       "summary": "的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章不靠摆拍留住氛围，vivoS70旗舰版 ...",
+       "time": "08:20",
+       "hot": ""
+      },
+      {
+       "title": "派评 | 近期值得关注的 App",
+       "url": "https://sspai.com/post/120675",
+       "summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀",
+       "time": "17:40",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "Solidot",
+     "count": 6,
+     "items": [
+      {
+       "title": "甲骨文可能终止了 VirtualBox 项目开发",
+       "url": "https://www.solidot.org/story?sid=86174",
+       "summary": "虽然目前还没有正式声明，但种种迹象显示甲骨文可能终止了 VirtualBox 项目开发，解散了相关团队。目前绝大多数 Linux 虚拟化方案是基于 KVM，而 VirtualBox 不再具备竞争优势。 VirtualBox 资深开发者 Kl…",
+       "time": "21:26",
+       "hot": ""
+      },
+      {
+       "title": "山东研究发现数学性别刻板印象与数学学习焦虑正相关",
+       "url": "https://www.solidot.org/story?sid=86173",
+       "summary": "对山东临沂一所公立中学一群平均年龄 13.5 岁、女生占 55% 的 469 名初一和初二学生的调查发现，数学性别刻板印象与数学学习焦虑正相关。数学性别刻板印象程度越高，其数学焦虑感越强，数学学习投入水平越低。女生尤其容易受负面刻板印象的影…",
+       "time": "21:05",
+       "hot": ""
+      },
+      {
+       "title": "减少娱乐性质的屏幕使用有助于改善心理健康",
+       "url": "https://www.solidot.org/story?sid=86172",
+       "summary": "数字设备已成为日常生活中的一部分，但过度使用屏幕可能会对心理健康产生负面影响。沙特 Sattam bin Abdulaziz 王子大学的研究人员对本校的本科生展开了一项减少娱乐屏幕使用的实验。80 名学生被随机分配到实验组和对照组。实验组的…",
+       "time": "19:47",
+       "hot": ""
+      },
+      {
+       "title": "猴子使用类似算法的方法解决背包问题",
+       "url": "https://www.solidot.org/story?sid=86171",
+       "summary": "打包行李或平衡预算之类的任务旨在规定限制内选出最优的组合。这种任务被称为背包问题，属于 NP 完全问题，也就是随着选项的增加，组合数会呈指数级增长。一项对猴子神经元活动的研究发现，猴子会使用类似算法的方法解决背包问题。人类依赖算术去解决背包…",
+       "time": "19:20",
+       "hot": ""
+      },
+      {
+       "title": "针对微软 IIS 漏洞的攻击在扩大",
+       "url": "https://www.solidot.org/story?sid=86170",
+       "summary": "微软上周的例行安全更新修复了高危漏洞 CVE-2026-142748 aka NemesIIS，该漏洞的风险评分为 9.8/10 分。在发布补丁数小时内，众多黑客组织就在 AI 工具帮助下对尚未及时打上补丁的 IIS 服务器展开攻击。安全公…",
+       "time": "17:02",
+       "hot": ""
+      },
+      {
+       "title": "AI 如何影响哈佛的 Math 55 课",
+       "url": "https://www.solidot.org/story?sid=86169",
+       "summary": "Math 55 是哈佛大学面向大一学生的数学选修课，以难度极高和进度极快著称，它包括了 Studies in Algebra and Group Theory (Math 55a)和 Studies in Real and Complex…",
+       "time": "16:14",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "The Verge",
+     "count": 5,
+     "items": [
+      {
+       "title": "Tesla gets the green light for FSD rollout in Europe",
+       "url": "https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout",
+       "summary": "Tesla's Assisted Driving system has secured European Union backing, clearing a regulatory hurdle that brings the vehicle…",
+       "time": "00:03",
+       "hot": ""
+      },
+      {
+       "title": "Public’s new trading platform is built around AI",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+       "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The pla…",
+       "time": "00:03",
+       "hot": ""
+      },
+      {
+       "title": "Spotify announces a new Audiobooks Plus plan with an extra 30 hours of listening",
+       "url": "https://www.theverge.com/tech/1056252/spotify-premium-subscription-audiobooks-plus-30-hours-extra-listening",
+       "summary": "Spotify subscribers with Premium Individual, Premium Duo, or Premium Family plans get 15 hours of audiobook listening pe…",
+       "time": "23:35",
+       "hot": ""
+      },
+      {
+       "title": "The Dia browser is going all in on the split screen",
+       "url": "https://www.theverge.com/tech/1056331/dia-browser-splits-ai",
+       "summary": "The team at The Browser Company has been building an AI-centric browser called Dia for the last couple of years. You kno…",
+       "time": "23:07",
+       "hot": ""
+      },
+      {
+       "title": "Apple begins shipping Mac Minis assembled in Houston",
+       "url": "https://www.theverge.com/tech/1056353/apple-mac-mini-assembly-houston",
+       "summary": "Apple says the first Mac minis \"assembled in Houston with components sourced from around the world\" are starting to ship…",
+       "time": "22:27",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    }
+   ]
+  },
+  {
+   "cat": "技术社区",
+   "en": "DEVELOPERS",
+   "count": 21,
+   "sources": [
+    {
+     "name": "Hacker News",
+     "count": 8,
+     "items": [
+      {
+       "title": "DeepSeek-v4.1-Flash-1214",
+       "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+       "summary": "",
+       "time": "20:40",
+       "hot": "2287 分 · 970 评论"
+      },
+      {
+       "title": "Skydive",
+       "url": "https://openai.com/index/meet-skydive/",
+       "summary": "",
+       "time": "03:02",
+       "hot": "1591 分 · 1362 评论"
+      },
+      {
+       "title": "Permission received from Arm to keep running this site",
+       "url": "https://arm.jonpalmisc.com/?date=20261214",
+       "summary": "",
+       "time": "02:28",
+       "hot": "906 分 · 106 评论"
+      },
+      {
+       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+       "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+       "summary": "",
+       "time": "08:41",
+       "hot": "809 分 · 380 评论"
+      },
+      {
+       "title": "HashiCorp HCP Terraform is still down after the weekend",
+       "url": "https://status.hashicorp.com",
+       "summary": "",
+       "time": "20:58",
+       "hot": "697 分 · 428 评论"
+      },
+      {
+       "title": "Gemini Agent",
+       "url": "https://gemini.google/overview/agent/",
+       "summary": "",
+       "time": "01:12",
+       "hot": "601 分 · 296 评论"
+      },
+      {
+       "title": "No home",
+       "url": "https://ethanmarcotte.com/wrote/no-home/",
+       "summary": "",
+       "time": "02:15",
+       "hot": "512 分 · 207 评论"
+      },
+      {
+       "title": "Technical Review at Oxide",
+       "url": "https://rfd.shared.oxide.computer/rfd/0801",
+       "summary": "",
+       "time": "03:25",
+       "hot": "469 分 · 154 评论"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "GitHub Trending",
+     "count": 8,
+     "items": [
+      {
+       "title": "BitterSecurity/Decepticon",
+       "url": "https://github.com/BitterSecurity/Decepticon",
+       "summary": "Autonomous Hacking Agent for Red Team",
+       "time": "",
+       "hot": "Python · +1,689 stars today"
+      },
+      {
+       "title": "heygen-com/hyperframes",
+       "url": "https://github.com/heygen-com/hyperframes",
+       "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or…",
+       "time": "",
+       "hot": "TypeScript · +3,188 stars today"
+      },
+      {
+       "title": "NousResearch/hermes-agent",
+       "url": "https://github.com/NousResearch/hermes-agent",
+       "summary": "The agent that grows with you",
+       "time": "",
+       "hot": "Python · +671 stars today"
+      },
+      {
+       "title": "horizon-rust/horizon",
+       "url": "https://github.com/horizon-rust/horizon",
+       "summary": "Minecraft 26.3 rewritten in Rust.",
+       "time": "",
+       "hot": "Rust · +1,215 stars today"
+      },
+      {
+       "title": "twobirdsfly/Hentai-Park",
+       "url": "https://github.com/twobirdsfly/Hentai-Park",
+       "summary": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images,…",
+       "time": "",
+       "hot": "TypeScript · +2,655 stars today"
+      },
+      {
+       "title": "obra/superpowers",
+       "url": "https://github.com/obra/superpowers",
+       "summary": "An agentic skills framework & software development methodology that works.",
+       "time": "",
+       "hot": "Shell · +589 stars today"
+      },
+      {
+       "title": "mksglu/context-mode",
+       "url": "https://github.com/mksglu/context-mode",
+       "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 s…",
+       "time": "",
+       "hot": "JavaScript · +970 stars today"
+      },
+      {
+       "title": "shiyu-coder/Kronos",
+       "url": "https://github.com/shiyu-coder/Kronos",
+       "summary": "Kronos: A Foundation Model for the Language of Financial Markets",
+       "time": "",
+       "hot": "Python · +109 stars today"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "InfoQ 中文",
+     "count": 5,
+     "items": [
+      {
+       "title": "把 AI 塞进原有的研发流程，就能提效吗？",
+       "url": "https://www.infoq.cn/video/DbgS3J3XRVmAxu1wYUjm?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "23:15",
+       "hot": ""
+      },
+      {
+       "title": "AI 开始挑战密码学，互联网迎来一场大规模加密迁移",
+       "url": "https://www.infoq.cn/article/kavbB2tdUUft7sVdJcKF?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "20:30",
+       "hot": ""
+      },
+      {
+       "title": "OpenAI 突然发布 Skydive！Altman 对标初代 iPhone，这次要改变人类使用电脑的方式",
+       "url": "https://www.infoq.cn/article/NzbQCorNht49SWT6gh4s?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "20:24",
+       "hot": ""
+      },
+      {
+       "title": "Android App 接入 AI Agent 没那么简单：一位 Android 开发者的踩坑实录",
+       "url": "https://www.infoq.cn/article/hGGePA7XF9DzyStkBjKj?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "19:54",
+       "hot": ""
+      },
+      {
+       "title": "从记住事实到理解用户：货拉拉 Agent 六类分层记忆的架构取舍与生产实践｜AICon北京",
+       "url": "https://www.infoq.cn/article/6hNLhG8KHKT4FMmkpK9G?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "19:30",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    }
+   ]
+  },
+  {
+   "cat": "热点",
+   "en": "TRENDING",
+   "count": 8,
+   "sources": [
+    {
+     "name": "知乎热榜",
+     "count": 8,
+     "items": [
+      {
+       "title": "G20 峰会于 12 月 14 日至 15 日在美国佛罗里达州迈阿密举行，此次G20峰会的看点有哪些？",
+       "url": "https://www.zhihu.com/question/2115872306731946888",
+       "summary": "二十国集团（G20）领导人第二十一次峰会（简称“G20峰会”）于12月14日至15日在美国佛罗里达州迈阿密举行。作为具有广泛代表性的重要多边平台，此次峰会引发国际社会高度关注。 https://mp.weixin.qq.…",
+       "time": "",
+       "hot": "热度 1"
+      },
+      {
+       "title": "贤合庄关联公司被列为失信被执行人，门店从高峰期约800家缩至十几家，曾经的网红餐饮品牌为何走到这一步？",
+       "url": "https://www.zhihu.com/question/2112241975160262952",
+       "summary": "据界面新闻，工商信息显示，近日，因有履行能力而拒不履行生效法律文书确定义务，贤合庄关联公司成都市贤合庄品牌管理有限公司被列为失信被执行人。该公司成立于2019年6月，法定代表人为周文见，现由四川至膳品牌管理有限公司、福建…",
+       "time": "",
+       "hot": "热度 2"
+      },
+      {
+       "title": "大众在印度年利润仅 1 亿元却被追税 80 亿且申诉遭驳回，这一判罚的依据是什么？",
+       "url": "https://www.zhihu.com/question/2115900596557440091",
+       "summary": "一年利润才1亿元 却被追税80亿元 大众申诉还被印度驳回了 大众印度被追税80亿申诉遭驳回",
+       "time": "",
+       "hot": "热度 3"
+      },
+      {
+       "title": "一律师沉迷AI短剧无法专注工作，一口气 3 倍速狂刷 500 多部后卸载APP，这种戒断办法有用吗？",
+       "url": "https://www.zhihu.com/question/2113655682415194608",
+       "summary": "赘婿逆袭、神医下山、豪门闪婚等成熟爽点套路正在被AI短剧批量复制。高度雷同的桥段轮番上演，但流水线式生产的剧情却让不少人刷得停不下来，「AI短剧越刷越晚」成为不少网友的共同感受。 33 岁的 Kim 是一名在深圳工作的知…",
+       "time": "",
+       "hot": "热度 4"
+      },
+      {
+       "title": "如何评价《原神》角色预告-「达妮卡：锚刃旋游」？",
+       "url": "https://www.zhihu.com/question/2116140737700049072",
+       "summary": "阻碍可能来自各个方面：敌人、环境，甚至…盟友。 举起利刃，一并扫除吧。 中文CV： 薇斯纳——龟娘 达妮卡——朱婧 日文CV： 薇斯纳——平野绫 达妮卡——原由实",
+       "time": "",
+       "hot": "热度 5"
+      },
+      {
+       "title": "王励勤表示今年国乒「出色完成全年重大赛事任务」，以及「总决赛2金较正常」，对此你怎么看？",
+       "url": "https://www.zhihu.com/question/2116158426980152103",
+       "summary": "在接受采访时，中国乒协主席王励勤表示，国乒出色完成全年重大赛事任务。 王励勤说道：“WTT总决赛是今年最后一站国际赛事，在本次比赛当中，中国乒乓球队所有运动员、教练员、工作人员顽强拼搏、团结一心，取得了两…",
+       "time": "",
+       "hot": "热度 6"
+      },
+      {
+       "title": "美国黑人男子种族歧视亚裔老兵，遭其现场回击回旋踢赶走，在美国遇种族歧视，当场反击是最好的自卫方式吗？",
+       "url": "https://www.zhihu.com/question/2116127913791844904",
+       "summary": "美国黑人男子挑衅亚裔老兵，挨了回旋踢悻悻离开美国黑人男子挑衅亚裔老兵，挨了回旋踢悻悻离开 近日，美国一名亚裔退伍军人发布视频称自己在波士顿地铁站遭种族歧视并发生肢体冲突。事发12月7日，退伍军人称与未婚妻及朋友回家途中在…",
+       "time": "",
+       "hot": "热度 7"
+      },
+      {
+       "title": "车主称比亚迪新车行驶中方向盘锁死，店方称是脚垫安装致线束破皮，到底是车有问题还是脚垫安装不当？",
+       "url": "https://www.zhihu.com/question/2115126539155136570",
+       "summary": "（原标题：“方向盘根本转不动！”车主称比亚迪新车行驶中方向盘锁死还不能熄火，吓得不敢开电车…店方：安装脚垫致线束破皮） 温州的蔡先生反映，他购买的一台比亚迪电车才开了三个月，行驶中突发方向盘转不动。而4S店给出的解释，让…",
+       "time": "",
+       "hot": "热度 8"
+      }
+     ],
+     "error": ""
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "total": 54,
+  "sources": 8,
+  "sections": 3
+ },
+ "errors": [
+  "百度热搜: HTTP 403",
+  "微博热搜: HTTP 403",
+  "每日 60 秒: HTTP 403"
+ ]
+}

@@ -5,7 +5,14 @@
   <link>https://allureluoli.github.io/auto_news/</link>
   <description>每天 7 点自动汇总的科技、技术与热榜速览</description>
   <language>zh-CN</language>
-  <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0800</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0800</lastBuildDate>
+  <item>
+    <title>12.16 新闻早报</title>
+    <link>https://allureluoli.github.io/auto_news/day/2026-12-16/</link>
+    <guid isPermaLink="true">https://allureluoli.github.io/auto_news/day/2026-12-16/</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0800</pubDate>
+    <description>54 条 · </description>
+  </item>
   <item>
     <title>12.14 新闻早报</title>
     <link>https://allureluoli.github.io/auto_news/day/2026-12-14/</link>
@@ -208,13 +215,6 @@
     <guid isPermaLink="true">https://allureluoli.github.io/auto_news/day/2026-11-15/</guid>
     <pubDate>Sun, 15 Nov 2026 00:00:00 +0800</pubDate>
     <description>68 条 · 雪假来了，多地已公布放假时间：时长 3 天，与周六周日连休，形成 5 天小长假</description>
-  </item>
-  <item>
-    <title>11.14 新闻早报</title>
-    <link>https://allureluoli.github.io/auto_news/day/2026-11-14/</link>
-    <guid isPermaLink="true">https://allureluoli.github.io/auto_news/day/2026-11-14/</guid>
-    <pubDate>Sat, 14 Nov 2026 00:00:00 +0800</pubDate>
-    <description>68 条 · 新一轮大范围雨雪来袭：兰州、银川、太原或迎来今冬初雪，东北地区东部有暴雪或大暴雪</description>
   </item>
 </channel>
 </rss>
