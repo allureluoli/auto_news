@@ -1,0 +1,587 @@
+{
+ "date": "2026-12-17",
+ "weekday": "星期四",
+ "generated_at": "2026-12-17T11:06:18+08:00",
+ "brief": {
+  "date": "",
+  "tip": "",
+  "items": []
+ },
+ "sections": [
+  {
+   "cat": "科技资讯",
+   "en": "TECHNOLOGY",
+   "count": 25,
+   "sources": [
+    {
+     "name": "IT之家",
+     "count": 8,
+     "items": [
+      {
+       "title": "转售 Galaxy Watch 更安心：三星酝酿深度擦除，覆盖数据真正“清空”智能手表",
+       "url": "https://www.ithome.com/1/043/271.htm",
+       "summary": "科技媒体 Android Authority 昨日（12 月 16 日）发布博文，报道称三星正酝酿为 Galaxy Watch 系列智能手表， 开发名为“深度擦除”（Deep erase）的功能，在用户重置…",
+       "time": "02:42",
+       "hot": ""
+      },
+      {
+       "title": "技嘉预热 AORUS MASTER 游戏本：超薄机身，搭载第 4 代英特尔酷睿 Ultra 处理器",
+       "url": "https://www.ithome.com/1/043/270.htm",
+       "summary": "技嘉 (GIABYTE) AORUS 官方北京时间昨日释出预热，宣布将在 CES 2027 发布 搭载第 4 代英特尔酷睿 Ultra 处理器的 AORUS MASTER 游戏笔记本电脑 。 这一产品拥有超…",
+       "time": "02:41",
+       "hot": ""
+      },
+      {
+       "title": "前思科 CEO 钱伯斯警告：未来五年内恐将有半数 AI 企业倒下",
+       "url": "https://www.ithome.com/1/043/246.htm",
+       "summary": "对投资者来说，当今的 AI 热潮不断造就大赢家，同时也让一批又一批企业折戟沉沙。前思科 CEO 约翰 · 钱伯斯在《Sozzi Unleashed》节目中警告，并非所有企业都能借着 AI 热潮水涨船高。未来…",
+       "time": "02:32",
+       "hot": ""
+      },
+      {
+       "title": "OpenAI 电脑操作 AI 工具 Skydive 破圈控制宇树机器人，37 秒把可乐放进抽屉",
+       "url": "https://www.ithome.com/1/043/240.htm",
+       "summary": "根据 Awesome Skydive Robotics 开源项目收录信息，在 OpenAI 于 12 月 14 日推出全新电脑交互功能 Skydive 之后， 将其用于机器人领域的项目涌现，目前已收录了 1…",
+       "time": "02:22",
+       "hot": ""
+      },
+      {
+       "title": "宝马 5 系曜影限量版上市：磨砂深灰车漆加持，46.8 万元限量 2000 台",
+       "url": "https://www.ithome.com/1/043/239.htm",
+       "summary": "今天（17 日）上午，宝马中国宣布，BMW 5 系曜影限量版正式上市， 限量 2000 台 ，建议零售价 468000 元。据悉，新车提供专属的磨砂深灰车漆与熏黑设计，并搭载个性化定制 Merino 真皮内…",
+       "time": "02:20",
+       "hot": ""
+      },
+      {
+       "title": "宝马第六代电动汽车频繁高强度快充会被限制充电功率，歇几天才能恢复",
+       "url": "https://www.ithome.com/1/043/238.htm",
+       "summary": "宝马（BMW）已证实，其第六代（Gen6）电动汽车在电池频繁经历高强度快充时，会暂时降低直流（DC）充电功率。 IT之家注意到，宝马当地时间 12 月 16 日在对该系统的解释中表示，频繁使用大功率充电（H…",
+       "time": "02:19",
+       "hot": ""
+      },
+      {
+       "title": "铭瑄英特尔 Z990 芯片组主板规划曝光，已有 7 个型号备案注册",
+       "url": "https://www.ithome.com/1/043/237.htm",
+       "summary": "主板制造商铭瑄 (Maxsun) 此前已对两款采用英特尔 Z990 芯片组的主板进行了预热，分别是旗舰款式 MS-iCraft Z990 Vertex 和面向主流的 终结者新品 。 而根据铭瑄向欧亚经济联盟…",
+       "time": "02:11",
+       "hot": ""
+      },
+      {
+       "title": "股神巴菲特生前为何没投英伟达？伯克希尔前投资经理揭秘“未达投资门槛”",
+       "url": "https://www.ithome.com/1/043/236.htm",
+       "summary": "当地时间 15 日，曾在伯克希尔 · 哈撒韦任职投资经理 15 年、后转投摩根大通并执掌该行战略投资部门的托德 · 康布斯在播客节目《Invest Like the Best》中回忆，在巴菲特生前，有时一年…",
+       "time": "02:09",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "少数派",
+     "count": 6,
+     "items": [
+      {
+       "title": "派早报：Google 发布决策模型 Gemini Decision 2 等",
+       "url": "https://sspai.com/post/120876",
+       "summary": "字节跳动发布新款模型、微软推出多款小型 AI 模型等。",
+       "time": "08:40",
+       "hot": ""
+      },
+      {
+       "title": "有关后量子加密，你值得了解的这些事",
+       "url": "https://sspai.com/prime/story/post-quantum-migration-under-the-hood",
+       "summary": "在此前的《向后量子密码学的提前迁移》中，我们介绍了最近AI在数学研究上的进展，如何打乱了密码学界原本为应对量子计算而制定的迁移计划。本文中，我们继续这个话题，从一次具体的上网经历出发，聊聊这些变化和你 ... 查看全文 本文为会员文章，出自…",
+       "time": "15:23",
+       "hot": ""
+      },
+      {
+       "title": "在寒冷的冬天，来一碗热乎乎的汤面吧",
+       "url": "https://sspai.com/post/94969",
+       "summary": "希望每一个忙碌的人，都能在这碗朴素的味道中找到一丝慰藉，找到属于自己的幸福滋味。",
+       "time": "14:47",
+       "hot": ""
+      },
+      {
+       "title": "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全",
+       "url": "https://sspai.com/post/118379",
+       "summary": "用任何 AI 工具之前，先弄清自己的数据从哪来、到哪去，我认为比先学什么技巧都更有长期价值。",
+       "time": "11:08",
+       "hot": ""
+      },
+      {
+       "title": "派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等",
+       "url": "https://sspai.com/post/120800",
+       "summary": "Google 发布 Lyria 4 音乐模型，iPhone 国行上线地震预警通知等。",
+       "time": "09:30",
+       "hot": ""
+      },
+      {
+       "title": "社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物",
+       "url": "https://sspai.com/post/120727",
+       "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...",
+       "time": "17:03",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "Solidot",
+     "count": 6,
+     "items": [
+      {
+       "title": "《Squadron 42》将于 6 月 30 日发售",
+       "url": "https://www.solidot.org/story?sid=86188",
+       "summary": "《星际公民(Star Citizen)》的独立单机战役《Squadron 42》宣布于 2027 年 6 月 30 日发售。鉴于开发商 Cloud Imperium Games 的历史， 这个日期是否完全不会变很多人还是抱有怀疑态度。《星际…",
+       "time": "01:12",
+       "hot": ""
+      },
+      {
+       "title": "欧盟成员国同意启动自己的载人航天项目",
+       "url": "https://www.solidot.org/story?sid=86187",
+       "summary": "欧盟成员国同意启动自己的载人航天项目。周二 ESA 召集的成员国部长级会议批准了一项 2.6 亿欧元的启动资金。这笔资金原本是为与 NASA 的联合项目所预留的，但由于预算削减以及美国特朗普政府政策的转变，联合项目现已搁置。这笔拨款代表着为…",
+       "time": "22:20",
+       "hot": ""
+      },
+      {
+       "title": "尼安德特人曾用赭石处理兽皮",
+       "url": "https://www.solidot.org/story?sid=86186",
+       "summary": "考古学家在三件距今 51,000 年的皮革加工工具上发现了红赭石留下的痕迹。这表明生活在今天德国境内的尼安德特人曾使用赭石处理兽皮——可能是为延长兽皮使用寿命，使其在冰河时代能更好抵御潮湿，或者可能只是为了美观。尼安德特人会使用多种骨制工具…",
+       "time": "20:58",
+       "hot": ""
+      },
+      {
+       "title": "2026 年朝鲜黑客窃取的加密货币价值高达 74 亿美元",
+       "url": "https://www.solidot.org/story?sid=86185",
+       "summary": "2026 年朝鲜黑客窃取的加密货币价值高达 74 亿美元，四倍多于 2025 年，占到了全年被盗加密货币的 83%。区块链分析公司T RM Labs 本周发布的报告指出，截至 12 月 7 日，今年黑客窃取的加密货币总额近 90 亿美元，较…",
+       "time": "19:58",
+       "hot": ""
+      },
+      {
+       "title": "美国卫星市场面临发射危机",
+       "url": "https://www.solidot.org/story?sid=86184",
+       "summary": "发射能力曾被视为一个已解决的问题，但美国正面临着日益严重的发射危机。原因是最大的火箭发射提供商 SpaceX 准备淘汰其主力发射火箭 Falcon 9，全面转向下一代火箭 Starship。SpaceX 已经停止销售 2028 年之后的 F…",
+       "time": "17:48",
+       "hot": ""
+      },
+      {
+       "title": "为追赶 AI 竞争对手 Meta 大规模拆书扫描",
+       "url": "https://www.solidot.org/story?sid=86183",
+       "summary": "根据最新的法庭诉讼文件，在 Anthropic 和亚马逊等公司之后，Meta 正在采用购买实体书，拆开书脊、扫描书页，以增加其 AI 数据集。此前美国法庭裁决，这种收集数据集的做法属于“合理使用”。使用影子图书馆的盗版电子书库则被认为存在法…",
+       "time": "17:27",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "The Verge",
+     "count": 5,
+     "items": [
+      {
+       "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+       "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+       "summary": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple…",
+       "time": "06:59",
+       "hot": ""
+      },
+      {
+       "title": "This compact 45W power bank with two built-in cables is down to $30",
+       "url": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
+       "summary": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with…",
+       "time": "05:57",
+       "hot": ""
+      },
+      {
+       "title": "Avengers: Doomsday is the quintessential Marvel disappointment",
+       "url": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
+       "summary": "One of the more frustrating things about modern superhero comics is the way they can get stuck in repetitive patterns. C…",
+       "time": "04:20",
+       "hot": ""
+      },
+      {
+       "title": "Alexa is coming to the Amazon Photos app",
+       "url": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
+       "summary": "One of the most useful features of Amazon's recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile ap…",
+       "time": "04:06",
+       "hot": ""
+      },
+      {
+       "title": "I tested several cases for the Switch 2 and these are the best",
+       "url": "https://www.theverge.com/reviews/691319/best-switch-2-cases",
+       "summary": "You might find it kind of sad to put your hard-earned Switch 2 into a protective case. To me, it’s freeing. Sure, it can…",
+       "time": "02:51",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    }
+   ]
+  },
+  {
+   "cat": "技术社区",
+   "en": "DEVELOPERS",
+   "count": 21,
+   "sources": [
+    {
+     "name": "Hacker News",
+     "count": 8,
+     "items": [
+      {
+       "title": "The end of Anna's Archive",
+       "url": "https://annas-archive.gl/",
+       "summary": "",
+       "time": "02:58",
+       "hot": "2479 分 · 604 评论"
+      },
+      {
+       "title": "I don't want your goddamn Claude output",
+       "url": "https://news.ycombinator.com/item?id=50927814",
+       "summary": "Jesus H Christ the number of people bombarding me with walls of text generated by their Claude is burying me a…",
+       "time": "07:28",
+       "hot": "1043 分 · 474 评论"
+      },
+      {
+       "title": "Own Your Phone",
+       "url": "https://www.ownyourphone.org/",
+       "summary": "",
+       "time": "03:58",
+       "hot": "756 分 · 237 评论"
+      },
+      {
+       "title": "Gemini Titanium",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+       "summary": "",
+       "time": "00:03",
+       "hot": "648 分 · 306 评论"
+      },
+      {
+       "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+       "url": "https://news.ycombinator.com/item?id=50927980",
+       "summary": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–…",
+       "time": "07:44",
+       "hot": "485 分 · 182 评论"
+      },
+      {
+       "title": "Opensky – Open-source alternative to OpenAI Skydive",
+       "url": "https://github.com/saadkamal/opensky",
+       "summary": "",
+       "time": "23:19",
+       "hot": "444 分 · 117 评论"
+      },
+      {
+       "title": "Micron and Apple expand partnership with American-made memory",
+       "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+       "summary": "",
+       "time": "22:29",
+       "hot": "439 分 · 200 评论"
+      },
+      {
+       "title": "Allstate has been attacked almost continuously by AI tools",
+       "url": "https://www.allstate.com/serviceupdate",
+       "summary": "",
+       "time": "00:22",
+       "hot": "435 分 · 335 评论"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "GitHub Trending",
+     "count": 8,
+     "items": [
+      {
+       "title": "openai/plugins",
+       "url": "https://github.com/openai/plugins",
+       "summary": "OpenAI Plugins",
+       "time": "",
+       "hot": "JavaScript · +620 stars today"
+      },
+      {
+       "title": "danieldaeschle/rusty-teams",
+       "url": "https://github.com/danieldaeschle/rusty-teams",
+       "summary": "A fast, native Microsoft Teams chat client.",
+       "time": "",
+       "hot": "Rust · +825 stars today"
+      },
+      {
+       "title": "heygen-com/hyperframes",
+       "url": "https://github.com/heygen-com/hyperframes",
+       "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or…",
+       "time": "",
+       "hot": "TypeScript · +2,118 stars today"
+      },
+      {
+       "title": "shanraisshan/claude-code-best-practice",
+       "url": "https://github.com/shanraisshan/claude-code-best-practice",
+       "summary": "from vibe coding to agentic engineering - practice makes claude perfect",
+       "time": "",
+       "hot": "HTML · +753 stars today"
+      },
+      {
+       "title": "mattpocock/skills",
+       "url": "https://github.com/mattpocock/skills",
+       "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+       "time": "",
+       "hot": "Shell · +1,313 stars today"
+      },
+      {
+       "title": "BitterSecurity/Decepticon",
+       "url": "https://github.com/BitterSecurity/Decepticon",
+       "summary": "Autonomous Hacking Agent for Red Team",
+       "time": "",
+       "hot": "Python · +2,614 stars today"
+      },
+      {
+       "title": "Zaneris/passenger",
+       "url": "https://github.com/Zaneris/passenger",
+       "summary": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor…",
+       "time": "",
+       "hot": "C# · +523 stars today"
+      },
+      {
+       "title": "horizon-rust/horizon",
+       "url": "https://github.com/horizon-rust/horizon",
+       "summary": "Minecraft 26.3 rewritten in Rust.",
+       "time": "",
+       "hot": "Rust · +1,040 stars today"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "InfoQ 中文",
+     "count": 5,
+     "items": [
+      {
+       "title": "亚马逊云科技推出 API Portal，要帮企业找出“自己都不知道”的 API",
+       "url": "https://www.infoq.cn/article/ZJOJvtsdxrzOWeSuFskx?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "11:00",
+       "hot": ""
+      },
+      {
+       "title": "24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次",
+       "url": "https://www.infoq.cn/article/S7QYrA9RNPsuSECMdtU5?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "10:36",
+       "hot": ""
+      },
+      {
+       "title": "OpenAI 自曝内部也被 AI Slop 困扰：如果人类跟不上 AI，就该放慢研发速度",
+       "url": "https://www.infoq.cn/article/scASN6cZexLkNxRUCcyc?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "10:26",
+       "hot": ""
+      },
+      {
+       "title": "4.3 万个 Agent 同时开工：Anthropic 用八个月内部数据，给出“智能体规模化”第一份定量答案",
+       "url": "https://www.infoq.cn/article/INmb8ZohQKDDrtoMf9Bk?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "10:10",
+       "hot": ""
+      },
+      {
+       "title": "AI 的答案可以变，但业务结果不能失控：生产级 Agent 的六大架构原则",
+       "url": "https://www.infoq.cn/article/rp3Kj2wys3tjSHaHCO4S?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "10:00",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    }
+   ]
+  },
+  {
+   "cat": "热点",
+   "en": "TRENDING",
+   "count": 22,
+   "sources": [
+    {
+     "name": "知乎热榜",
+     "count": 8,
+     "items": [
+      {
+       "title": "特朗普表示美国愿向中国出口更多芯片，双方同意在芯片领域开展合作，释放了哪些信号？",
+       "url": "https://www.zhihu.com/question/2116561077471286361",
+       "summary": "特朗普表示美国愿向中国出口更多芯片。双方同意在芯片领域开展合作，实现互利共赢。 https://mp.weixin.qq.com/s/vyKm-EKE08WTMu3JjVbJ_g",
+       "time": "",
+       "hot": "热度 1"
+      },
+      {
+       "title": "网红白虎「宫百万」在乌克兰遭举报带走，主人称后续可能把老虎带回中国，具体情况如何？带回中国可行吗？",
+       "url": "https://www.zhihu.com/question/2116576005494137742",
+       "summary": "千万粉丝网红博主“宫百万”回应所养孟加拉白虎被带走一事。 该博主称，目前正与乌克兰当地动保组织协商“乐捐”金额；并称此前多次遭动保举报证件和扰民，均因“证件合法、邻居签字同意”未获认定。本次指控涉及让白虎舔…",
+       "time": "",
+       "hot": "热度 2"
+      },
+      {
+       "title": "华春莹再度出任外交部新闻发言人，哪些信息值得关注？",
+       "url": "https://www.zhihu.com/question/2116652239800629161",
+       "summary": "国务院新闻办官网公布《中央国家机关和地方2027年新闻发言人名录》。其中，相较2026年名单，外交部副部长华春莹再度出任外交部新闻发言人。 外交部副部长华春莹再度出任外交部新闻发言人|界面新闻 · 快讯 1…",
+       "time": "",
+       "hot": "热度 3"
+      },
+      {
+       "title": "百度文心智能体平台宣布 12 月 31 日停运，背后有何考量？目前各大厂的智能体业务布局有何变化？",
+       "url": "https://www.zhihu.com/question/2116551503343382643",
+       "summary": "百度文心智能体平台日前发布停服公告：平台将于 2026 年 12 月 31 日 0 点停止运营，届时所创建的智能体、插件、工作流、知识库及其他相关服务或功能将无法使用，用户如有需要请提前做好备份及迁移。 ​ 百度文心智能…",
+       "time": "",
+       "hot": "热度 4"
+      },
+      {
+       "title": "胖东来发布「卡蓓诺洗发水阶段调查报告」回应「假洋牌」争论，将暂下架该商品，后续核验工作该如何推进？",
+       "url": "https://www.zhihu.com/question/2116707029028958220",
+       "summary": "胖东来发布“卡蓓诺洗发水”阶段性调查报告，回应品牌来源、品质及价格等质疑：经核查，卡蓓诺洗发水是日本株式会社科思美碧优蒂生产，国内注册人为广州市平辰贸易有限公司，该商品原液在日本生产，洗发水原产地为日本，另已委托三方专业…",
+       "time": "",
+       "hot": "热度 5"
+      },
+      {
+       "title": "英伟达一度跌破每股 120 美元， 股价较历史高点腰斩，市值蒸发 2.9 万亿美元，哪些信息值得关注？",
+       "url": "https://www.zhihu.com/question/2116464003002152082",
+       "summary": "英伟达股价从历史高位腰斩，仅用了不到50个交易日。 美东时间12月15日，英伟达股价下跌3.56%，跌破每股120美元，原因是该公司正面临日益加剧的国会审查、内部控制问题，以及投资者对AI行业健康状况的担忧。 据道琼斯市…",
+       "time": "",
+       "hot": "热度 6"
+      },
+      {
+       "title": "如何看待比亚迪与巴西工厂建筑公司取消合同？可能是受哪些因素影响？对比亚迪出海业务有何影响？",
+       "url": "https://www.zhihu.com/question/2116304763230876242",
+       "summary": "财联社12月15日电，比亚迪终止与巴西工厂建筑公司的合同。财联社12月15日电，比亚迪终止与巴西工厂建筑公司的合同。",
+       "time": "",
+       "hot": "热度 7"
+      },
+      {
+       "title": "如何评价复旦大学代谢与整合学院李某明带公式造假，随后复旦大学回应举报属实将严肃处理?",
+       "url": "https://www.zhihu.com/question/2116166038517830632",
+       "summary": "他老婆是复旦人表院刘某羽，所以也是典型的夫妻搭配，干活不累。 据澎湃新闻报道，2026年12月16日，记者从复旦大学党委宣传部获悉，针对近日网络上对该校教师李某相关论文数据存疑的反映，学校高度重视，学校学术规范委员会已立…",
+       "time": "",
+       "hot": "热度 8"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "百度热搜",
+     "count": 8,
+     "items": [
+      {
+       "title": "特朗普点名棒打“台独金孙”",
+       "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E7%82%B9%E5%90%8D%E6%A3%92%E6%89%93%E2%80%9C%E5%8F%B0%E7%8B%AC%E9%87%91%E5%AD%99%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "当地时间12月15日晚，特朗普在中美元首晚宴上明确表示不支持台湾地区领导人的想法和举动。此前，特朗普已多次重申不支持台独，绿营屡屡辩解掩饰。此次特朗普前所未有地直接点名“台独金孙”赖清德，致使民进党当局鸦雀无声。这标志着台独叙事框架的柱子同…",
+       "time": "",
+       "hot": "780.88w"
+      },
+      {
+       "title": "史上最强厄尔尼诺！全国将进入冷冻期",
+       "url": "https://www.baidu.com/s?wd=%E5%8F%B2%E4%B8%8A%E6%9C%80%E5%BC%BA%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA%EF%BC%81%E5%85%A8%E5%9B%BD%E5%B0%86%E8%BF%9B%E5%85%A5%E5%86%B7%E5%86%BB%E6%9C%9F&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "近日，新一轮雨雪冰冻天气再次席卷黄河以南地区，江苏扬州、湖北武汉将出现暴雪。为什么雨雪冰冻天气一波接一波来？专家表示，是超强厄尔尼诺“放大”了雨雪冰冻影响，降温幅度更大、水汽更充沛，更容易出现大范围、持续性强雨雪天气。",
+       "time": "",
+       "hot": "771.41w"
+      },
+      {
+       "title": "共享中国机遇 实现共同繁荣",
+       "url": "https://www.baidu.com/s?wd=%E5%85%B1%E4%BA%AB%E4%B8%AD%E5%9B%BD%E6%9C%BA%E9%81%87+%E5%AE%9E%E7%8E%B0%E5%85%B1%E5%90%8C%E7%B9%81%E8%8D%A3&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "当地时间12月14日上午，国家主席习近平在迈阿密出席二十国集团（G20）领导人第二十一次峰会。在峰会第一阶段会议围绕“增长和去监管”议题讨论时，习近平主席发表题为《建设合作伙伴关系 促进世界经济增长》的重要讲话。国际人士认为，习近平主席的重…",
+       "time": "",
+       "hot": "761.76w"
+      },
+      {
+       "title": "千禧年发型三件套爆火",
+       "url": "https://www.baidu.com/s?wd=%E5%8D%83%E7%A6%A7%E5%B9%B4%E5%8F%91%E5%9E%8B%E4%B8%89%E4%BB%B6%E5%A5%97%E7%88%86%E7%81%AB&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "时尚果然是个轮回，千禧年发型三件套杀疯了，斜刘海+彩色发夹，“葬爱家族”回归！杭州理发38年阿姨：现在年轻人都喜欢找我做“杀马特”，身高不够也不用增高鞋垫，发型可以长高一大截。",
+       "time": "",
+       "hot": "752.04w"
+      },
+      {
+       "title": "到2030年全国算力要吃掉8个三峡大坝",
+       "url": "https://www.baidu.com/s?wd=%E5%88%B02030%E5%B9%B4%E5%85%A8%E5%9B%BD%E7%AE%97%E5%8A%9B%E8%A6%81%E5%90%83%E6%8E%898%E4%B8%AA%E4%B8%89%E5%B3%A1%E5%A4%A7%E5%9D%9D&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "近日，国家能源局预计，到2030年中国算力用电量将达8000亿千瓦时，相当于8个三峡电站年发电量。面对AI扩张，中美面临不同挑战：美国是“算在等电”，中国是“电在等算”。专家指出，算电协同需在规划节奏与机制衔接上找接口，中国电力设施完全有能…",
+       "time": "",
+       "hot": "742.64w"
+      },
+      {
+       "title": "女子带狗吃自助火锅 门店被永久关停",
+       "url": "https://www.baidu.com/s?wd=%E5%A5%B3%E5%AD%90%E5%B8%A6%E7%8B%97%E5%90%83%E8%87%AA%E5%8A%A9%E7%81%AB%E9%94%85+%E9%97%A8%E5%BA%97%E8%A2%AB%E6%B0%B8%E4%B9%85%E5%85%B3%E5%81%9C&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "南京有网友发布视频称，一名女子带宠物狗进入十尾鲜自助小火锅门店就餐，把宠物狗放在餐厅座椅上，自己屁股下还垫着塑料袋，该行为引发大量网友声讨。十尾鲜自助小火锅官方随即发布致歉声明，宣布立即永久关停涉事的万谷慧店，并对店长及管理组…",
+       "time": "",
+       "hot": "733.01w"
+      },
+      {
+       "title": "央视春晚主题、主标识发布",
+       "url": "https://www.baidu.com/s?wd=%E5%A4%AE%E8%A7%86%E6%98%A5%E6%99%9A%E4%B8%BB%E9%A2%98%E3%80%81%E4%B8%BB%E6%A0%87%E8%AF%86%E5%8F%91%E5%B8%83&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "中央广播电视总台发布《2027年春节联欢晚会》主题和主标识。2027年羊年春晚以“绵绵吉祥 喜气洋洋”为主题，主标识为“绵绵吉祥纹”，取羊角扶摇之姿寓意乘势而上。",
+       "time": "",
+       "hot": "723.28w"
+      },
+      {
+       "title": "《复联5》 滥用死亡",
+       "url": "https://www.baidu.com/s?wd=%E3%80%8A%E5%A4%8D%E8%81%945%E3%80%8B+%E6%BB%A5%E7%94%A8%E6%AD%BB%E4%BA%A1&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "近日，《复联5》首批反馈出炉，被批口碑拉垮。影片被指用角色草率死亡凑时长，最终仅为钢铁侠睁眼做铺垫。评论认为，多元时空设定令英雄死亡变得无足轻重，打脸曾为前作流泪的观众。粉丝表示虽仍期待续作，但心情已大不相同。",
+       "time": "",
+       "hot": "713.98w"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "微博热搜",
+     "count": 6,
+     "items": [
+      {
+       "title": "羊年春晚官宣",
+       "url": "https://s.weibo.com/weibo?q=%E7%BE%8A%E5%B9%B4%E6%98%A5%E6%99%9A%E5%AE%98%E5%AE%A3",
+       "summary": "",
+       "time": "",
+       "hot": "231.1w"
+      },
+      {
+       "title": "孩子越养才越有感情",
+       "url": "https://s.weibo.com/weibo?q=%E5%AD%A9%E5%AD%90%E8%B6%8A%E5%85%BB%E6%89%8D%E8%B6%8A%E6%9C%89%E6%84%9F%E6%83%85",
+       "summary": "",
+       "time": "",
+       "hot": "101.7w"
+      },
+      {
+       "title": "全国统一大市场破壁垒畅循环",
+       "url": "https://s.weibo.com/weibo?q=%E5%85%A8%E5%9B%BD%E7%BB%9F%E4%B8%80%E5%A4%A7%E5%B8%82%E5%9C%BA%E7%A0%B4%E5%A3%81%E5%9E%92%E7%95%85%E5%BE%AA%E7%8E%AF",
+       "summary": "",
+       "time": "",
+       "hot": "81.4w"
+      },
+      {
+       "title": "C罗打破尘封近90年头球纪录",
+       "url": "https://s.weibo.com/weibo?q=C%E7%BD%97%E6%89%93%E7%A0%B4%E5%B0%98%E5%B0%81%E8%BF%9190%E5%B9%B4%E5%A4%B4%E7%90%83%E7%BA%AA%E5%BD%95",
+       "summary": "",
+       "time": "",
+       "hot": "40.9w"
+      },
+      {
+       "title": "海底捞奖励一线员工近亿元黄金",
+       "url": "https://s.weibo.com/weibo?q=%E6%B5%B7%E5%BA%95%E6%8D%9E%E5%A5%96%E5%8A%B1%E4%B8%80%E7%BA%BF%E5%91%98%E5%B7%A5%E8%BF%91%E4%BA%BF%E5%85%83%E9%BB%84%E9%87%91",
+       "summary": "",
+       "time": "",
+       "hot": "37.0w"
+      },
+      {
+       "title": "杨幂手握多部爆剧",
+       "url": "https://s.weibo.com/weibo?q=%E6%9D%A8%E5%B9%82%E6%89%8B%E6%8F%A1%E5%A4%9A%E9%83%A8%E7%88%86%E5%89%A7",
+       "summary": "",
+       "time": "",
+       "hot": "36.8w"
+      }
+     ],
+     "error": ""
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "total": 68,
+  "sources": 10,
+  "sections": 3
+ },
+ "errors": [
+  "每日 60 秒: HTTP 429"
+ ]
+}
