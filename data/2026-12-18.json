@@ -1,0 +1,601 @@
+{
+ "date": "2026-12-18",
+ "weekday": "星期五",
+ "generated_at": "2026-12-18T09:59:32+08:00",
+ "brief": {
+  "date": "2026-12-18",
+  "tip": "不必纠结暂时的不如意，稳住心态，转机往往就在前方",
+  "items": [
+   "2027 年总台羊年春晚吉祥物发布：“美绵绵”“祥绵绵”“善绵绵” 三只吉羊携手亮相",
+   "羊年第一波福利来袭：上海野生动物园对属羊游客免费，多地景区将推出 “羊” 元素优惠",
+   "国铁集团：全国铁路今年发送旅游旅客 14.4 亿人次，占全国铁路总客流的 34.3%",
+   "医保钱包 2.0 跨省就医购药功能上线 18 天，惠及 17.71 万人次",
+   "调制乳新国标出炉：新增浓缩乳为原料，零乳糖牛奶划出标准，将于 2027 年 6 月 1 日起实施",
+   "北京、上海考研规定考生须摘眼镜检查，建议不穿戴金属饰品",
+   "湖北一酒企宣布：每周 4.5 天工作制，全员年薪上涨 6000 元，且人员总量只增不减",
+   "一博主称向甘肃红十字会捐款 100 万元，实际仅捐 0.1 元，官方通报：为博取关注，已行拘",
+   "国家移民管理局推出 6 项措施支持海南自贸港，新增 20 国免签入境海南",
+   "苹果收紧 Apple 账户换区限制转入国区需验证 +86 手机号、新增 90 天换区等待期，明年 1 月 21 日起生效",
+   "英国一 98 岁老人连续做 25 个俯卧撑，获得吉尼斯世界纪录认证，计划 99 岁再挑战纪录",
+   "全球航空业步入微利时代：每客只赚 2.7 美元，甚至买不到一杯咖啡",
+   "黄仁勋身家两个月缩水超千亿美元，相当于福特汽车创始人一生积累的财富；马斯克约 9261 亿美元居美媒比较榜首",
+   "美国净国际移民人数转负，人口增速创历史新低，为 72 年来首次",
+   "英首相公布 “英国希望” 十年发展计划，旨在 “重塑英国”，涵涵盖住房、公共服务、交通、能源、AI 等领域"
+  ]
+ },
+ "sections": [
+  {
+   "cat": "科技资讯",
+   "en": "TECHNOLOGY",
+   "count": 25,
+   "sources": [
+    {
+     "name": "IT之家",
+     "count": 8,
+     "items": [
+      {
+       "title": "工信部：加强电话卡入网风控和渠道管理，强化终端反诈防护能力，加快推进 AI 赋能反诈治理",
+       "url": "https://www.ithome.com/1/043/837.htm",
+       "summary": "工业和信息化部 12 月 17 日宣布召开信息通信行业电信网络诈骗前端治理工作会议， 动员部署全行业扎实推进电信网络诈骗源头治理和综合治理工作 。工业和信息化部党组成员、副部长余晓晖出席会议并讲话。 会议强…",
+       "time": "01:35",
+       "hot": ""
+      },
+      {
+       "title": "苹果 iPhone Air 2 机模曝光：机身更厚、后置双摄",
+       "url": "https://www.ithome.com/1/043/836.htm",
+       "summary": "消息源 @VadimYuryev 今天（12 月 18 日）在 X 平台发布推文，分享了一组图片，展示了苹果 iPhone Air 2 机模，确认配有 2 个后置摄像头。 厚度方面，消息源称基于机模信息，i…",
+       "time": "01:34",
+       "hot": ""
+      },
+      {
+       "title": "明天考研首日：教育部呼吁广大考生诚信考试，强调严防利用 AI 大模型实施作弊",
+       "url": "https://www.ithome.com/1/043/835.htm",
+       "summary": "2027 年全国硕士研究生招生考试将于 2026 年 12 月 19 日至 20 日举行。教育部会同国家教育统一考试工作部际联席会议各成员单位，召开研考安全工作视频会议、印发专项工作文件，全面动员部署考试安…",
+       "time": "01:33",
+       "hot": ""
+      },
+      {
+       "title": "微星推 MAG CORELIQUID A21 液冷：240 / 360 双规格，冷头配可拆卸编织网罩",
+       "url": "https://www.ithome.com/1/043/834.htm",
+       "summary": "微星 (MSI) 近期推出了处理器一体式液冷散热器 MAG CORELIQUID A21。该系列包含 240 / 360 两种规格的产品，且均可选择黑 / 白 2 种颜色。 MAG CORELIQUID A…",
+       "time": "01:33",
+       "hot": ""
+      },
+      {
+       "title": "终结刘海设计：苹果 iPhone 18e 机模曝光，配灵动岛、相机控制按钮",
+       "url": "https://www.ithome.com/1/043/833.htm",
+       "summary": "消息源 @VadimYuryev 今天（12 月 18 日）在 X 平台发布推文，分享了一组渲染图， 展示了苹果 iPhone 18e 和 iPhone 18 两款手机机模。 消息源透露相比较前代 iPho…",
+       "time": "01:27",
+       "hot": ""
+      },
+      {
+       "title": "vivo S70 系列手机开售：天玑 8450 满血版 / 第四代骁龙 8s 处理器，国补价 2899 元起",
+       "url": "https://www.ithome.com/1/043/832.htm",
+       "summary": "vivo S70 系列手机将于今天（18 日）正式开售，新机分为标准版和旗舰版两款机型，国补价 2899 元起。 京东 vivo S70 2634.15 元起 直达链接 IT之家附价格如下： 标准版 8G…",
+       "time": "01:27",
+       "hot": ""
+      },
+      {
+       "title": "开发者推出 reflex2warp 项目，任何支持 DLSS 的 DX12 单机游戏都有机会用上英伟达 Reflex 2 Frame Warp 功能",
+       "url": "https://www.ithome.com/1/043/831.htm",
+       "summary": "开发者 JeanueOW 推出 reflex2warp 项目，旨在借助 ReShade 将英伟达 Reflex 2 的 DLL 文件加载到任意 DX12 游戏中，再通过 D…",
+       "time": "01:22",
+       "hot": ""
+      },
+      {
+       "title": "Valve 发布 SteamOS 3.10.3 预览版：内核升级 Linux 7.3，增强多款第三方掌机兼容性",
+       "url": "https://www.ithome.com/1/043/829.htm",
+       "summary": "Valve 面向 Steam Deck 预览（Preview）通道推送了 SteamOS 3.10.3 系统更新，该版本属于 SteamOS 3.10 系列的早期测试构建，包含尚未正式发布的新功能与改动，用…",
+       "time": "01:21",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "少数派",
+     "count": 6,
+     "items": [
+      {
+       "title": "派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等",
+       "url": "https://sspai.com/post/120954",
+       "summary": "Anthropic 与 Arm 合作推进 MHS 标准、一加发布 Turbo 7 系列等。",
+       "time": "08:47",
+       "hot": ""
+      },
+      {
+       "title": "你的隐私你做主，所有人都应该知道的 iPhone 隐私保护技巧",
+       "url": "https://sspai.com/post/99910",
+       "summary": "这篇文章整理了一些能够让你更好地保护 iPhone 数据和隐私安全的技巧，希望能对你有所帮助。",
+       "time": "17:18",
+       "hot": ""
+      },
+      {
+       "title": "淘宝开店两年多，我开始用 AI 打理自己的生意",
+       "url": "https://sspai.com/post/120090",
+       "summary": "夫妻兼职开店的第三年，我们不仅对经营有了更成熟的理解，也开始借助 AI 更从容地应对各种困难。",
+       "time": "14:16",
+       "hot": ""
+      },
+      {
+       "title": "趁着年底，我们把几款复古周边做成了盲盒",
+       "url": "https://sspai.com/post/120850",
+       "summary": "如果你经常逛少数派的商城，或许会发现，我们对上个世纪的电子产品有些偏爱。过去几年里，我们陆续把初代Macintosh做成了充电器，把BB机做成了移动电源，今年又和飞傲一起，做了一台能放在桌上听唱片的C ...",
+       "time": "12:24",
+       "hot": ""
+      },
+      {
+       "title": "日记 App 的文艺复兴：一本有触感、可以翻动的数字手账",
+       "url": "https://sspai.com/post/120537",
+       "summary": "",
+       "time": "11:30",
+       "hot": ""
+      },
+      {
+       "title": "派早报：Google 发布决策模型 Gemini Decision 2 等",
+       "url": "https://sspai.com/post/120876",
+       "summary": "字节跳动发布新款模型、微软推出多款小型 AI 模型等。",
+       "time": "08:40",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "Solidot",
+     "count": 6,
+     "items": [
+      {
+       "title": "中国团队在高压下观测到 270 K 及以上的超导转变",
+       "url": "https://www.solidot.org/story?sid=86198",
+       "summary": "吉林大学两个科研团队在氢基超导研究领域取得新进展，均在高压条件下观测到 270K(约-3℃)及以上的超导转变，刷新了美德联合研究团队在 250K(约-23℃)温度下实现的 LaH10 超导纪录。超导材料能够实现电阻为零的电流传输，在能源输送…",
+       "time": "23:31",
+       "hot": ""
+      },
+      {
+       "title": "Adobe 为其应用加入生成式 AI 关闭开关",
+       "url": "https://www.solidot.org/story?sid=86197",
+       "summary": "面临摄影师和纽约时报等新闻机构的巨大压力，Adobe 在 Photoshop 和 Lightroom 中新增了一键禁用功能，可选择关闭所有生成式 AI 功能。上个月《纽约时报》因担心摄影师可能不小心使用生成式 AI，要求摄影师不要升级到 P…",
+       "time": "19:28",
+       "hot": ""
+      },
+      {
+       "title": "几乎没多少人吃了足够的水果",
+       "url": "https://www.solidot.org/story?sid=86196",
+       "summary": "多吃水果是健康建议中最少引起争议的一项，但根据发表在《The Lancet Public Health》期刊上的一项分析，没有多少人真正做到多吃水果。对全世界 204 个国家和地区的饮食情况的分析发现，每天水果摄入量达到 345 克的成年人…",
+       "time": "17:05",
+       "hot": ""
+      },
+      {
+       "title": "英国计划向每户家庭每年征收 150 英镑以资助 BBC",
+       "url": "https://www.solidot.org/story?sid=86195",
+       "summary": "英国政府计划从 2028 年起，用对每户家庭每年征收 150 英镑取代沿用了几十年的 BBC 电视牌照费制度。无论居民是否收看 BBC 节目，均需缴纳此费用。该提案将使 2300 万户家庭的年度支出从目前的 180 英镑降至 150 英镑。…",
+       "time": "16:46",
+       "hot": ""
+      },
+      {
+       "title": "2.3 万年前埋在法国的女性携带了西伯利亚的 DNA",
+       "url": "https://www.solidot.org/story?sid=86194",
+       "summary": "研究人员测序了在法国发掘出的六具古代人类遗骸的基因组，意外发现其中一位女性有西伯利亚的血统。这位女性生活在 2.3 万年前的法国 Cuzoul de Vers。一位生活在 2.4 万年前、西伯利亚贝加尔湖附近 Mal’ta 遗址发现的人类遗…",
+       "time": "16:14",
+       "hot": ""
+      },
+      {
+       "title": "中国碳排放预计十年来首次下降",
+       "url": "https://www.solidot.org/story?sid=86193",
+       "summary": "全球碳计划预测，中国今年的化石来源二氧化碳排放量将下降 0.9% 至 123 亿公吨。能源与清洁空气研究中心也预计，除非年底煤炭使用量激增，否则中国今年的碳排放量将有所下降。全球碳计划数据显示，中国上一次年度碳排放量下降是在 2016 年，…",
+       "time": "15:49",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "The Verge",
+     "count": 5,
+     "items": [
+      {
+       "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+       "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+       "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the f…",
+       "time": "07:52",
+       "hot": ""
+      },
+      {
+       "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
+       "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
+       "summary": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would ha…",
+       "time": "07:25",
+       "hot": ""
+      },
+      {
+       "title": "Netflix will stream the World Cup in 2030 and 2034",
+       "url": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
+       "summary": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive En…",
+       "time": "07:04",
+       "hot": ""
+      },
+      {
+       "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
+       "url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+       "summary": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongs…",
+       "time": "06:00",
+       "hot": ""
+      },
+      {
+       "title": "Congress found a guy they’re madder at than Jensen Huang",
+       "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+       "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators…",
+       "time": "05:56",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    }
+   ]
+  },
+  {
+   "cat": "技术社区",
+   "en": "DEVELOPERS",
+   "count": 21,
+   "sources": [
+    {
+     "name": "Hacker News",
+     "count": 8,
+     "items": [
+      {
+       "title": "Internet Friends",
+       "url": "https://xkcd.com/3338/",
+       "summary": "Related: Reflections on xkcd's “Internet Friends” - https://news.ycombinator.com/item?id=50931374",
+       "time": "02:53",
+       "hot": "1897 分 · 391 评论"
+      },
+      {
+       "title": "Own Your Phone",
+       "url": "https://www.ownyourphone.org/",
+       "summary": "",
+       "time": "03:58",
+       "hot": "1749 分 · 506 评论"
+      },
+      {
+       "title": "Bill C-22's passage is a generational mistake",
+       "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+       "summary": "See also https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-s... Related ongoing threads: Tell HN: Can…",
+       "time": "22:24",
+       "hot": "1273 分 · 357 评论"
+      },
+      {
+       "title": "Mistral 5 Nano and Flash",
+       "url": "https://mistral.ai/news/mistral-5/",
+       "summary": "",
+       "time": "02:33",
+       "hot": "962 分 · 263 评论"
+      },
+      {
+       "title": "Goodbye Electron: Native desktop and web on Rune",
+       "url": "https://opencode.ai/changelog/v2.6.0",
+       "summary": "",
+       "time": "23:01",
+       "hot": "810 分 · 472 评论"
+      },
+      {
+       "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+       "url": "https://news.ycombinator.com/item?id=50936177",
+       "summary": "Hey, Long time lurker here. I simply don't know where to ask for advice. My company's billing email, where ALL…",
+       "time": "22:24",
+       "hot": "633 分 · 239 评论"
+      },
+      {
+       "title": "Claude Conjectures",
+       "url": "https://www.anthropic.com/conjectures",
+       "summary": "",
+       "time": "01:05",
+       "hot": "493 分 · 286 评论"
+      },
+      {
+       "title": "Reflections on xkcd's “Internet Friends”",
+       "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+       "summary": "Related: Internet Friends - https://news.ycombinator.com/item?id=50924121",
+       "time": "13:55",
+       "hot": "434 分 · 307 评论"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "GitHub Trending",
+     "count": 8,
+     "items": [
+      {
+       "title": "openai/plugins",
+       "url": "https://github.com/openai/plugins",
+       "summary": "OpenAI Plugins",
+       "time": "",
+       "hot": "JavaScript · +1,248 stars today"
+      },
+      {
+       "title": "mattpocock/skills",
+       "url": "https://github.com/mattpocock/skills",
+       "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+       "time": "",
+       "hot": "Shell · +1,347 stars today"
+      },
+      {
+       "title": "shanraisshan/claude-code-best-practice",
+       "url": "https://github.com/shanraisshan/claude-code-best-practice",
+       "summary": "from vibe coding to agentic engineering - practice makes claude perfect",
+       "time": "",
+       "hot": "HTML · +1,265 stars today"
+      },
+      {
+       "title": "google-gemini/gemini-skills",
+       "url": "https://github.com/google-gemini/gemini-skills",
+       "summary": "Skills for the Gemini API, SDK and model/agent interactions",
+       "time": "",
+       "hot": "Python · +265 stars today"
+      },
+      {
+       "title": "danieldaeschle/rusty-teams",
+       "url": "https://github.com/danieldaeschle/rusty-teams",
+       "summary": "A fast, native Microsoft Teams chat client.",
+       "time": "",
+       "hot": "Rust · +670 stars today"
+      },
+      {
+       "title": "gofiber/fiber",
+       "url": "https://github.com/gofiber/fiber",
+       "summary": "⚡️ Express inspired web framework written in Go",
+       "time": "",
+       "hot": "Go · +385 stars today"
+      },
+      {
+       "title": "commaai/openpilot",
+       "url": "https://github.com/commaai/openpilot",
+       "summary": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ sup…",
+       "time": "",
+       "hot": "Python · +218 stars today"
+      },
+      {
+       "title": "aquasecurity/trivy",
+       "url": "https://github.com/aquasecurity/trivy",
+       "summary": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds an…",
+       "time": "",
+       "hot": "Go · +369 stars today"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "InfoQ 中文",
+     "count": 5,
+     "items": [
+      {
+       "title": "Meta 视频模型 Muse Video 2 杀疯了！视频生成三榜第一",
+       "url": "https://www.infoq.cn/article/ETLLqQ71SbDg9tDUNoF5?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "23:48",
+       "hot": ""
+      },
+      {
+       "title": "谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
+       "url": "https://www.infoq.cn/article/ID6JaD188Bir1ildILN4?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "23:39",
+       "hot": ""
+      },
+      {
+       "title": "1200 万日活背后，豆包工作是怎么走进制面车间、门店和牧场的？",
+       "url": "https://www.infoq.cn/article/4soYkKwRXz5vOjCYZQ5m?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "20:51",
+       "hot": ""
+      },
+      {
+       "title": "从钢厂供氧到航班调配，豆包工作、飞书 AI 先锋大赛展示AI落地新解法",
+       "url": "https://www.infoq.cn/article/lfRQJuQhHTzZ7oLWVrHf?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "20:23",
+       "hot": ""
+      },
+      {
+       "title": "豆包座舱助手“双擎版”发布：新增端侧多模态能力，AIVA ME7首发搭载",
+       "url": "https://www.infoq.cn/article/pzKoB3DY4xykHSHE4YgK?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "20:16",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    }
+   ]
+  },
+  {
+   "cat": "热点",
+   "en": "TRENDING",
+   "count": 22,
+   "sources": [
+    {
+     "name": "知乎热榜",
+     "count": 8,
+     "items": [
+      {
+       "title": "欧盟因「成瘾性」对TikTok开出19.1亿欧元罚单，TikTok称将上诉，如何看待这一处罚？",
+       "url": "https://www.zhihu.com/question/2116973431816189895",
+       "summary": "欧盟委员会决定对TikTok处以19.1亿欧元的罚款。TikTok表示强烈反对，称该决定基于“政治原因而非客观证据”，并将向欧盟法院提起上诉。 欧委会认定，TikTok违反《数字服务法案》（DSA），其成瘾…",
+       "time": "",
+       "hot": "热度 1"
+      },
+      {
+       "title": "如何看待美国总统特朗普在《爱泼斯坦档案透明法案II》即将生效前几分钟将其否决？",
+       "url": "https://www.zhihu.com/question/2116885433758111387",
+       "summary": "该法案原本将为幸存者，各州总检察长与国会议员建立一套法律机制，使其能够申请查阅更多与爱泼斯坦相关的档案。此前该法案以压倒性多数在参众两院通过 在致国会的长篇信息中，特朗普称该法案“违宪” 他认为，司法部已经在保护受害者隐…",
+       "time": "",
+       "hot": "热度 2"
+      },
+      {
+       "title": "如何看待媒体曝美国科学家为了研究悲伤，杀死了十二只郊狼的终生伴侣？",
+       "url": "https://www.zhihu.com/question/2116132578923233785",
+       "summary": "这是美国媒体的报道：杀死郊狼一夫一妻制的配偶，来研究郊狼的悲伤情绪，并观察它们的伴侣在六个月中会作何种悲伤反应，最后把幸存的郊狼“寡妇们”也都杀掉，再研究它们的大脑。 犹他州立大学证实，其最近一次哀伤实验使用了 12 对…",
+       "time": "",
+       "hot": "热度 3"
+      },
+      {
+       "title": "美通过法案禁止中国汽车输美直至2042年，外交部敦促美方停止将经贸问题政治化，若该法案落地影响有多大？",
+       "url": "https://www.zhihu.com/question/2116926558569100932",
+       "summary": "外交部发言人郭嘉昆主持例行记者会。 有外媒记者提问，美国参议院周三一致通过一项法案，将禁止中国汽车输美直至2042年，发言人对此有何评论？ 郭嘉昆表示，我们此前已就有关法案阐明立场，中方主管部门也就此作出表…",
+       "time": "",
+       "hot": "热度 4"
+      },
+      {
+       "title": "实测结果来看，Deepseek v4.1flash1214究竟怎么样？",
+       "url": "https://www.zhihu.com/question/2116700550863627710",
+       "summary": "本人工作结果是拿之前的工作流直接挪用，虽然只花了10块，但明显时间长的不太对劲",
+       "time": "",
+       "hot": "热度 5"
+      },
+      {
+       "title": "00 后交大「本质哥」扬言收购智谱、让周受资当 CFO，如何看待其创业构想？为何引发创投圈热议？",
+       "url": "https://www.zhihu.com/question/2116658830516016963",
+       "summary": "速览： （槽点太多了，哈哈哈哈哈哈，已经不知道该从何说起。。） 要注意，他不是自己一个人在发癫，他确实是拉了好多机构的人进去。有些我也认识，身边也有一些朋友和他有过交往，问了下事儿确实是真实的。 更好笑的是，拉了一堆人一…",
+       "time": "",
+       "hot": "热度 6"
+      },
+      {
+       "title": "一向以「真诚」打动消费者的胖东来，为何在卡蓓诺洗发水事件中翻车了？若造假属实，企业要承担哪些法律责任？",
+       "url": "https://www.zhihu.com/question/2116829571647664587",
+       "summary": "今年11月，胖东来超市出售的一款名为卡蓓诺（CABELO）的洗发水受到关注。该产品声称“原装日本进口”，有网友发布视频质疑其产地造假，为“假洋牌”。 对此，胖东来创始人于东来在其社交账号上发文称，已经安排成立专项工作团队…",
+       "time": "",
+       "hot": "热度 7"
+      },
+      {
+       "title": "周杰伦以前能捧红蔡依林、南拳妈妈等人，现在为何捧不红曹杨、派伟俊等人？",
+       "url": "https://www.zhihu.com/question/2087857267311895439",
+       "summary": "周杰伦早年前，曾深度参与创作，捧红了蔡依林（让其从青涩新人转为天后），南拳妈妈等人，现在他身边依然有很多小弟，除了刘畊宏靠着《本草纲目》红了以外，曹杨和派伟俊等人一直以来都不温不火。 这其中的底层原因是什么？",
+       "time": "",
+       "hot": "热度 8"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "百度热搜",
+     "count": 8,
+     "items": [
+      {
+       "title": "人民日报评“声称捐百万实为一毛”",
+       "url": "https://www.baidu.com/s?wd=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E8%AF%84%E2%80%9C%E5%A3%B0%E7%A7%B0%E6%8D%90%E7%99%BE%E4%B8%87%E5%AE%9E%E4%B8%BA%E4%B8%80%E6%AF%9B%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "近日，人民日报发表评论称，博主“阿飞”将捐给甘肃地震灾区的0.1元P图成100万元博取流量，此类诈捐行为不仅透支社会善意与信任，更涉嫌违法，涉事账号已被封禁，造假博主宋某某被行政拘留。",
+       "time": "",
+       "hot": "780.84w"
+      },
+      {
+       "title": "日本最害怕的事还是来了",
+       "url": "https://www.baidu.com/s?wd=%E6%97%A5%E6%9C%AC%E6%9C%80%E5%AE%B3%E6%80%95%E7%9A%84%E4%BA%8B%E8%BF%98%E6%98%AF%E6%9D%A5%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "中美元首迈阿密会晤之际，双方将日本作为“问题”交换意见。日本舆论对此意外破防，担忧美国“越顶外交”重现。此前，日本右翼在修宪扩军、涉台挑衅等方面越走越远，触动战后国际秩序底线。",
+       "time": "",
+       "hot": "771.32w"
+      },
+      {
+       "title": "为世界经济开辟更广阔的发展空间",
+       "url": "https://www.baidu.com/s?wd=%E4%B8%BA%E4%B8%96%E7%95%8C%E7%BB%8F%E6%B5%8E%E5%BC%80%E8%BE%9F%E6%9B%B4%E5%B9%BF%E9%98%94%E7%9A%84%E5%8F%91%E5%B1%95%E7%A9%BA%E9%97%B4&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "当地时间12月14日至15日，习近平主席在美国迈阿密出席二十国集团领导人第二十一次峰会并发表重要讲话，围绕“增长和去监管”“能源富足”“创新”议题阐释中国理念和主张，引发国际社会广泛关注。习近平主席精准把脉世界经济的增长之困、治理之滞，推动…",
+       "time": "",
+       "hot": "761.81w"
+      },
+      {
+       "title": "男子多次开房 每次拆一根内存条",
+       "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E5%A4%9A%E6%AC%A1%E5%BC%80%E6%88%BF+%E6%AF%8F%E6%AC%A1%E6%8B%86%E4%B8%80%E6%A0%B9%E5%86%85%E5%AD%98%E6%9D%A1&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "近日，湖北宜城一男子多次入住电竞酒店，每次只拆走一根电脑内存条，趁电脑仍能正常使用掩人耳目，先后在3家酒店盗走70余根内存条，转卖获利4万余元，已被警方刑拘。",
+       "time": "",
+       "hot": "752.41w"
+      },
+      {
+       "title": "手机出现这行字 马上拔卡",
+       "url": "https://www.baidu.com/s?wd=%E6%89%8B%E6%9C%BA%E5%87%BA%E7%8E%B0%E8%BF%99%E8%A1%8C%E5%AD%97+%E9%A9%AC%E4%B8%8A%E6%8B%94%E5%8D%A1&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "若手机出现“正在对接会议中心网络请勿触碰手机屏幕”字样，说明骗子正远程操控手机。在连关机都关不了的情况下，用户应牢记三步操作以应对：立刻拔掉SIM卡，直接拔掉路由器、切断WiFi，挂失您所有的银行卡。",
+       "time": "",
+       "hot": "742.45w"
+      },
+      {
+       "title": "特朗普的否决被否决",
+       "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E7%9A%84%E5%90%A6%E5%86%B3%E8%A2%AB%E5%90%A6%E5%86%B3&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "当地时间12月17日，美国国会参众两院以超过三分之二的赞成票推翻特朗普对《爱泼斯坦档案透明法》的否决，法案将自动生效。此前，特朗普于16日深夜行使否决权，称公开档案会侵犯隐私。因两院均达法定门槛，特朗普无权再次否决，204名共和党议员倒戈支…",
+       "time": "",
+       "hot": "733.07w"
+      },
+      {
+       "title": "元旦假期首日火车票今天开售",
+       "url": "https://www.baidu.com/s?wd=%E5%85%83%E6%97%A6%E5%81%87%E6%9C%9F%E9%A6%96%E6%97%A5%E7%81%AB%E8%BD%A6%E7%A5%A8%E4%BB%8A%E5%A4%A9%E5%BC%80%E5%94%AE&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "今日（18日）起，2027年元旦假期首日火车票正式开售，旅客可通过12306网站或App购票。此前，铁路部门于12月1日上线新功能，旅客购票时可按需勾选“不分配静音车厢”。",
+       "time": "",
+       "hot": "723.72w"
+      },
+      {
+       "title": "孩子养到3岁半发现非亲生",
+       "url": "https://www.baidu.com/s?wd=%E5%AD%A9%E5%AD%90%E5%85%BB%E5%88%B03%E5%B2%81%E5%8D%8A%E5%8F%91%E7%8E%B0%E9%9D%9E%E4%BA%B2%E7%94%9F&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "近日，云南普洱澜沧县李先生发视频表示，自己养育近4年的孩子竟然并非亲生，孩子出生时在医院抱错导致两家父母交叉错养3年9个月。",
+       "time": "",
+       "hot": "714.06w"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "微博热搜",
+     "count": 6,
+     "items": [
+      {
+       "title": "女子被领导叫乖宝5年确诊抑郁",
+       "url": "https://s.weibo.com/weibo?q=%E5%A5%B3%E5%AD%90%E8%A2%AB%E9%A2%86%E5%AF%BC%E5%8F%AB%E4%B9%96%E5%AE%9D5%E5%B9%B4%E7%A1%AE%E8%AF%8A%E6%8A%91%E9%83%81",
+       "summary": "",
+       "time": "",
+       "hot": "179.4w"
+      },
+      {
+       "title": "LGD老板白小纯",
+       "url": "https://s.weibo.com/weibo?q=LGD%E8%80%81%E6%9D%BF%E7%99%BD%E5%B0%8F%E7%BA%AF",
+       "summary": "",
+       "time": "",
+       "hot": "123.2w"
+      },
+      {
+       "title": "统筹好近中远期发展",
+       "url": "https://s.weibo.com/weibo?q=%E7%BB%9F%E7%AD%B9%E5%A5%BD%E8%BF%91%E4%B8%AD%E8%BF%9C%E6%9C%9F%E5%8F%91%E5%B1%95",
+       "summary": "",
+       "time": "",
+       "hot": "71.4w"
+      },
+      {
+       "title": "羊年春晚主题不飙生僻字",
+       "url": "https://s.weibo.com/weibo?q=%E7%BE%8A%E5%B9%B4%E6%98%A5%E6%99%9A%E4%B8%BB%E9%A2%98%E4%B8%8D%E9%A3%99%E7%94%9F%E5%83%BB%E5%AD%97",
+       "summary": "",
+       "time": "",
+       "hot": "60.2w"
+      },
+      {
+       "title": "上海女子买54元彩票中1717万大奖",
+       "url": "https://s.weibo.com/weibo?q=%E4%B8%8A%E6%B5%B7%E5%A5%B3%E5%AD%90%E4%B9%B054%E5%85%83%E5%BD%A9%E7%A5%A8%E4%B8%AD1717%E4%B8%87%E5%A4%A7%E5%A5%96",
+       "summary": "",
+       "time": "",
+       "hot": "54.6w"
+      },
+      {
+       "title": "杨紫内娱唯一拥有四大平台顶级爆剧",
+       "url": "https://s.weibo.com/weibo?q=%E6%9D%A8%E7%B4%AB%E5%86%85%E5%A8%B1%E5%94%AF%E4%B8%80%E6%8B%A5%E6%9C%89%E5%9B%9B%E5%A4%A7%E5%B9%B3%E5%8F%B0%E9%A1%B6%E7%BA%A7%E7%88%86%E5%89%A7",
+       "summary": "",
+       "time": "",
+       "hot": "50.1w"
+      }
+     ],
+     "error": ""
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "total": 68,
+  "sources": 10,
+  "sections": 3
+ },
+ "errors": []
+}
