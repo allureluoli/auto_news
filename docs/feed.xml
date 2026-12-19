@@ -5,7 +5,14 @@
   <link>https://allureluoli.github.io/auto_news/</link>
   <description>每天 7 点自动汇总的科技、技术与热榜速览</description>
   <language>zh-CN</language>
-  <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0800</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0800</lastBuildDate>
+  <item>
+    <title>12.19 新闻早报</title>
+    <link>https://allureluoli.github.io/auto_news/day/2026-12-19/</link>
+    <guid isPermaLink="true">https://allureluoli.github.io/auto_news/day/2026-12-19/</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0800</pubDate>
+    <description>60 条 · </description>
+  </item>
   <item>
     <title>12.18 新闻早报</title>
     <link>https://allureluoli.github.io/auto_news/day/2026-12-18/</link>
@@ -208,13 +215,6 @@
     <guid isPermaLink="true">https://allureluoli.github.io/auto_news/day/2026-11-18/</guid>
     <pubDate>Wed, 18 Nov 2026 00:00:00 +0800</pubDate>
     <description>68 条 · </description>
-  </item>
-  <item>
-    <title>11.17 新闻早报</title>
-    <link>https://allureluoli.github.io/auto_news/day/2026-11-17/</link>
-    <guid isPermaLink="true">https://allureluoli.github.io/auto_news/day/2026-11-17/</guid>
-    <pubDate>Tue, 17 Nov 2026 00:00:00 +0800</pubDate>
-    <description>68 条 · 中央气象台：未来 10 天受频繁的冷空气影响，北方大部地区较常年同期气温偏低</description>
   </item>
 </channel>
 </rss>

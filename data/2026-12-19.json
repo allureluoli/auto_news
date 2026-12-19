@@ -1,0 +1,525 @@
+{
+ "date": "2026-12-19",
+ "weekday": "星期六",
+ "generated_at": "2026-12-19T09:57:06+08:00",
+ "brief": {
+  "date": "",
+  "tip": "",
+  "items": []
+ },
+ "sections": [
+  {
+   "cat": "科技资讯",
+   "en": "TECHNOLOGY",
+   "count": 25,
+   "sources": [
+    {
+     "name": "IT之家",
+     "count": 8,
+     "items": [
+      {
+       "title": "专家解读“尊界 V800 刹车踏板总成支架断裂事件”：材料选型非此次事件成因",
+       "url": "https://www.ithome.com/1/044/386.htm",
+       "summary": "工业和信息化部、中央网信办、市场监管总局联合调查组 19 日通报关于尊界 V800 汽车制动踏板总成支架断裂问题调查情况。 就“尊界 V800 事件”的调查结果，央视新闻记者采访了汽车行业多位权威专家。清华…",
+       "time": "01:29",
+       "hot": ""
+      },
+      {
+       "title": "检验全过程留痕：央视披露尊界 V800 调查细节，启用“一南一北”两大检验机构",
+       "url": "https://www.ithome.com/1/044/385.htm",
+       "summary": "工业和信息化部、中央网信办、市场监管总局联合调查组 19 日通报 关于尊界 V800 汽车制动踏板总成支架断裂问题调查情况 。日前，安徽江淮汽车集团股份有限公司已向国家市场监督管理总局备案了召回计划。 央视…",
+       "time": "01:26",
+       "hot": ""
+      },
+      {
+       "title": "全美首个末端配送新规落地：纽约通过《配送保护法案》保障工人权益，亚马逊警告市民运费将涨最高 5 美元",
+       "url": "https://www.ithome.com/1/044/384.htm",
+       "summary": "美国纽约市议会在当地时间周四以 41 票赞成、8 票反对的结果通过《配送保护法案（Delivery Protection Act）》，令纽约成为了美国首个针对末端配送（Last-mile Delivery）…",
+       "time": "01:22",
+       "hot": ""
+      },
+      {
+       "title": "中汽协会回应尊界 V800 刹车踏板总成支架断裂调查结果：吸取经验教训，做好消费者权益保障",
+       "url": "https://www.ithome.com/1/044/383.htm",
+       "summary": "工业和信息化部、中央网信办、市场监管总局联合调查组 19 日通报关于尊界 V800 汽车制动踏板总成支架断裂问题调查情况。 据央视新闻报道，对此，中国汽车工业协会相关负责人表示，汽车制动系统是行驶安全的重要…",
+       "time": "01:19",
+       "hot": ""
+      },
+      {
+       "title": "GPT-6.3 Astra 救回全盘数据：从 497 个签名里匹配 10 个文件，成功解开电脑 BitLocker 死局",
+       "url": "https://www.ithome.com/1/044/382.htm",
+       "summary": "开发者 Anjula Hettige 昨日（12 月 18 日）在 X 平台发布推文， 称其调用 OpenAI 的 GPT-6.3 Astra 模型，帮朋友的华硕笔记本找回了系统访问权限。 这台问题笔记本在…",
+       "time": "01:17",
+       "hot": ""
+      },
+      {
+       "title": "极端情况可能造成制动踏板功能失效：江淮召回部分尊界汽车，涉 S800、V800、V680",
+       "url": "https://www.ithome.com/1/044/381.htm",
+       "summary": "IT之家从国家市场监督管理总局获悉，日前，安徽江淮汽车集团股份有限公司根据《缺陷汽车产品召回管理条例》、《缺陷汽车产品召回管理条例实施办法》的要求，向国家市场监督管理总局备案了召回计划。 召回编号 S202…",
+       "time": "01:16",
+       "hot": ""
+      },
+      {
+       "title": "近 40 个州政府网站瘫痪：美国多地失业系统陆续遭黑客攻击，临近圣诞假期恐影响民众领救济金",
+       "url": "https://www.ithome.com/1/044/380.htm",
+       "summary": "美国近 40 个州的失业救济系统近期陆续遭遇黑客网络攻击，导致相关政府网站瘫痪。 相关事件最早于本月初曝光，截至目前， 部分州的失业救济系统仍未恢复 ，相关福利发放也因此陷入不确定状态。由…",
+       "time": "01:14",
+       "hot": ""
+      },
+      {
+       "title": "尊界 V800 调查结果公布，江淮汽车将履行召回法定义务",
+       "url": "https://www.ithome.com/1/044/379.htm",
+       "summary": "工业和信息化部、中央网信办、市场监管总局联合调查组 19 日通报 关于尊界 V800 汽车制动踏板总成支架断裂问题调查情况 。 据央视新闻今日报道，江淮汽车已对相关制动踏板总成支架进行了设计改进和试验验证，…",
+       "time": "01:10",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "少数派",
+     "count": 6,
+     "items": [
+      {
+       "title": "本周看什么 | 最近值得一看的 9 部作品",
+       "url": "https://sspai.com/post/120995",
+       "summary": "☕️TL;DR近期佳作推荐：[韩剧]梦响年代、[电影]沧海琴声、[电影]戴高乐之战：淬炼时代、[韩剧]好搭档2、[美剧]好女儿、[台剧]我们的蓝调时光、[英剧]我是海伦、[真人秀]钢铁女人团3、[综艺 ...",
+       "time": "17:41",
+       "hot": ""
+      },
+      {
+       "title": "具透 Plus：近期你可能感兴趣的小众硬件和外设",
+       "url": "https://sspai.com/prime/story/inside-release-notes-261218",
+       "summary": "iPhone13mini，现（拟）以Android提供考验小屏手机党诚意的时刻（又）到了。2022年，因为找不到合适的屏幕供应商，Pebble创始人EricMigicovsky提出的SmallAndr ... 查看全文 本文为会员文章，出自…",
+       "time": "16:08",
+       "hot": ""
+      },
+      {
+       "title": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
+       "url": "https://sspai.com/post/119798",
+       "summary": "Lokey 是一款主打离线输入的 iOS 中文输入法，在尽可能还原原生键盘手感的同时，支持自定义词库、本地纠错和多种拼音输入方案。",
+       "time": "14:53",
+       "hot": ""
+      },
+      {
+       "title": "11月音乐精选：听这6张专辑，开启新的缘分",
+       "url": "https://sspai.com/post/120946",
+       "summary": "编者注：2026年我们将重启少数派音乐推荐栏目FM3.14，特邀资深音乐从业者及爱好者为大家推荐优质的华语独立、流行音乐，今年我们也很荣幸邀请到老朋友飞傲，为本栏目冠名。飞傲目前拥有品牌以音乐发烧友为 ...",
+       "time": "10:48",
+       "hot": ""
+      },
+      {
+       "title": "派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等",
+       "url": "https://sspai.com/post/120954",
+       "summary": "Anthropic 与 Arm 合作推进 MHS 标准、一加发布 Turbo 7 系列等。",
+       "time": "08:47",
+       "hot": ""
+      },
+      {
+       "title": "你的隐私你做主，所有人都应该知道的 iPhone 隐私保护技巧",
+       "url": "https://sspai.com/post/99910",
+       "summary": "这篇文章整理了一些能够让你更好地保护 iPhone 数据和隐私安全的技巧，希望能对你有所帮助。",
+       "time": "17:18",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "Solidot",
+     "count": 6,
+     "items": [
+      {
+       "title": "思科 CVSS 10.0 防火墙高危漏洞正被利用",
+       "url": "https://www.solidot.org/story?sid=86209",
+       "summary": "思科披露了其 Secure Firewall Adaptive Security Appliance (ASA)软件和 Cisco Secure Firewall Threat Defense(FTD)的一个 CVSS 严重性评分 10.0…",
+       "time": "23:46",
+       "hot": ""
+      },
+      {
+       "title": "苹果限制账号换区",
+       "url": "https://www.solidot.org/story?sid=86208",
+       "summary": "苹果中国官网发布了“更改 Apple 账户国家或地区”的新规定，将从 2027 年 1 月 21 日起实行。新规增加了 90 天的等待期。苹果称，如果你将国家或地区更改为中国大陆，或从中国大陆更改为其他国家或地区，那么临时前往其他国家或地区…",
+       "time": "23:36",
+       "hot": ""
+      },
+      {
+       "title": "Linux Mint 27 释出",
+       "url": "https://www.solidot.org/story?sid=86207",
+       "summary": "代号为 Adrien 的 Linux Mint 27 释出，它是一个长期支持版本，将一直支持到 2031 年。主要变化包括：新日历应用 Clockenstein，一系列新的系统管理工具，恢复休眠模式，桌面环境 Cinnamon 6.8，等等…",
+       "time": "23:22",
+       "hot": ""
+      },
+      {
+       "title": "Anthropic 提供 1 亿美元去验证 AI 生成的生物学猜想",
+       "url": "https://www.solidot.org/story?sid=86206",
+       "summary": "Anthropic 称其 Claude AI 智能体团队通过分析公开的基因组数据，仅用两个月时间就生成了数万个新生物学假说。Anthropic 将其中数百个假说汇成一份猜想集 Claude Conjectures，提供最高 1 亿美元的资金…",
+       "time": "16:35",
+       "hot": ""
+      },
+      {
+       "title": "Windows 11 KB5135566 问题可能需要用户重新安装操作系统",
+       "url": "https://www.solidot.org/story?sid=86205",
+       "summary": "大量用户报告了 Windows 11 累积更新 KB5135566 安装失败返回错误码 0x800f081f 的问题。微软证实了该 bug，表示解决问题可能需要用户重新安装操作系统。该问题影响运行 Windows 11 24H2 及更高版本…",
+       "time": "16:05",
+       "hot": ""
+      },
+      {
+       "title": "加州警方破获价值逾 2 亿美元的英伟达芯片盗窃案",
+       "url": "https://www.solidot.org/story?sid=86204",
+       "summary": "在南加州发生的一起涉及一辆大型半挂卡车的高速公路追捕行动中，警方查获了价值约 2 亿美元的被盗英伟达计算芯片。警方还发现了第二辆被盗卡车，有两人遭到逮捕。警方正在判断这起盗窃案是否属于一起更大规模犯罪计划的一部分，以及是否还有其他人涉案。被…",
+       "time": "15:51",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "The Verge",
+     "count": 5,
+     "items": [
+      {
+       "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+       "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+       "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the…",
+       "time": "07:47",
+       "hot": ""
+      },
+      {
+       "title": "ChatGPT’s Skydive voice control is now on Windows",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+       "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on…",
+       "time": "07:04",
+       "hot": ""
+      },
+      {
+       "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+       "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+       "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing u…",
+       "time": "06:37",
+       "hot": ""
+      },
+      {
+       "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+       "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+       "summary": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks…",
+       "time": "04:18",
+       "hot": ""
+      },
+      {
+       "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
+       "url": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
+       "summary": "If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming…",
+       "time": "23:42",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    }
+   ]
+  },
+  {
+   "cat": "技术社区",
+   "en": "DEVELOPERS",
+   "count": 21,
+   "sources": [
+    {
+     "name": "Hacker News",
+     "count": 8,
+     "items": [
+      {
+       "title": "Long Live Anna's Archive",
+       "url": "https://murugappan.com/long-live-annas-archive/",
+       "summary": "",
+       "time": "21:33",
+       "hot": "1141 分 · 308 评论"
+      },
+      {
+       "title": "Anna's Archive Torrent Swarm Triage",
+       "url": "https://project-elyx.github.io/ATor/",
+       "summary": "",
+       "time": "02:06",
+       "hot": "879 分 · 279 评论"
+      },
+      {
+       "title": "Gemini Helium",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+       "summary": "",
+       "time": "00:33",
+       "hot": "615 分 · 488 评论"
+      },
+      {
+       "title": "Anthropic's Rattle Language",
+       "url": "https://github.com/anthropics/rattle",
+       "summary": "",
+       "time": "00:15",
+       "hot": "577 分 · 358 评论"
+      },
+      {
+       "title": "Lies, Damned Lies, and AI Benchmarks",
+       "url": "https://hamel.dev/blog/posts/benchmarks/",
+       "summary": "",
+       "time": "16:44",
+       "hot": "483 分 · 175 评论"
+      },
+      {
+       "title": "GPT‑Live‑1.2 with full-duplex video",
+       "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+       "summary": "",
+       "time": "00:04",
+       "hot": "400 分 · 172 评论"
+      },
+      {
+       "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+       "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+       "summary": "",
+       "time": "02:20",
+       "hot": "364 分 · 72 评论"
+      },
+      {
+       "title": "Muse Glimmer 1.5",
+       "url": "https://dev.meta.ai/models/muse-glimmer",
+       "summary": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+       "time": "05:24",
+       "hot": "306 分 · 96 评论"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "GitHub Trending",
+     "count": 8,
+     "items": [
+      {
+       "title": "mattpocock/skills",
+       "url": "https://github.com/mattpocock/skills",
+       "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+       "time": "",
+       "hot": "Shell · +1,243 stars today"
+      },
+      {
+       "title": "Leonxlnx/cinetic",
+       "url": "https://github.com/Leonxlnx/cinetic",
+       "summary": "Cinematic launch films and motion design from code, directed by your coding agent.",
+       "time": "",
+       "hot": "TypeScript · +677 stars today"
+      },
+      {
+       "title": "openai/plugins",
+       "url": "https://github.com/openai/plugins",
+       "summary": "OpenAI Plugins",
+       "time": "",
+       "hot": "JavaScript · +1,136 stars today"
+      },
+      {
+       "title": "php/php-src",
+       "url": "https://github.com/php/php-src",
+       "summary": "The PHP Interpreter",
+       "time": "",
+       "hot": "C · +24 stars today"
+      },
+      {
+       "title": "google-gemini/gemini-skills",
+       "url": "https://github.com/google-gemini/gemini-skills",
+       "summary": "Skills for the Gemini API, SDK and model/agent interactions",
+       "time": "",
+       "hot": "Python · +718 stars today"
+      },
+      {
+       "title": "commaai/openpilot",
+       "url": "https://github.com/commaai/openpilot",
+       "summary": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ sup…",
+       "time": "",
+       "hot": "Python · +719 stars today"
+      },
+      {
+       "title": "shanraisshan/claude-code-best-practice",
+       "url": "https://github.com/shanraisshan/claude-code-best-practice",
+       "summary": "from vibe coding to agentic engineering - practice makes claude perfect",
+       "time": "",
+       "hot": "HTML · +1,184 stars today"
+      },
+      {
+       "title": "obra/superpowers",
+       "url": "https://github.com/obra/superpowers",
+       "summary": "An agentic skills framework & software development methodology that works.",
+       "time": "",
+       "hot": "Shell · +712 stars today"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "InfoQ 中文",
+     "count": 5,
+     "items": [
+      {
+       "title": "InfoQ 2026 中国技术力量年度榜单正式揭晓，八大方向 120 项成果上榜",
+       "url": "https://www.infoq.cn/article/BBjKBqGSCQms4GKH83Hp?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "15:22",
+       "hot": ""
+      },
+      {
+       "title": "49.43 分登顶 BIRD-Interact，openJiuwen DataSwarm 如何让 AI 读懂企业数据？",
+       "url": "https://www.infoq.cn/article/9l0UJw58NipkLM7vjAMU?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "14:31",
+       "hot": ""
+      },
+      {
+       "title": "Quarkus 4.0 正式发布：升级 Vert.x 5、Hibernate ORM 8，并引入 Quarkus Data 等新功能",
+       "url": "https://www.infoq.cn/article/XaMvsNI5w0wlSpg6XtCo?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "14:00",
+       "hot": ""
+      },
+      {
+       "title": "软件开发人员如何通过夯实基础来提升自我并保持高效",
+       "url": "https://www.infoq.cn/article/TMfgGYwhhaUDdyxeTmW7?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "13:00",
+       "hot": ""
+      },
+      {
+       "title": "Cloudflare 允许网站为 AI 代理提供搜索端点",
+       "url": "https://www.infoq.cn/article/VPXYELcGucNQp7TeU5EG?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "12:00",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    }
+   ]
+  },
+  {
+   "cat": "热点",
+   "en": "TRENDING",
+   "count": 14,
+   "sources": [
+    {
+     "name": "百度热搜",
+     "count": 8,
+     "items": [
+      {
+       "title": "“尊界V800事件”调查结果发布",
+       "url": "https://www.baidu.com/s?wd=%E2%80%9C%E5%B0%8A%E7%95%8CV800%E4%BA%8B%E4%BB%B6%E2%80%9D%E8%B0%83%E6%9F%A5%E7%BB%93%E6%9E%9C%E5%8F%91%E5%B8%83&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "联合调查组19日通报关于尊界V800汽车制动踏板总成支架断裂问题调查情况。结果显示，断裂发生于销轴孔处，断裂的主要原因是，尊界V800制动踏板总成基于同平台其他车型方案进行修改，江淮汽车未充分评估制动踏板总成结构变化对支架承载能力的影响，支…",
+       "time": "",
+       "hot": "780.84w"
+      },
+      {
+       "title": "江淮汽车道歉",
+       "url": "https://www.baidu.com/s?wd=%E6%B1%9F%E6%B7%AE%E6%B1%BD%E8%BD%A6%E9%81%93%E6%AD%89&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "江淮汽车发布声明，诚恳接受联合调查组关于尊界V800汽车制动踏板总成支架断裂问题的调查结论，并立即启动召回工作。江淮汽车表示将认真抓好整改落实，对给用户和社会带来的困扰深表歉意。",
+       "time": "",
+       "hot": "771.35w"
+      },
+      {
+       "title": "中国三农成绩单来了",
+       "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E4%B8%89%E5%86%9C%E6%88%90%E7%BB%A9%E5%8D%95%E6%9D%A5%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "农业农村部最新数据显示，2026年我国粮食再获丰收，乡村产业、和美乡村建设成果丰厚，农业绿色转型成效明显。一组图看2026年中国“三农”成绩单。",
+       "time": "",
+       "hot": "761.68w"
+      },
+      {
+       "title": "江淮：召回25321辆尊界汽车",
+       "url": "https://www.baidu.com/s?wd=%E6%B1%9F%E6%B7%AE%EF%BC%9A%E5%8F%AC%E5%9B%9E25321%E8%BE%86%E5%B0%8A%E7%95%8C%E6%B1%BD%E8%BD%A6&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "日前，安徽江淮汽车集团股份有限公司向国家市场监督管理总局备案召回计划。自即日起，召回部分尊界S800、V800及V680汽车共计25321辆。因制动踏板总成设计原因，极端情况下可能造成功能失效存安全隐患，江淮汽车将对召回车辆免费更换优化后的…",
+       "time": "",
+       "hot": "752w"
+      },
+      {
+       "title": "外交部连发4个严重",
+       "url": "https://www.baidu.com/s?wd=%E5%A4%96%E4%BA%A4%E9%83%A8%E8%BF%9E%E5%8F%914%E4%B8%AA%E4%B8%A5%E9%87%8D&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "外交部发言人就日本通过新版“安保三文件”答记者问。中方表示强烈不满、坚决反对，强调该行为严重背离日方承诺的“专守防卫”原则，严重违背日方应遵守的国际义务，严重挑战战后国际秩序，严重威胁地区和平稳定。",
+       "time": "",
+       "hot": "742.94w"
+      },
+      {
+       "title": "章莹颖遇害近10年连头发都找不到",
+       "url": "https://www.baidu.com/s?wd=%E7%AB%A0%E8%8E%B9%E9%A2%96%E9%81%87%E5%AE%B3%E8%BF%9110%E5%B9%B4%E8%BF%9E%E5%A4%B4%E5%8F%91%E9%83%BD%E6%89%BE%E4%B8%8D%E5%88%B0&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "近日，章莹颖父亲接受采访时表示，因凶手欲将遗体丢至垃圾场，搜寻需花费两三百万美元巨款，至今未寻获女儿遗骨，他想再去美国接女儿“回家”。据悉，章莹颖遇害近10年，其父亲曾赴美搜寻6个多月无果。",
+       "time": "",
+       "hot": "732.82w"
+      },
+      {
+       "title": "尊界V800制动踏板断裂原因",
+       "url": "https://www.baidu.com/s?wd=%E5%B0%8A%E7%95%8CV800%E5%88%B6%E5%8A%A8%E8%B8%8F%E6%9D%BF%E6%96%AD%E8%A3%82%E5%8E%9F%E5%9B%A0&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "三部门公布“尊界V800事件”联合调查结果。经天津与湖北襄阳两大检验机构专项测试验证，确认制动踏板支架断裂原因为结构强度设计存在问题。调查明确排除了制造工艺、环境老化及工程塑料材料等因素。",
+       "time": "",
+       "hot": "723.89w"
+      },
+      {
+       "title": "又一亿吨级油田诞生",
+       "url": "https://www.baidu.com/s?wd=%E5%8F%88%E4%B8%80%E4%BA%BF%E5%90%A8%E7%BA%A7%E6%B2%B9%E7%94%B0%E8%AF%9E%E7%94%9F&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "中国石化江汉油田和勘探公司共同提交的复兴油田探明石油地质储量26929.15万吨、探明天然气地质储量1317.4亿立方米顺利通过自然资源部审定。至此，复兴油田已累计探明石油地质储量28939.21万吨、探明天然气地质储量144…",
+       "time": "",
+       "hot": "714.07w"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "微博热搜",
+     "count": 6,
+     "items": [
+      {
+       "title": "尊界V800调查结果公布",
+       "url": "https://s.weibo.com/weibo?q=%E5%B0%8A%E7%95%8CV800%E8%B0%83%E6%9F%A5%E7%BB%93%E6%9E%9C%E5%85%AC%E5%B8%83",
+       "summary": "",
+       "time": "",
+       "hot": "1291.6w"
+      },
+      {
+       "title": "世界第一例试管婴儿怎么样了",
+       "url": "https://s.weibo.com/weibo?q=%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80%E4%BE%8B%E8%AF%95%E7%AE%A1%E5%A9%B4%E5%84%BF%E6%80%8E%E4%B9%88%E6%A0%B7%E4%BA%86",
+       "summary": "",
+       "time": "",
+       "hot": "215.5w"
+      },
+      {
+       "title": "2027年三农工作怎么干",
+       "url": "https://s.weibo.com/weibo?q=2027%E5%B9%B4%E4%B8%89%E5%86%9C%E5%B7%A5%E4%BD%9C%E6%80%8E%E4%B9%88%E5%B9%B2",
+       "summary": "",
+       "time": "",
+       "hot": "167.3w"
+      },
+      {
+       "title": "尊界V800召回",
+       "url": "https://s.weibo.com/weibo?q=%E5%B0%8A%E7%95%8CV800%E5%8F%AC%E5%9B%9E",
+       "summary": "",
+       "time": "",
+       "hot": "115.2w"
+      },
+      {
+       "title": "考研",
+       "url": "https://s.weibo.com/weibo?q=%E8%80%83%E7%A0%94",
+       "summary": "",
+       "time": "",
+       "hot": "68.6w"
+      },
+      {
+       "title": "章莹颖遇害近10年连头发都找不到",
+       "url": "https://s.weibo.com/weibo?q=%E7%AB%A0%E8%8E%B9%E9%A2%96%E9%81%87%E5%AE%B3%E8%BF%9110%E5%B9%B4%E8%BF%9E%E5%A4%B4%E5%8F%91%E9%83%BD%E6%89%BE%E4%B8%8D%E5%88%B0",
+       "summary": "",
+       "time": "",
+       "hot": "56.7w"
+      }
+     ],
+     "error": ""
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "total": 60,
+  "sources": 9,
+  "sections": 3
+ },
+ "errors": [
+  "知乎热榜: HTTP 403",
+  "每日 60 秒: HTTP 429"
+ ]
+}
