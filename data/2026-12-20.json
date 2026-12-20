@@ -1,0 +1,587 @@
+{
+ "date": "2026-12-20",
+ "weekday": "星期日",
+ "generated_at": "2026-12-20T09:44:31+08:00",
+ "brief": {
+  "date": "",
+  "tip": "",
+  "items": []
+ },
+ "sections": [
+  {
+   "cat": "科技资讯",
+   "en": "TECHNOLOGY",
+   "count": 25,
+   "sources": [
+    {
+     "name": "IT之家",
+     "count": 8,
+     "items": [
+      {
+       "title": "比亚迪李云飞：方程豹钛 7 全球销量接近 40 万台，将于明年 2 月中旬在澳洲上市",
+       "url": "https://www.ithome.com/1/044/670.htm",
+       "summary": "比亚迪集团-品牌及公关处总经理李云飞今日发文宣布， 比亚迪 Ti7 （方程豹钛 7）将于明年 2 月中旬在澳洲上市 。 据李云飞披露， 方程豹钛 7 全球销量接近 40 万台 。 据IT之家此前报道， 方程…",
+       "time": "01:33",
+       "hot": ""
+      },
+      {
+       "title": "外媒吐槽微软 Microsoft 365 Personal 订阅计划“涨价又缩水”，所谓“独家优惠价”实为两年前标准价",
+       "url": "https://www.ithome.com/1/044/669.htm",
+       "summary": "外媒 Windows Latest 发文，认为微软 Microsoft 365 Personal 订阅计划近年来开始出现“涨价 + 缩水”趋势。 尽管微软近期通过 Windows 11 系统向用户推送所谓…",
+       "time": "01:30",
+       "hot": ""
+      },
+      {
+       "title": "岚图汽车全球发展战略发布，2030 年将推出 6 款原生右舵车型",
+       "url": "https://www.ithome.com/1/044/668.htm",
+       "summary": "岚图汽车昨日正式发布了全球发展战略，宣布其已进入全球 60 多个国家和地区， 并建成 300 多个海外销售及服务网点 。 根据规划，到 2030 年，岚图汽车将布局六大洲，进入 100 多个国家和地区，建立…",
+       "time": "01:24",
+       "hot": ""
+      },
+      {
+       "title": "自发光进入华硕主流电竞显示器产品线：首批 4 款电竞特工 26.5\" QHD 240Hz 发布",
+       "url": "https://www.ithome.com/1/044/667.htm",
+       "summary": "华硕 (ASUS) 近日推出了 4 款采用三星显示 27\" (26.5\") QD-OLED QHD 240Hz 面板的 TUF Gaming“电竞特工”显示器。 ▲ VG27AQDML5F 这是 华硕首次在…",
+       "time": "01:24",
+       "hot": ""
+      },
+      {
+       "title": "苹果新任 CEO 特努斯：不会急于调整战略，iPhone 的发展远未到尽头",
+       "url": "https://www.ithome.com/1/044/666.htm",
+       "summary": "自接替蒂姆 · 库克（Tim Cook）出任苹果 CEO 以来，约翰 · 特努斯（John Ternus）首次到访伦敦，并在巴特西发电站内新近开业的 Apple Music Hall 接受了设计媒体 Dez…",
+       "time": "01:18",
+       "hot": ""
+      },
+      {
+       "title": "Cloudflare CEO 预警未来数年网安领域将出现大动荡，部分金融机构可能因未及时修复漏洞蒙受重大损失",
+       "url": "https://www.ithome.com/1/044/665.htm",
+       "summary": "Cloudflare 首席执行官 Matthew Prince 于当地时间 12 月 14 日参加财经节目《Mad Money》。 在接受主持人 Jim Cramer 采访时，Matthew Prince…",
+       "time": "01:17",
+       "hot": ""
+      },
+      {
+       "title": "Perplexity 为苹果 Mac 版客户端上线 Engineering 编程智能体，支持一键导入 Codex 与 Claude Code 配置",
+       "url": "https://www.ithome.com/1/044/664.htm",
+       "summary": "Perplexity 本周推出了面向 Mac 用户的 AI 编程智能体 Perplexity for Engineering，同时为 Perplexity Mac 应用新增项目、技能及连接器导入功能，支持从…",
+       "time": "01:06",
+       "hot": ""
+      },
+      {
+       "title": "斯坦福大学研究：三星 Galaxy Watch 对中重度睡眠呼吸暂停的检出率达 94%",
+       "url": "https://www.ithome.com/1/044/663.htm",
+       "summary": "智能手表日益先进的监测工具究竟有多可靠？斯坦福大学医学院的一项研究发现，在患有中重度睡眠呼吸暂停综合征的受试者中，三星 Galaxy Watch 成功识别出了其中 94% 的患者所表现出的相关症状。 三星当…",
+       "time": "01:06",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "少数派",
+     "count": 6,
+     "items": [
+      {
+       "title": "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点",
+       "url": "https://sspai.com/post/121048",
+       "summary": "过去几年，围绕鸿蒙生态的讨论，大多集中在两个问题上——有多少人在使用鸿蒙，又有多少应用完成了鸿蒙适配。放在鸿蒙独立发展之初，这两个问题几乎决定了一个新兴操作系统能否站稳脚跟。用户在意的是换一部手机之后 ...",
+       "time": "21:00",
+       "hot": ""
+      },
+      {
+       "title": "装了啥：少数派编辑部的年度应用",
+       "url": "https://sspai.com/prime/story/zhuanglesha-261219",
+       "summary": "按：2026年即将结束，各家应用商店的年度应用也已公布。和「官方」的榜单相比，少数派编辑部成员在过去的一年里的「年度最佳应用」有什么不同？我们在编辑部里做了一番征集，以下是我们收到的答案，希望也能给你 ... 查看全文 本文为会员文章，出自…",
+       "time": "15:59",
+       "hot": ""
+      },
+      {
+       "title": "中国古代寺庙认神指南",
+       "url": "https://sspai.com/post/119975",
+       "summary": "说明：本文以中国古代雕塑、艺术史与历史文化为主要讨论对象，旨在介绍佛教造像的时代背景、艺术风格及图像辨识方法。文中涉及的佛教经典、人物与宗教观念，均作为理解古代艺术作品的历史材料加以引用，不代表对相关 ...",
+       "time": "15:45",
+       "hot": ""
+      },
+      {
+       "title": "本周看什么 | 最近值得一看的 9 部作品",
+       "url": "https://sspai.com/post/120995",
+       "summary": "☕️TL;DR近期佳作推荐：[韩剧]梦响年代、[电影]沧海琴声、[电影]戴高乐之战：淬炼时代、[韩剧]好搭档2、[美剧]好女儿、[台剧]我们的蓝调时光、[英剧]我是海伦、[真人秀]钢铁女人团3、[综艺 ...",
+       "time": "17:41",
+       "hot": ""
+      },
+      {
+       "title": "具透 Plus：近期你可能感兴趣的小众硬件和外设",
+       "url": "https://sspai.com/prime/story/inside-release-notes-261218",
+       "summary": "iPhone13mini，现（拟）以Android提供考验小屏手机党诚意的时刻（又）到了。2022年，因为找不到合适的屏幕供应商，Pebble创始人EricMigicovsky提出的SmallAndr ... 查看全文 本文为会员文章，出自…",
+       "time": "16:08",
+       "hot": ""
+      },
+      {
+       "title": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
+       "url": "https://sspai.com/post/119798",
+       "summary": "Lokey 是一款主打离线输入的 iOS 中文输入法，在尽可能还原原生键盘手感的同时，支持自定义词库、本地纠错和多种拼音输入方案。",
+       "time": "14:53",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "Solidot",
+     "count": 6,
+     "items": [
+      {
+       "title": "中国开始允许大学师生合规访问 Google 等网站",
+       "url": "https://www.solidot.org/story?sid=86213",
+       "summary": "东南大学周五通过官网发布通知称，在上级网络安全和信息化部门的指导下，学校正式面向全校师生开放“国际学术资源访问通道”服务，可访问谷歌学术（Google Scholar）、谷歌邮箱（Gmail）、维基百科，以及其他和科研学术相关的 90 多个…",
+       "time": "01:09",
+       "hot": ""
+      },
+      {
+       "title": "母亲起诉 Google，指控 Gemini 鼓励其女儿离家出走",
+       "url": "https://www.solidot.org/story?sid=86212",
+       "summary": "美国马里兰州一位神经非典型高中生的母亲起诉 Google，指控其 AI 工具 Gemini 鼓励女儿 Kimora Dean 离家出走。诉状称，Kimora 原本学习成绩优异，从不惹麻烦，人际关系健康。然而在学校提供 Chromebook…",
+       "time": "01:02",
+       "hot": ""
+      },
+      {
+       "title": "YouTube 将电视端视频队列功能设为付费会员专用",
+       "url": "https://www.solidot.org/story?sid=86211",
+       "summary": "YouTube 将电视端视频队列功能设为 Premium 订阅会员专用，虽然该功能在 PC 桌面端已免费提供了 7 年之久。用户在主页浏览视频时，只需长按遥控器上的选择键，即可将视频加入播放队列。在观看过程中，用户可选择让下一段视频立即播放…",
+       "time": "00:48",
+       "hot": ""
+      },
+      {
+       "title": "一名女性在冬天会进入类冬眠状态",
+       "url": "https://www.solidot.org/story?sid=86210",
+       "summary": "很多动物会在冬季冬眠，这种适应机制帮助它们在寒冷天气和食物匮乏的环境中生存下来。包括人类在内的灵长类动物通常不会冬眠。阿姆斯特丹大学医学中心 Chun-Xia Yi 副教授领导的团队报告了一个不同寻常的病例：一名女性会在冬季进入某种类冬眠综…",
+       "time": "20:42",
+       "hot": ""
+      },
+      {
+       "title": "思科 CVSS 10.0 防火墙高危漏洞正被利用",
+       "url": "https://www.solidot.org/story?sid=86209",
+       "summary": "思科披露了其 Secure Firewall Adaptive Security Appliance (ASA)软件和 Cisco Secure Firewall Threat Defense(FTD)的一个 CVSS 严重性评分 10.0…",
+       "time": "23:46",
+       "hot": ""
+      },
+      {
+       "title": "苹果限制账号换区",
+       "url": "https://www.solidot.org/story?sid=86208",
+       "summary": "苹果中国官网发布了“更改 Apple 账户国家或地区”的新规定，将从 2027 年 1 月 21 日起实行。新规增加了 90 天的等待期。苹果称，如果你将国家或地区更改为中国大陆，或从中国大陆更改为其他国家或地区，那么临时前往其他国家或地区…",
+       "time": "23:36",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "The Verge",
+     "count": 5,
+     "items": [
+      {
+       "title": "The year AI got better, and the backlash got worse",
+       "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+       "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions abo…",
+       "time": "08:06",
+       "hot": ""
+      },
+      {
+       "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+       "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+       "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on…",
+       "time": "02:00",
+       "hot": ""
+      },
+      {
+       "title": "The Verge’s 2026 holiday gift guide for kids",
+       "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+       "summary": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far…",
+       "time": "23:22",
+       "hot": ""
+      },
+      {
+       "title": "Of course AI can’t make GTA VI",
+       "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+       "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people.…",
+       "time": "08:45",
+       "hot": ""
+      },
+      {
+       "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+       "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+       "summary": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple c…",
+       "time": "08:03",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    }
+   ]
+  },
+  {
+   "cat": "技术社区",
+   "en": "DEVELOPERS",
+   "count": 21,
+   "sources": [
+    {
+     "name": "Hacker News",
+     "count": 8,
+     "items": [
+      {
+       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+       "url": "https://twitter.com/mark_k/status/2134189805395120497",
+       "summary": "https://twitter.com/ylecun/status/2134295429923676256",
+       "time": "22:06",
+       "hot": "2005 分 · 706 评论"
+      },
+      {
+       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+       "url": "https://github.com/the-shop/mitnc",
+       "summary": "",
+       "time": "00:14",
+       "hot": "1676 分 · 407 评论"
+      },
+      {
+       "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+       "url": "https://news.ycombinator.com/item?id=50968353",
+       "summary": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cell…",
+       "time": "02:29",
+       "hot": "1063 分 · 356 评论"
+      },
+      {
+       "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+       "url": "https://news.ycombinator.com/item?id=50968901",
+       "summary": "I offer \"services\" - a feature offered by LinkedIn to showcase the services on your profile that people can co…",
+       "time": "03:18",
+       "hot": "420 分 · 74 评论"
+      },
+      {
+       "title": "Don't pay Claude API rates",
+       "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+       "summary": "",
+       "time": "06:47",
+       "hot": "373 分 · 191 评论"
+      },
+      {
+       "title": "1Password to stop using Linux devices after fake job interview led to breach",
+       "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+       "summary": "",
+       "time": "23:15",
+       "hot": "264 分 · 243 评论"
+      },
+      {
+       "title": "What code looks like when you're blind",
+       "url": "https://quin.fyi/posts/what-code-looks-like.html",
+       "summary": "",
+       "time": "22:10",
+       "hot": "201 分 · 33 评论"
+      },
+      {
+       "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+       "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+       "summary": "",
+       "time": "11:48",
+       "hot": "192 分 · 105 评论"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "GitHub Trending",
+     "count": 8,
+     "items": [
+      {
+       "title": "google/GNM",
+       "url": "https://github.com/google/GNM",
+       "summary": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+       "time": "",
+       "hot": "Python · +351 stars today"
+      },
+      {
+       "title": "Leonxlnx/cinetic",
+       "url": "https://github.com/Leonxlnx/cinetic",
+       "summary": "Cinematic launch films and motion design from code, directed by your coding agent.",
+       "time": "",
+       "hot": "TypeScript · +1,319 stars today"
+      },
+      {
+       "title": "sickn33/agentic-awesome-skills",
+       "url": "https://github.com/sickn33/agentic-awesome-skills",
+       "summary": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog dis…",
+       "time": "",
+       "hot": "Python · +91 stars today"
+      },
+      {
+       "title": "HiveForensics-AI/knolo-core",
+       "url": "https://github.com/HiveForensics-AI/knolo-core",
+       "summary": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiab…",
+       "time": "",
+       "hot": "JavaScript · +21 stars today"
+      },
+      {
+       "title": "mattpocock/skills",
+       "url": "https://github.com/mattpocock/skills",
+       "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+       "time": "",
+       "hot": "Shell · +1,170 stars today"
+      },
+      {
+       "title": "commaai/openpilot",
+       "url": "https://github.com/commaai/openpilot",
+       "summary": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ sup…",
+       "time": "",
+       "hot": "Python · +382 stars today"
+      },
+      {
+       "title": "fastrepl/anarlog",
+       "url": "https://github.com/fastrepl/anarlog",
+       "summary": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alte…",
+       "time": "",
+       "hot": "Rust · +595 stars today"
+      },
+      {
+       "title": "NVIDIA/physicsnemo",
+       "url": "https://github.com/NVIDIA/physicsnemo",
+       "summary": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-ar…",
+       "time": "",
+       "hot": "Python · +304 stars today"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "InfoQ 中文",
+     "count": 5,
+     "items": [
+      {
+       "title": "医疗健康与生命科学领域 Agentic AI 供应商评估的 13 项战略考量 ｜ 技术趋势",
+       "url": "https://www.infoq.cn/article/Zp9qNuFgHAv1DtmMpgqS?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "15:54",
+       "hot": ""
+      },
+      {
+       "title": "从 AI 试点到财务价值：Expedition 2026 带给财务领导者的启示 ｜ 技术趋势",
+       "url": "https://www.infoq.cn/article/GZzWNvLRwq5y0L503Id1?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "15:25",
+       "hot": ""
+      },
+      {
+       "title": "打造青创第一城 建设人才新高地——2026浦东国际人才港论坛举行",
+       "url": "https://www.infoq.cn/article/aVJc0G2xsrbPWMd15OuV?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "13:28",
+       "hot": ""
+      },
+      {
+       "title": "移动端 AI 的成本与延迟预算：哪些在本地运行，哪些需要付费调用",
+       "url": "https://www.infoq.cn/article/OIzG06fr92lwmOs2L2lR?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "11:00",
+       "hot": ""
+      },
+      {
+       "title": "利用智能手机传感器构建可靠的远程信息处理管道",
+       "url": "https://www.infoq.cn/article/iwxvzQG1drcwU9A9Nk3o?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "10:00",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    }
+   ]
+  },
+  {
+   "cat": "热点",
+   "en": "TRENDING",
+   "count": 22,
+   "sources": [
+    {
+     "name": "知乎热榜",
+     "count": 8,
+     "items": [
+      {
+       "title": "如何看待特朗普称「芯片是在中国生产的，准确说是中国台湾，我们讨论不把芯片卖给生产芯片的地方相当荒唐」？",
+       "url": "https://www.zhihu.com/question/2117742550350160135",
+       "summary": "当地时间18日，美国总统特朗普在被问及美国先进半导体出口管制问题时，多次强调芯片是在中国生产的。特朗普表示，美国几乎不生产芯片，准确地说，芯片是在中国台湾生产的。特朗普说：“我们在讨论不把芯片卖给那个生产芯片的地方，这种…",
+       "time": "",
+       "hot": "热度 1"
+      },
+      {
+       "title": "郑州一烧烤店遭同行刷近千条恶意差评，3元一条的差评拖垮60万的小店，暴露出哪些问题？商家该如何维权？",
+       "url": "https://www.zhihu.com/question/2117644265862067478",
+       "summary": "一条恶意差评只要3元，但当成百上千条差评被有组织地砸向同一家店，4个月就足以让一家投入60万元的店铺关门。商家反馈，大规模的恶意差评会对店铺带来毁灭性影响。 图片来源：视觉中国（图文无关） 近期，外卖恶意差评黑灰产受到关…",
+       "time": "",
+       "hot": "热度 2"
+      },
+      {
+       "title": "中国移动设计院因围标串标被暂停全军采购资格，什么是围标串标？哪些信息值得关注？",
+       "url": "https://www.zhihu.com/question/2117254698457744552",
+       "summary": "近日，军队采购网发布对中国移动通信集团设计院有限公司（以下简称“中国移动设计院”）的暂停处理公告。 公告显示，中国移动设计院主要违规行为为“围标串标”，此次处理由网络空间部队采购管理部门作出，暂停处理生效范围为全军。 军…",
+       "time": "",
+       "hot": "热度 3"
+      },
+      {
+       "title": "怎么看 OpenAI 用AI给 DeepSeek 和 Kimi 做性能优化，推理速度最高提升116%？",
+       "url": "https://www.zhihu.com/question/2117571799584133320",
+       "summary": "OpenAI 公布了一项非常有意思的实验，利用自家的 AI 模型，在美国 AI 芯片创业公司 Etched 的新硬件上，对中国的 Kimi 和 DeepSeek 进行底层推理优化。 最有意思的地方在于…",
+       "time": "",
+       "hot": "热度 4"
+      },
+      {
+       "title": "单打世界冠军石宇奇2-1险胜羽龙1号机器人，羽毛球机器人现在发展到了什么水平？",
+       "url": "https://www.zhihu.com/question/2117679550024962244",
+       "summary": "三局比分4-21 21-13 23-21 不吃转身、不吃追身、抽挡飞快、边线判断精准，重杀才被破防… 羽毛球机器人的水平如何？目前最大的缺陷在哪里？是否还有必要做人形？应用前景如何？",
+       "time": "",
+       "hot": "热度 5"
+      },
+      {
+       "title": "日本关西经济界代表团将访问北京，访华团规模约 80 人，释放了哪些信号？哪些信息值得关注？",
+       "url": "https://www.zhihu.com/question/2117654940298638639",
+       "summary": "参考消息援引新加坡《联合早报》网站12月19日援引日本共同社报道，日本关西经济界代表团明起访问北京。 据报道，日本关西经济联合会（关经联）、大阪商工会议所（大商）等关西经济界将派遣代表团，于12月20日至22日访问北京。…",
+       "time": "",
+       "hot": "热度 6"
+      },
+      {
+       "title": "如何看待比亚迪在英国硬刚捷豹路虎，正式起诉依法维护自身设计权益？",
+       "url": "https://www.zhihu.com/question/2116843018527438646",
+       "summary": "根据消息，比亚迪公司在英国对捷豹路虎提起诉讼，用法律武器维护自身的合法权益。 这件事的起因是路虎在荷兰起诉比亚迪，说方程豹钛7车型抄袭路虎，然后比亚迪在当地的办公室被突击搜查。 针对法院裁定对钛7的临时禁令，比亚迪已经明…",
+       "time": "",
+       "hot": "热度 7"
+      },
+      {
+       "title": "你都见过哪些最奇怪的汉字？",
+       "url": "https://www.zhihu.com/question/412531730",
+       "summary": "",
+       "time": "",
+       "hot": "热度 8"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "百度热搜",
+     "count": 8,
+     "items": [
+      {
+       "title": "朋友圈只敢晒“二级快乐”",
+       "url": "https://www.baidu.com/s?wd=%E6%9C%8B%E5%8F%8B%E5%9C%88%E5%8F%AA%E6%95%A2%E6%99%92%E2%80%9C%E4%BA%8C%E7%BA%A7%E5%BF%AB%E4%B9%90%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "不少年轻人因怕引发攀比，面对升职获奖等喜事朋友圈只敢晒“二级快乐”，甚至选择沉默。对此，媒体评论指出，分享喜悦是一份体贴，但不应成默认规则。与其劝幸福者退让，不如让攀比心退场，少一些攀比，多一些平常心。",
+       "time": "",
+       "hot": "780.91w"
+      },
+      {
+       "title": "章莹颖遇害10年男友至今未成家",
+       "url": "https://www.baidu.com/s?wd=%E7%AB%A0%E8%8E%B9%E9%A2%96%E9%81%87%E5%AE%B310%E5%B9%B4%E7%94%B7%E5%8F%8B%E8%87%B3%E4%BB%8A%E6%9C%AA%E6%88%90%E5%AE%B6&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "近日，章莹颖男友侯霄霖受访详述遗体搜寻受阻原因：因嫌犯将遗体弃于垃圾填埋场，家属恳请美方协助搜寻遭拒，检方曾隐瞒案情致错过搜寻时机。章父称男友至今未婚，一直为莹颖奔波。此前，2017年6月章莹颖在美国伊利诺伊大学交流时遇害，2019年嫌犯被…",
+       "time": "",
+       "hot": "771.39w"
+      },
+      {
+       "title": "为世界经济开辟更广阔的发展空间",
+       "url": "https://www.baidu.com/s?wd=%E4%B8%BA%E4%B8%96%E7%95%8C%E7%BB%8F%E6%B5%8E%E5%BC%80%E8%BE%9F%E6%9B%B4%E5%B9%BF%E9%98%94%E7%9A%84%E5%8F%91%E5%B1%95%E7%A9%BA%E9%97%B4&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "当地时间12月14日至15日，习近平主席在美国迈阿密出席二十国集团领导人第二十一次峰会并发表重要讲话，围绕“增长和去监管”“能源富足”“创新”议题阐释中国理念和主张，引发国际社会广泛关注。习近平主席精准把脉世界经济的增长之困、治理之滞，推动…",
+       "time": "",
+       "hot": "761.85w"
+      },
+      {
+       "title": "美的已经不是原来的美的了",
+       "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E7%9A%84%E5%B7%B2%E7%BB%8F%E4%B8%8D%E6%98%AF%E5%8E%9F%E6%9D%A5%E7%9A%84%E7%BE%8E%E7%9A%84%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "美的集团股价创历史新高，总市值站上7000亿元。2021年初，美的市值曾首次跨过7000亿。美的已经不是原来的美的了。过去六年，美的凭借发力海外自有品牌及B端楼宇科技进入高回报周期。尽管盈利与股东回报大幅提升，资本市场定价仍显…",
+       "time": "",
+       "hot": "752.37w"
+      },
+      {
+       "title": "“特朗普并非是口误”",
+       "url": "https://www.baidu.com/s?wd=%E2%80%9C%E7%89%B9%E6%9C%97%E6%99%AE%E5%B9%B6%E9%9D%9E%E6%98%AF%E5%8F%A3%E8%AF%AF%E2%80%9D&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "当地时间12月18日，美国总统特朗普谈及芯片时多次强调，“准确地说，芯片是在中国台湾生产的”。台湾时事评论员认为特朗普并非口误，而是已接受大陆对台立场。",
+       "time": "",
+       "hot": "742.53w"
+      },
+      {
+       "title": "取这种微信名称将被封号",
+       "url": "https://www.baidu.com/s?wd=%E5%8F%96%E8%BF%99%E7%A7%8D%E5%BE%AE%E4%BF%A1%E5%90%8D%E7%A7%B0%E5%B0%86%E8%A2%AB%E5%B0%81%E5%8F%B7&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "微信珊瑚安全微信公众号发布整治账号名称信息乱象专项行动公告。针对名称冒充官方机构、身份伪装、夹带违规信息等乱象，平台将采取清空资料信息、禁言、封号等从严处置手段。今年以来，微信已处置相关账号98052个，关闭账号2950个。",
+       "time": "",
+       "hot": "733.07w"
+      },
+      {
+       "title": "中央巡查组反馈情况 山西省省长表态",
+       "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%A4%AE%E5%B7%A1%E6%9F%A5%E7%BB%84%E5%8F%8D%E9%A6%88%E6%83%85%E5%86%B5+%E5%B1%B1%E8%A5%BF%E7%9C%81%E7%9C%81%E9%95%BF%E8%A1%A8%E6%80%81&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "中央安全生产考核巡查组第九组向山西省反馈考核巡查情况，要求对失职渎职等问题严肃追责问责，坚决防范遏制各类生产安全事故。省长卢东亮表态“诚恳接受、照单全收、坚决整改”，将明确整改责任、措施和时限，做好岁末年初安全生产工作。",
+       "time": "",
+       "hot": "723.19w"
+      },
+      {
+       "title": "导演魏东去世 享年58岁",
+       "url": "https://www.baidu.com/s?wd=%E5%AF%BC%E6%BC%94%E9%AD%8F%E4%B8%9C%E5%8E%BB%E4%B8%96+%E4%BA%AB%E5%B9%B458%E5%B2%81&sa=fyb_news&rsv_dl=fyb_news",
+       "summary": "中广联电视剧导演委员会发布讣告，原福建人民艺术剧院演员、导演魏东于12月17日去世，享年58岁。此前，魏东曾在《八路军》等影视作品中饰演重要角色，2008年转入导演领域，在《人间正道是沧桑》中担任副导演。",
+       "time": "",
+       "hot": "713.94w"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "微博热搜",
+     "count": 6,
+     "items": [
+      {
+       "title": "脑瘫女孩被帅小伙倒追已结婚怀孕",
+       "url": "https://s.weibo.com/weibo?q=%E8%84%91%E7%98%AB%E5%A5%B3%E5%AD%A9%E8%A2%AB%E5%B8%85%E5%B0%8F%E4%BC%99%E5%80%92%E8%BF%BD%E5%B7%B2%E7%BB%93%E5%A9%9A%E6%80%80%E5%AD%95",
+       "summary": "",
+       "time": "",
+       "hot": "165.3w"
+      },
+      {
+       "title": "日本上空出现大量乌鸦宛如末日景象",
+       "url": "https://s.weibo.com/weibo?q=%E6%97%A5%E6%9C%AC%E4%B8%8A%E7%A9%BA%E5%87%BA%E7%8E%B0%E5%A4%A7%E9%87%8F%E4%B9%8C%E9%B8%A6%E5%AE%9B%E5%A6%82%E6%9C%AB%E6%97%A5%E6%99%AF%E8%B1%A1",
+       "summary": "",
+       "time": "",
+       "hot": "94.6w"
+      },
+      {
+       "title": "中国以自身发展为世界提供新机遇",
+       "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E4%BB%A5%E8%87%AA%E8%BA%AB%E5%8F%91%E5%B1%95%E4%B8%BA%E4%B8%96%E7%95%8C%E6%8F%90%E4%BE%9B%E6%96%B0%E6%9C%BA%E9%81%87",
+       "summary": "",
+       "time": "",
+       "hot": "75.0w"
+      },
+      {
+       "title": "特朗普称中国台湾让台当局气急败坏",
+       "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE%E8%AE%A9%E5%8F%B0%E5%BD%93%E5%B1%80%E6%B0%94%E6%80%A5%E8%B4%A5%E5%9D%8F",
+       "summary": "",
+       "time": "",
+       "hot": "62.3w"
+      },
+      {
+       "title": "男友和异性抖音养火花该分吗",
+       "url": "https://s.weibo.com/weibo?q=%E7%94%B7%E5%8F%8B%E5%92%8C%E5%BC%82%E6%80%A7%E6%8A%96%E9%9F%B3%E5%85%BB%E7%81%AB%E8%8A%B1%E8%AF%A5%E5%88%86%E5%90%97",
+       "summary": "",
+       "time": "",
+       "hot": "50.8w"
+      },
+      {
+       "title": "10多只老虎组团上冰玩把冰踩塌了",
+       "url": "https://s.weibo.com/weibo?q=10%E5%A4%9A%E5%8F%AA%E8%80%81%E8%99%8E%E7%BB%84%E5%9B%A2%E4%B8%8A%E5%86%B0%E7%8E%A9%E6%8A%8A%E5%86%B0%E8%B8%A9%E5%A1%8C%E4%BA%86",
+       "summary": "",
+       "time": "",
+       "hot": "45.7w"
+      }
+     ],
+     "error": ""
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "total": 68,
+  "sources": 10,
+  "sections": 3
+ },
+ "errors": [
+  "每日 60 秒: HTTP 429"
+ ]
+}
