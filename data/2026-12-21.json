@@ -1,0 +1,477 @@
+{
+ "date": "2026-12-21",
+ "weekday": "星期一",
+ "generated_at": "2026-12-21T09:55:15+08:00",
+ "brief": {
+  "date": "",
+  "tip": "",
+  "items": []
+ },
+ "sections": [
+  {
+   "cat": "科技资讯",
+   "en": "TECHNOLOGY",
+   "count": 25,
+   "sources": [
+    {
+     "name": "IT之家",
+     "count": 8,
+     "items": [
+      {
+       "title": "一边要停产 PS5 游戏光盘一边让玩家回忆圣诞拆礼物，索尼 PlayStation 遭批后删帖",
+       "url": "https://www.ithome.com/1/044/892.htm",
+       "summary": "自索尼宣布将于 2028 年初停止生产 PS5 游戏光盘以来，该公司的社交媒体账号就成为玩家抗议的主要阵地。近日，PlayStation 德国官方账号主动聊起节日送礼的话题，结果正好撞在了枪口上。 不少玩家…",
+       "time": "01:44",
+       "hot": ""
+      },
+      {
+       "title": "国产科幻大片《流浪地球 3》官宣采用 IMAX 特制拍摄，重要场景将多出至少 26% 画面内容",
+       "url": "https://www.ithome.com/1/044/891.htm",
+       "summary": "IMAX 公司官方微博今日宣布，国产科幻大片《流浪地球 3》采用 IMAX 特制拍摄。影片重要场景将以 IMAX 特殊画幅独家呈现， 在 IMAX 影院带来多出至少 26% 的画面内容 。 IMAX 今日还…",
+       "time": "01:40",
+       "hot": ""
+      },
+      {
+       "title": "开发者为 OPPO Pad Mini 近乎完美移植苹果 macOS 27.3，虚拟键盘 / 原彩显示 / 手写笔 / 自动旋屏都能用",
+       "url": "https://www.ithome.com/1/044/890.htm",
+       "summary": "开发者 GuangYiDing 联手 hikkiflove 和 NEORUAA，成功将苹果 macOS 27.3 适配至 OPPO Pad Mini，并针对触控屏、虚拟键盘、自动旋屏等功能进行专门优化，让设…",
+       "time": "01:36",
+       "hot": ""
+      },
+      {
+       "title": "AI 计算领域首例：Anthropic 贴息支持数据中心“房东”Terawulf 建设债券",
+       "url": "https://www.ithome.com/1/044/889.htm",
+       "summary": "参考彭博社、The Crypto Times 上周报道， Anthropic 为 Terawulf 的一项债券发行提供贴息支持 ，以降低其数据中心“房东”的利息支出， 此举创 AI 计算领域先河 。 由于资…",
+       "time": "01:36",
+       "hot": ""
+      },
+      {
+       "title": "巡游出租车和网约车首次纳入统一监管，上海明确坚决清退不合规运力、对平台责任要求更严",
+       "url": "https://www.ithome.com/1/044/888.htm",
+       "summary": "新版《上海市出租汽车条例》正式落地实施， 上海对巡游出租车、网约车开启一体化、法治化、全链条监管新模式 。 新规实施首日，全市同步启动路面专项执法和全覆…",
+       "time": "01:32",
+       "hot": ""
+      },
+      {
+       "title": "营销号为卖课翻炒 80 后 90 后死亡数，央视起底 4 类贩卖焦虑账号",
+       "url": "https://www.ithome.com/1/044/886.htm",
+       "summary": "近期，一张写着“1991 年出生张大爷”的小学生试卷截图在社交平台刷屏，三十多岁被贴上“大爷”或“奶奶”标签，起初只是一场自嘲式的玩梗。热度之下， “80 后死亡超千万”“90 后存活率…",
+       "time": "01:30",
+       "hot": ""
+      },
+      {
+       "title": "AI 算命在印度走红：占星应用下载量突破 1.9 亿次，首次超过约会应用",
+       "url": "https://www.ithome.com/1/044/885.htm",
+       "summary": "今年，印度占星类应用迎来爆发式增长，下载量首次超过约会类应用。随着线上算命日益流行，占星也成为人工智能走进消费者日常生活的又一途径。 市场研究机构 Sensor Tower 发布的报告显示， 今年 1 月至…",
+       "time": "01:30",
+       "hot": ""
+      },
+      {
+       "title": "诺基亚 N9 经典系统在现代手机上复活：博主将 MeeGo 移植至一加 6T，已成功驱动 GPU",
+       "url": "https://www.ithome.com/1/044/884.htm",
+       "summary": "博主 @寒武纪的新房客 在B站发布视频，展示了将诺基亚 N9 的 MeeGo PR1.3 系统移植至一加 6T 手机运行。 开发者表示，目前移植工作已经实现 GPU 驱动，能够正常调用 GPU，不过尚未针对…",
+       "time": "01:26",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "少数派",
+     "count": 6,
+     "items": [
+      {
+       "title": "派早报：Anthropic 宣布扩大 Claude 安全限制",
+       "url": "https://sspai.com/post/121121",
+       "summary": "Anthropic 宣布扩大 Claude 安全限制 尊界制动踏板支架断裂事件通报调查结果，厂商启动召回 OpenAI 融资受阻 谷歌限制未登录用户查看前三页搜索结果 1Password 被假面试者植入恶意代码导致数据泄漏 苹果对中国大陆账…",
+       "time": "07:11",
+       "hot": ""
+      },
+      {
+       "title": "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点",
+       "url": "https://sspai.com/post/121048",
+       "summary": "过去几年，围绕鸿蒙生态的讨论，大多集中在两个问题上——有多少人在使用鸿蒙，又有多少应用完成了鸿蒙适配。放在鸿蒙独立发展之初，这两个问题几乎决定了一个新兴操作系统能否站稳脚跟。用户在意的是换一部手机之后 ...",
+       "time": "21:00",
+       "hot": ""
+      },
+      {
+       "title": "装了啥：少数派编辑部的年度应用",
+       "url": "https://sspai.com/prime/story/zhuanglesha-261219",
+       "summary": "按：2026年即将结束，各家应用商店的年度应用也已公布。和「官方」的榜单相比，少数派编辑部成员在过去的一年里的「年度最佳应用」有什么不同？我们在编辑部里做了一番征集，以下是我们收到的答案，希望也能给你 ... 查看全文 本文为会员文章，出自…",
+       "time": "15:59",
+       "hot": ""
+      },
+      {
+       "title": "中国古代寺庙认神指南",
+       "url": "https://sspai.com/post/119975",
+       "summary": "说明：本文以中国古代雕塑、艺术史与历史文化为主要讨论对象，旨在介绍佛教造像的时代背景、艺术风格及图像辨识方法。文中涉及的佛教经典、人物与宗教观念，均作为理解古代艺术作品的历史材料加以引用，不代表对相关 ...",
+       "time": "15:45",
+       "hot": ""
+      },
+      {
+       "title": "本周看什么 | 最近值得一看的 9 部作品",
+       "url": "https://sspai.com/post/120995",
+       "summary": "☕️TL;DR近期佳作推荐：[韩剧]梦响年代、[电影]沧海琴声、[电影]戴高乐之战：淬炼时代、[韩剧]好搭档2、[美剧]好女儿、[台剧]我们的蓝调时光、[英剧]我是海伦、[真人秀]钢铁女人团3、[综艺 ...",
+       "time": "17:41",
+       "hot": ""
+      },
+      {
+       "title": "具透 Plus：近期你可能感兴趣的小众硬件和外设",
+       "url": "https://sspai.com/prime/story/inside-release-notes-261218",
+       "summary": "iPhone13mini，现（拟）以Android提供考验小屏手机党诚意的时刻（又）到了。2022年，因为找不到合适的屏幕供应商，Pebble创始人EricMigicovsky提出的SmallAndr ... 查看全文 本文为会员文章，出自…",
+       "time": "16:08",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "Solidot",
+     "count": 6,
+     "items": [
+      {
+       "title": "越来越多的欧美男性终身未婚",
+       "url": "https://www.solidot.org/story?sid=86216",
+       "summary": "根据发表在《Biodemography and Social Biology》期刊上的一项研究，对欧美 11 国逾 2900 万成年人的人口普查记录分析显示，越来越多的欧美男性终身未婚。这一现象与女性受教育程度提高同步发生。研究人员考虑了同…",
+       "time": "23:47",
+       "hot": ""
+      },
+      {
+       "title": "伊朗以暴力和裸露为由禁售 GTA 6",
+       "url": "https://www.solidot.org/story?sid=86215",
+       "summary": "伊朗游戏监管机构以暴力和裸露为由禁售 GTA 6。伊朗官员 Reza Ahmadi 称，游戏含有不适合儿童的性内容、吸毒以及非传统关系。伊拉克也于 12 月 9 日禁售了 GTA 6，理由是含有有悖公共道德的内容。约旦也计划以保护儿童的名义…",
+       "time": "21:55",
+       "hot": ""
+      },
+      {
+       "title": "大部分 985 高校研究生新生人数超过本科",
+       "url": "https://www.solidot.org/story?sid=86214",
+       "summary": "中国 39 所 985 顶尖高校中，绝大多数高校的研究生新生都超过本科新生。复旦大学 2026 级研究生新生 1 万 3664 人，约为本科新生 5100 人的 2.68 倍。浙江大学研究生新生 1 万 4236 人，本科新生 6748 人…",
+       "time": "20:24",
+       "hot": ""
+      },
+      {
+       "title": "中国开始允许大学师生合规访问 Google 等网站",
+       "url": "https://www.solidot.org/story?sid=86213",
+       "summary": "东南大学周五通过官网发布通知称，在上级网络安全和信息化部门的指导下，学校正式面向全校师生开放“国际学术资源访问通道”服务，可访问谷歌学术（Google Scholar）、谷歌邮箱（Gmail）、维基百科，以及其他和科研学术相关的 90 多个…",
+       "time": "01:09",
+       "hot": ""
+      },
+      {
+       "title": "母亲起诉 Google，指控 Gemini 鼓励其女儿离家出走",
+       "url": "https://www.solidot.org/story?sid=86212",
+       "summary": "美国马里兰州一位神经非典型高中生的母亲起诉 Google，指控其 AI 工具 Gemini 鼓励女儿 Kimora Dean 离家出走。诉状称，Kimora 原本学习成绩优异，从不惹麻烦，人际关系健康。然而在学校提供 Chromebook…",
+       "time": "01:02",
+       "hot": ""
+      },
+      {
+       "title": "YouTube 将电视端视频队列功能设为付费会员专用",
+       "url": "https://www.solidot.org/story?sid=86211",
+       "summary": "YouTube 将电视端视频队列功能设为 Premium 订阅会员专用，虽然该功能在 PC 桌面端已免费提供了 7 年之久。用户在主页浏览视频时，只需长按遥控器上的选择键，即可将视频加入播放队列。在观看过程中，用户可选择让下一段视频立即播放…",
+       "time": "00:48",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "The Verge",
+     "count": 5,
+     "items": [
+      {
+       "title": "The Verge’s 2026 holiday gift guide",
+       "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+       "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a w…",
+       "time": "02:00",
+       "hot": ""
+      },
+      {
+       "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+       "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some o…",
+       "time": "19:59",
+       "hot": ""
+      },
+      {
+       "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+       "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+       "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on…",
+       "time": "02:00",
+       "hot": ""
+      },
+      {
+       "title": "Sonos’ original Ace headphones are a great buy at $120 off",
+       "url": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+       "summary": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation…",
+       "time": "22:48",
+       "hot": ""
+      },
+      {
+       "title": "The US is supercharging car dependency",
+       "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+       "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs o…",
+       "time": "00:06",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    }
+   ]
+  },
+  {
+   "cat": "技术社区",
+   "en": "DEVELOPERS",
+   "count": 21,
+   "sources": [
+    {
+     "name": "Hacker News",
+     "count": 8,
+     "items": [
+      {
+       "title": "Block Anthropic traffic from your websites",
+       "url": "https://github.com/LEXUGE/robotic",
+       "summary": "",
+       "time": "20:37",
+       "hot": "1394 分 · 602 评论"
+      },
+      {
+       "title": "TypeScript's new Content Mapper API is a big deal",
+       "url": "https://colinhacks.com/essays/typescript-content-mappers",
+       "summary": "",
+       "time": "15:48",
+       "hot": "545 分 · 140 评论"
+      },
+      {
+       "title": "I got a live feed of everyone's Gemini chat titles",
+       "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+       "summary": "",
+       "time": "03:52",
+       "hot": "469 分 · 145 评论"
+      },
+      {
+       "title": "Show HN: A web browser for going down rabbit holes",
+       "url": "https://news.ycombinator.com/item?id=50975131",
+       "summary": "Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wond…",
+       "time": "17:50",
+       "hot": "422 分 · 190 评论"
+      },
+      {
+       "title": "Ask HN: What are your predictions for 2027?",
+       "url": "https://news.ycombinator.com/item?id=50977627",
+       "summary": "Use lists instead of long paragraphs. - One prediction per list item. Historical: 2026: https://news.ycombin…",
+       "time": "23:06",
+       "hot": "386 分 · 911 评论"
+      },
+      {
+       "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+       "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+       "summary": "https://github.com/openai/math/tree/82134501e62799757b9ca899...",
+       "time": "08:59",
+       "hot": "377 分 · 280 评论"
+      },
+      {
+       "title": "Mistral 5 Architecture Notes",
+       "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+       "summary": "",
+       "time": "22:51",
+       "hot": "349 分 · 45 评论"
+      },
+      {
+       "title": "We Still Need to Memorise",
+       "url": "https://www.dcaulfield.com/memorisation-chatgpt",
+       "summary": "",
+       "time": "08:31",
+       "hot": "309 分 · 116 评论"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "GitHub Trending",
+     "count": 8,
+     "items": [
+      {
+       "title": "google/GNM",
+       "url": "https://github.com/google/GNM",
+       "summary": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+       "time": "",
+       "hot": "Python · +1,240 stars today"
+      },
+      {
+       "title": "HiveForensics-AI/knolo-core",
+       "url": "https://github.com/HiveForensics-AI/knolo-core",
+       "summary": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiab…",
+       "time": "",
+       "hot": "JavaScript · +327 stars today"
+      },
+      {
+       "title": "Leonxlnx/cinetic",
+       "url": "https://github.com/Leonxlnx/cinetic",
+       "summary": "Cinematic launch films and motion design from code, directed by your coding agent.",
+       "time": "",
+       "hot": "TypeScript · +1,369 stars today"
+      },
+      {
+       "title": "ag-ui-protocol/ag-ui",
+       "url": "https://github.com/ag-ui-protocol/ag-ui",
+       "summary": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+       "time": "",
+       "hot": "TypeScript · +57 stars today"
+      },
+      {
+       "title": "1jehuang/jcode",
+       "url": "https://github.com/1jehuang/jcode",
+       "summary": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+       "time": "",
+       "hot": "Rust · +180 stars today"
+      },
+      {
+       "title": "antirez/ds4",
+       "url": "https://github.com/antirez/ds4",
+       "summary": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+       "time": "",
+       "hot": "C · +202 stars today"
+      },
+      {
+       "title": "sickn33/agentic-awesome-skills",
+       "url": "https://github.com/sickn33/agentic-awesome-skills",
+       "summary": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog dis…",
+       "time": "",
+       "hot": "Python · +613 stars today"
+      },
+      {
+       "title": "google-research/harness2",
+       "url": "https://github.com/google-research/harness2",
+       "summary": "",
+       "time": "",
+       "hot": "Python · +352 stars today"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "InfoQ 中文",
+     "count": 5,
+     "items": [
+      {
+       "title": "DHH 开扒微信、支付宝为什么“太糟糕”！力挺开源模型并质问Dario、Altman：你们在怕什么？",
+       "url": "https://www.infoq.cn/article/y9UlrxpOfy99F1LpENK8?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "09:49",
+       "hot": ""
+      },
+      {
+       "title": "AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界",
+       "url": "https://www.infoq.cn/article/KXiE4f3RDyxdaekZcblZ?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "15:33",
+       "hot": ""
+      },
+      {
+       "title": "Uber 通过模块化架构和隔离式集群重构广告市场",
+       "url": "https://www.infoq.cn/article/7QwoNFONhuBDGP4amrPW?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "11:00",
+       "hot": ""
+      },
+      {
+       "title": "e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤",
+       "url": "https://www.infoq.cn/article/l3IWvhwXkPbu5GHya80r?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "10:00",
+       "hot": ""
+      },
+      {
+       "title": "医疗健康与生命科学领域 Agentic AI 供应商评估的 13 项战略考量 ｜ 技术趋势",
+       "url": "https://www.infoq.cn/article/Zp9qNuFgHAv1DtmMpgqS?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "15:54",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    }
+   ]
+  },
+  {
+   "cat": "热点",
+   "en": "TRENDING",
+   "count": 8,
+   "sources": [
+    {
+     "name": "知乎热榜",
+     "count": 8,
+     "items": [
+      {
+       "title": "上海将巡游出租车和网约车纳入统一监管，并清退不合规运力，将带来哪些影响？新规能改善乘客的坐车体验吗？",
+       "url": "https://www.zhihu.com/question/2118049542813905783",
+       "summary": "最新修订的 《上海市出租汽车条例》 将正式开始施行 新条例首次提出“巡网融合” 将巡游出租车和网约车并称为“出租汽车” 放进同一套法规里统一管理 根据《条例》，上海出租车实行总量调控，巡游出租车和网约车位于…",
+       "time": "",
+       "hot": "热度 1"
+      },
+      {
+       "title": "宫百万饲主被指撒谎，曝负责抓捕的系基辅警方，该案已刑事立案，到底啥情况？在乌克兰私养白虎到底合不合法？",
+       "url": "https://www.zhihu.com/question/2117949977167259077",
+       "summary": "网友： 网友扒出宫百万被抓实际不是被动保抓走，而是警方带走，暂时安置在救助中心。宫百万居住的别野附近有居民楼甚至有学校！ 宫百万的事情反转了 很多人包括我自己在内 可能都被误导了 第一件事，这次负责抓捕的不是动保组织，是…",
+       "time": "",
+       "hot": "热度 2"
+      },
+      {
+       "title": "地方政府隐性债务于 2028 年底前清零，意味着什么？如何解读？",
+       "url": "https://www.zhihu.com/question/2118034802062521789",
+       "summary": "2026年12月20日，中央财办分管日常工作的副主任、中央农办主任韩文秀在第18届中国经济年会（2026—2027）上表示，要有序化解存量风险，有效防范增量风险，实现高质量发展和高水平安全良性互动。 据央视新闻报道，韩文…",
+       "time": "",
+       "hot": "热度 3"
+      },
+      {
+       "title": "高位截瘫 13 年消防员朱铭骏去世，年仅 34 岁，你有什么想对他说的？",
+       "url": "https://www.zhihu.com/question/2117299722855699923",
+       "summary": "这个冬天，他还是走了。12月17日，朱铭骏离世，这一年他34岁。 2021年，记者曾在山东潍坊安丘采访过他，并刊发《“嘴强王者”朱铭骏：和死神对线竞技，他已经赢了8年》。2013年，潍坊小伙朱铭骏在浙江丽水当消防员，因意…",
+       "time": "",
+       "hot": "热度 4"
+      },
+      {
+       "title": "现在怎么没有C919的消息了？",
+       "url": "https://www.zhihu.com/question/2116273621509337573",
+       "summary": "",
+       "time": "",
+       "hot": "热度 5"
+      },
+      {
+       "title": "为什么现在越来越少宣传老师这个职业是「园丁」「蜡烛」了？",
+       "url": "https://www.zhihu.com/question/2082119602633552920",
+       "summary": "",
+       "time": "",
+       "hot": "热度 6"
+      },
+      {
+       "title": "如何看待中科大本科生曾之豪举报北大数院院长刘若川？",
+       "url": "https://www.zhihu.com/question/2117389975654290768",
+       "summary": "中国科大曾之豪实名举报刘若川、董彬、袁洋滥用数学定理刘若川、董彬、袁洋滥用哥德尔不完备定理，践踏数学尊严，误导蒙骗大众",
+       "time": "",
+       "hot": "热度 7"
+      },
+      {
+       "title": "笔记本电脑价格疯涨愁死商家，商家称销量下滑四成，你也会因涨价而延迟购机吗？电脑可能最早何时迎降价？",
+       "url": "https://www.zhihu.com/question/2117887954857358672",
+       "summary": "笔记本涨价后，老电脑突然成了\"理财产品\"。12月18日，杭州。近日，笔记本电脑价格引发热议。“Y7000P这个配置现在大概12000元，最便宜的时候八九千。”百脑汇电脑经销商告诉记者，今年笔记本整体销量同比至少下滑40%…",
+       "time": "",
+       "hot": "热度 8"
+      }
+     ],
+     "error": ""
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "total": 54,
+  "sources": 8,
+  "sections": 3
+ },
+ "errors": [
+  "百度热搜: HTTP 403",
+  "微博热搜: HTTP 403",
+  "每日 60 秒: HTTP 403"
+ ]
+}
