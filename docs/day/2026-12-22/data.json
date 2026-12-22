@@ -1,0 +1,477 @@
+{
+ "date": "2026-12-22",
+ "weekday": "星期二",
+ "generated_at": "2026-12-22T11:43:51+08:00",
+ "brief": {
+  "date": "",
+  "tip": "",
+  "items": []
+ },
+ "sections": [
+  {
+   "cat": "科技资讯",
+   "en": "TECHNOLOGY",
+   "count": 25,
+   "sources": [
+    {
+     "name": "IT之家",
+     "count": 8,
+     "items": [
+      {
+       "title": "国家能源局：截至 11 月底，我国电动汽车充电基础设施（枪）总数达 2606.6 万个",
+       "url": "https://www.ithome.com/1/045/537.htm",
+       "summary": "今天（22 日）上午，国家能源局发布 2026 年 11 月全国电动汽车充电设施数据。 IT之家从国家充电设施监测服务平台数据获悉，截至 2026 年 11 月底，我国电动汽车充电基础设施（枪）总数达到 2…",
+       "time": "03:20",
+       "hot": ""
+      },
+      {
+       "title": "微软承认部分未经测试的驱动已流入你的 Win11 电脑，明年封堵认证漏洞",
+       "url": "https://www.ithome.com/1/045/536.htm",
+       "summary": "科技媒体 Windows Latest 昨日（12 月 21 日）发布博文，微软承认由于某个漏洞， 部分未通过 Windows 更新兼容性测试的驱动程序，已经流入消费者的 Windows 11 电脑，而且这…",
+       "time": "03:17",
+       "hot": ""
+      },
+      {
+       "title": "1800nits（并列）最亮 OLED 电竞显示器：华硕 ROG 预热 PG32UCDN",
+       "url": "https://www.ithome.com/1/045/535.htm",
+       "summary": "华硕 (ASUS) 玩家国度 (ROG) 官方今日稍早前再度发布 CES 2027 新品预热。 IT之家注意到，本次预热聚焦显示器新品 ROG Swift OLED PG32UCDN。该产品 （峰值） 亮度…",
+       "time": "03:16",
+       "hot": ""
+      },
+      {
+       "title": "12GB 显存 RTX 3060 显卡跑起 5520 亿参数 DeepSeek，借助 SSD 每秒生成 6 个 Token",
+       "url": "https://www.ithome.com/1/045/534.htm",
+       "summary": "据外媒 Tom's Hardware 昨日报道，开源推理引擎 Magnitude 团队用一张 12GB 显存的英伟达 GeForce RTX 3060 显卡，搭配 32GB 内存和一块 PCIe 4.0 固…",
+       "time": "03:15",
+       "hot": ""
+      },
+      {
+       "title": "澳总理阿尔巴尼斯：面对网络攻击，政府将全力确保供应链正常运转",
+       "url": "https://www.ithome.com/1/045/532.htm",
+       "summary": "当地时间 22 日，澳大利亚总理安东尼 · 阿尔巴尼斯表示，面对近期接连发生的网络攻击，政府正全力保护消费者和企业，确保圣诞节期间至新年伊始供应链正常运转。 过去两周，澳大利亚企业接连遭遇网络…",
+       "time": "03:08",
+       "hot": ""
+      },
+      {
+       "title": "绕火星飞行 25 年、拍摄超 150 万张照片，NASA 公布“火星奥德赛号”最后传回的影像",
+       "url": "https://www.ithome.com/1/045/531.htm",
+       "summary": "美国国家航空航天局（NASA）当地时间 12 月 21 日公布了“火星奥德赛号”（Mars Odyssey）轨道探测器最后传回的一批火星影像。 在长达 25 年的服役生涯中，“…",
+       "time": "03:07",
+       "hot": ""
+      },
+      {
+       "title": "曝小红书即将推出众筹功能，首期面向科技硬件、独立游戏等",
+       "url": "https://www.ithome.com/1/045/530.htm",
+       "summary": "小红书即将上线众筹功能，预计于 2027 年 1 月正式推出 。 IT之家注意到，小红书众筹官方账号“众筹薯”已上线，小红书将马上启动首期社区众筹活动“给明天提案”，面向 科技硬件、文…",
+       "time": "03:05",
+       "hot": ""
+      },
+      {
+       "title": "纽约时报：英伟达黄仁勋被迫低调，其一手扶植的“开源 AI 军团”遭遇监管逆风",
+       "url": "https://www.ithome.com/1/045/529.htm",
+       "summary": "《纽约时报》昨日（12 月 21 日）发布博文，指出英伟达在过去 1 年力挺开源模型，成为对抗 OpenAI 和 Anthropic 的重要力量， 但由于黄仁勋的婚外情风波，导致全球 AI 市场竞争格局面临…",
+       "time": "03:03",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "少数派",
+     "count": 6,
+     "items": [
+      {
+       "title": "派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等",
+       "url": "https://sspai.com/post/121210",
+       "summary": "的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一起盘算盘算，2026到底哪家盘划算？ ...",
+       "time": "08:17",
+       "hot": ""
+      },
+      {
+       "title": "派评 | 近期值得关注的 App",
+       "url": "https://sspai.com/post/121178",
+       "summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀",
+       "time": "17:29",
+       "hot": ""
+      },
+      {
+       "title": "尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家",
+       "url": "https://sspai.com/post/120733",
+       "summary": "",
+       "time": "14:57",
+       "hot": ""
+      },
+      {
+       "title": "一起盘算盘算，2026 到底哪家盘划算？",
+       "url": "https://sspai.com/post/121117",
+       "summary": "今天花出去的 1 块钱，在谁家买更实在、谁家又能玩出不同的花样？",
+       "time": "11:30",
+       "hot": ""
+      },
+      {
+       "title": "派早报：Anthropic 宣布扩大 Claude 安全限制",
+       "url": "https://sspai.com/post/121121",
+       "summary": "Anthropic 宣布扩大 Claude 安全限制 尊界制动踏板支架断裂事件通报调查结果，厂商启动召回 OpenAI 融资受阻 谷歌限制未登录用户查看前三页搜索结果 1Password 被假面试者植入恶意代码导致数据泄漏 苹果对中国大陆账…",
+       "time": "07:11",
+       "hot": ""
+      },
+      {
+       "title": "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点",
+       "url": "https://sspai.com/post/121048",
+       "summary": "过去几年，围绕鸿蒙生态的讨论，大多集中在两个问题上——有多少人在使用鸿蒙，又有多少应用完成了鸿蒙适配。放在鸿蒙独立发展之初，这两个问题几乎决定了一个新兴操作系统能否站稳脚跟。用户在意的是换一部手机之后 ...",
+       "time": "21:00",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "Solidot",
+     "count": 6,
+     "items": [
+      {
+       "title": "darktable 5.8.0 释出",
+       "url": "https://www.solidot.org/story?sid=86226",
+       "summary": "照片编辑软件 Darktable 释出了 5.8.0 版本。主要新变化包括：基于 spektrafilm 项目的新模拟胶片色调映射，模拟胶片曝光、显影、光学放大和扫描过程；HDR 自动对齐不同曝光的照片；Model Context Prot…",
+       "time": "00:27",
+       "hot": ""
+      },
+      {
+       "title": "日本智能手机竞争法生效一年之后佣金下降",
+       "url": "https://www.solidot.org/story?sid=86225",
+       "summary": "日本智能手机竞争法于 2025 年 12 月 18 日生效，至今已实施一年。日本公平贸易委员会（JFTC）公布报告称应用商店的应用内购买佣金出现了下降，但很少有用户会切换浏览器。苹果的应用内购买佣金目前为 26%，替代支付方案佣金为 21%…",
+       "time": "23:15",
+       "hot": ""
+      },
+      {
+       "title": "AI 辅助论文中的引用错误在 2026 年显著减少",
+       "url": "https://www.solidot.org/story?sid=86224",
+       "summary": "AI 辅助完成的论文手稿包含错误的引用曾引起广泛的关注，以至于预印本平台 arXiv 在 2026 年 5 月宣布了一项政策：如果因使用 AI 而导致论文引用文献不准确，作者将被禁止在该平台上发表论文一年。随着 AI 模型的进步，这个问题实…",
+       "time": "22:38",
+       "hot": ""
+      },
+      {
+       "title": "Meta 将监视 Muse 用户的会话",
+       "url": "https://www.solidot.org/story?sid=86223",
+       "summary": "Meta 宣布了名为 Interests 的功能，允许其 AI 工具 Muse 与 Meta 旗下的应用如 Instagram 和 Facebook 共享用户的兴趣，此举有助于个性化用户体验，为用户呈现更优质的内容，包括更相关的广告和购物推…",
+       "time": "22:20",
+       "hot": ""
+      },
+      {
+       "title": "为解决网络攻击风险孟加拉国众多银行暂停服务",
+       "url": "https://www.solidot.org/story?sid=86222",
+       "summary": "为解决网络攻击风险，孟加拉国银行 Sonali Bank、Agrani Bank、Rupali Bank、Bangladesh Development Bank (BDBL)、City Bank、United Commercial Bank…",
+       "time": "22:10",
+       "hot": ""
+      },
+      {
+       "title": "因假求职面试导致 Linux 开发机器遭到入侵 1Password 宣布将移除内部 Linux 设备",
+       "url": "https://www.solidot.org/story?sid=86221",
+       "summary": "密码管理器 1Password 的一名开发者遭遇了假求职面试。对方自称在为一家欧洲大型金融科技公司招聘后端工程师，这名开发者于 11 月 14 日在个人 PC 上运行了含有恶意代码的编程测试。攻击者随后利用 SSH 连接从其个人 PC 渗透…",
+       "time": "20:40",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "The Verge",
+     "count": 5,
+     "items": [
+      {
+       "title": "Nvidia scandal propels Congress to crack down on chip exports",
+       "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+       "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security sca…",
+       "time": "07:05",
+       "hot": ""
+      },
+      {
+       "title": "Congress approves warrantless surveillance — but swears change is coming",
+       "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+       "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the For…",
+       "time": "06:41",
+       "hot": ""
+      },
+      {
+       "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+       "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+       "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates…",
+       "time": "05:42",
+       "hot": ""
+      },
+      {
+       "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+       "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
+       "summary": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NAS…",
+       "time": "05:22",
+       "hot": ""
+      },
+      {
+       "title": "Anthropic debuts new models with controversial restrictions on AI research",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+       "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter…",
+       "time": "04:35",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    }
+   ]
+  },
+  {
+   "cat": "技术社区",
+   "en": "DEVELOPERS",
+   "count": 21,
+   "sources": [
+    {
+     "name": "Hacker News",
+     "count": 8,
+     "items": [
+      {
+       "title": "Opus 5.6 can't write a tokenizer",
+       "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+       "summary": "",
+       "time": "07:34",
+       "hot": "1084 分 · 335 评论"
+      },
+      {
+       "title": "Opus 5.6 and Sonnet 5.6",
+       "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+       "summary": "System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb...",
+       "time": "03:36",
+       "hot": "1041 分 · 1198 评论"
+      },
+      {
+       "title": "Pi Roam",
+       "url": "https://pi.dev/roam",
+       "summary": "",
+       "time": "01:05",
+       "hot": "733 分 · 211 评论"
+      },
+      {
+       "title": "Don't cancel your subscriptions, open-source your traces",
+       "url": "https://www.jonat.li/writing/share-your-traces",
+       "summary": "",
+       "time": "04:45",
+       "hot": "731 分 · 153 评论"
+      },
+      {
+       "title": "OpenAI Voyager",
+       "url": "https://openai.com/index/voyager/",
+       "summary": "",
+       "time": "21:58",
+       "hot": "566 分 · 400 评论"
+      },
+      {
+       "title": "Upload your agent logs to accelerate open-source LLM research",
+       "url": "https://commontraces.org/",
+       "summary": "",
+       "time": "03:52",
+       "hot": "517 分 · 67 评论"
+      },
+      {
+       "title": "Google Antigravity on Android and iOS",
+       "url": "https://antigravity.google/blog/antigravity-mobile/",
+       "summary": "",
+       "time": "01:48",
+       "hot": "399 分 · 142 评论"
+      },
+      {
+       "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+       "url": "https://openai.com/index/gpt-ada-physics/",
+       "summary": "Related: https://www.math.columbia.edu/~woit/wordpress/?p=16057",
+       "time": "21:56",
+       "hot": "343 分 · 163 评论"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "GitHub Trending",
+     "count": 8,
+     "items": [
+      {
+       "title": "sickn33/agentic-awesome-skills",
+       "url": "https://github.com/sickn33/agentic-awesome-skills",
+       "summary": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog dis…",
+       "time": "",
+       "hot": "Python · +753 stars today"
+      },
+      {
+       "title": "Leonxlnx/cinetic",
+       "url": "https://github.com/Leonxlnx/cinetic",
+       "summary": "Cinematic launch films and motion design from code, directed by your coding agent.",
+       "time": "",
+       "hot": "TypeScript · +1,926 stars today"
+      },
+      {
+       "title": "google/GNM",
+       "url": "https://github.com/google/GNM",
+       "summary": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+       "time": "",
+       "hot": "Python · +1,839 stars today"
+      },
+      {
+       "title": "openhackai/OpenHack",
+       "url": "https://github.com/openhackai/OpenHack",
+       "summary": "The #1 Open Source Pentest Harness",
+       "time": "",
+       "hot": "TypeScript · +1,134 stars today"
+      },
+      {
+       "title": "debpalash/VoiceStudio",
+       "url": "https://github.com/debpalash/VoiceStudio",
+       "summary": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbin…",
+       "time": "",
+       "hot": "Python · +1,640 stars today"
+      },
+      {
+       "title": "fastrepl/anarlog",
+       "url": "https://github.com/fastrepl/anarlog",
+       "summary": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alte…",
+       "time": "",
+       "hot": "Rust · +793 stars today"
+      },
+      {
+       "title": "HKUDS/Vibe-Trading",
+       "url": "https://github.com/HKUDS/Vibe-Trading",
+       "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
+       "time": "",
+       "hot": "Python · +311 stars today"
+      },
+      {
+       "title": "NVIDIA/garak",
+       "url": "https://github.com/NVIDIA/garak",
+       "summary": "the LLM vulnerability scanner",
+       "time": "",
+       "hot": "Python · +678 stars today"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "InfoQ 中文",
+     "count": 5,
+     "items": [
+      {
+       "title": "Anthropic 敦促开发者从智能体治理框架中移除过时的结构",
+       "url": "https://www.infoq.cn/article/7KuQjT5O5XjlqWUC0cK8?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "11:00",
+       "hot": ""
+      },
+      {
+       "title": "被大模型折腾了一年，Linux“二号人物”坦言：Al 翻出几十年的旧账，接下来18个月会很难熬",
+       "url": "https://www.infoq.cn/article/Gc4ii4vamJ46Wq0ozmhI?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "10:02",
+       "hot": ""
+      },
+      {
+       "title": "LinkedIn 在 50 万台裸金属服务器上运行自托管 Kubernetes",
+       "url": "https://www.infoq.cn/article/H21wO3GraCPdQU783uOc?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "10:00",
+       "hot": ""
+      },
+      {
+       "title": "Snowflake 实时分析架构解析：数据摄取、流式转换与高并发查询 ｜ 技术趋势",
+       "url": "https://www.infoq.cn/article/4Toyc7gcjI58igsbJ2j9?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "10:00",
+       "hot": ""
+      },
+      {
+       "title": "Anthropic，吃完了开源的饭，开始掀桌子",
+       "url": "https://www.infoq.cn/article/b7GIPYQW8Sf9I3szHBhA?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "07:00",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    }
+   ]
+  },
+  {
+   "cat": "热点",
+   "en": "TRENDING",
+   "count": 8,
+   "sources": [
+    {
+     "name": "知乎热榜",
+     "count": 8,
+     "items": [
+      {
+       "title": "日本东京房价大崩盘，中心二手房挂牌价创21年最大跌幅，为何出现如此明显的降温？这轮房价调整会持续多久？",
+       "url": "https://www.zhihu.com/question/2118409794600166242",
+       "summary": "中新经纬消息，据彭博社21日报道，在日本东京核心区域，公寓卖家正以创纪录的幅度下调挂牌价，降幅超过雷曼兄弟危机时期，显示出楼市压力正在不断加大。 据房地产研究机构东京Kantei数据，11月东京中心六区(千代田区、中央区…",
+       "time": "",
+       "hot": "热度 1"
+      },
+      {
+       "title": "如何看待广东女孩黄嫒嫒上岸五线城市黑龙江鹤岗气象台工作？",
+       "url": "https://www.zhihu.com/question/2118478785238648681",
+       "summary": "黄嫒嫒出生于1998年，老家在揭阳普宁。她毕业于广东海洋大学应用气象学专业，2022年通过事业单位招考，来到鹤岗市气象台，成为一名气象预报员，至今已在这座北疆小城工作了四年。 谈起当初为什么选择鹤岗，她的回答简单而实在。…",
+       "time": "",
+       "hot": "热度 2"
+      },
+      {
+       "title": "民航局建议「非必要不携带充电宝乘机」，2025 年买的 3C 充电宝，2027 年还能带上飞机吗？",
+       "url": "https://www.zhihu.com/question/2117199971841733485",
+       "summary": "为避免风险，民航局建议非必要不携带充电宝乘飞机。12月16日，民航局就拟出台的乘机充电宝新规，在民航局主管的行业报《中国民航报》上作出回应。 12月11日，民航局发布征求意见稿拟进一步收紧对充电宝的要求。按照该意见稿，已…",
+       "time": "",
+       "hot": "热度 3"
+      },
+      {
+       "title": "邓炫疯疯、吴半饱等多位百万粉丝级吃播遭禁言，账号内吃播内容已清空，美食内容的流量逻辑要变了吗？",
+       "url": "https://www.zhihu.com/question/2118310835131111358",
+       "summary": "记者注意到在社交平台，多位百万级粉丝的吃播网红，账号突遭禁言，账号内的吃播相关短视频也已被清空。 据不完全统计，被禁言的账号包括吴半饱（808万粉丝）、猪猪七分饱（827万粉丝）、鲨鲨又馋了（305万粉丝）…",
+       "time": "",
+       "hot": "热度 4"
+      },
+      {
+       "title": "为什么今天仍有很多人认为Win11很垃圾？",
+       "url": "https://www.zhihu.com/question/2097118376837620745",
+       "summary": "很多人还觉得Win11不如Win10，或者动辄用“印度程序员”批评Win11。除了UI不统一这种问题，现在的Win11究竟还有哪些硬核问题？",
+       "time": "",
+       "hot": "热度 5"
+      },
+      {
+       "title": "媒体谈发朋友圈幸福者退让，称「幸福何须退让，攀比心才该退场」，反映了怎样的心态？你发圈前会反复掂量吗？",
+       "url": "https://www.zhihu.com/question/2118030984511873884",
+       "summary": "发个朋友圈，还要反复掂量？ 近日，“发朋友圈还要‘幸福者退让’”成为网络热门话题。不少年轻人吐槽，如今朋友圈只敢晒“二级快乐”：吃顿火锅，爬一趟山，拍张照片随手就发了；可面对升职、获奖、升学等喜事，反倒要掂量再三，反复删…",
+       "time": "",
+       "hot": "热度 6"
+      },
+      {
+       "title": "河南一女童误饮饮料瓶装工业液体身亡，厂家先告知是硫酸后改口是稀释氢氟酸延误救治，各方责任该如何认定？",
+       "url": "https://www.zhihu.com/question/2118448410164516079",
+       "summary": "一名6岁女童误饮轿车后备箱饮料瓶内的液体后肚子疼，先后被送往两家医院抢救。女童父亲酒先生称，该液体是合作厂家赠送、装在饮料瓶中的“硫酸”，医院据此处置但发现临床表现与硫酸不符，约两小时后厂家改口称液体是稀释…",
+       "time": "",
+       "hot": "热度 7"
+      },
+      {
+       "title": "今年打羽毛球的人是不是大幅下降了？热度过去了吗？",
+       "url": "https://www.zhihu.com/question/2108852384927586188",
+       "summary": "现在去球馆不像去年那样火爆了，羽毛球热度是过了吗？",
+       "time": "",
+       "hot": "热度 8"
+      }
+     ],
+     "error": ""
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "total": 54,
+  "sources": 8,
+  "sections": 3
+ },
+ "errors": [
+  "百度热搜: HTTP 403",
+  "微博热搜: HTTP 403",
+  "每日 60 秒: HTTP 403"
+ ]
+}
