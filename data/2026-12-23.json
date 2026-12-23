@@ -1,0 +1,477 @@
+{
+ "date": "2026-12-23",
+ "weekday": "星期三",
+ "generated_at": "2026-12-23T11:11:01+08:00",
+ "brief": {
+  "date": "",
+  "tip": "",
+  "items": []
+ },
+ "sections": [
+  {
+   "cat": "科技资讯",
+   "en": "TECHNOLOGY",
+   "count": 25,
+   "sources": [
+    {
+     "name": "IT之家",
+     "count": 8,
+     "items": [
+      {
+       "title": "佰维预告其首款 AI SSD M350A：以固态硬盘助力更大模型本地运行",
+       "url": "https://www.ithome.com/1/046/088.htm",
+       "summary": "佰维 (Biwin) 本月 17 日发布 CES 2027 参展预告，宣布将在本次消费电子展上带来 其首款 AI SSD 产品 M350A 。 这一固态硬盘“ 旨在帮助用户在本地 PC 上运行更大型的 AI…",
+       "time": "02:42",
+       "hot": ""
+      },
+      {
+       "title": "微博 CEO 公开吐槽：Claude 这家公司真是太坏了",
+       "url": "https://www.ithome.com/1/046/087.htm",
+       "summary": "新浪微博 CEO 王高飞（@来去之间）昨日（12 月 22 日）发布微博， 公开吐槽 Claude 背后公司 Anthropic“太坏了”，并质疑其针对中文输入进行“降智”处理。 IT之家附上微博内容如下：…",
+       "time": "02:39",
+       "hot": ""
+      },
+      {
+       "title": "我国最长海底公路隧道：青岛胶州湾第二海底隧道服务隧道顺利贯通",
+       "url": "https://www.ithome.com/1/046/085.htm",
+       "summary": "我国最长海底公路隧道 —— 山东青岛胶州湾第二海底隧道服务隧道今天（23 日）完成最后一段爆破任务，实现贯通，为主线隧道全面贯通奠定基础。 青岛胶州湾第二海底隧道是世界上建设规模最大、长度最…",
+       "time": "02:33",
+       "hot": ""
+      },
+      {
+       "title": "微软 XBOX 大规模宕机超 6 小时，玩家连《GTA 6》单人游戏都玩不了",
+       "url": "https://www.ithome.com/1/046/084.htm",
+       "summary": "微软旗下 XBOX 网络服务当地时间周二出现大规模故障，导致大量玩家无法登录账户，就连《GTA 6》等热门游戏的单人模式也受到影响。 IT之家注意到，XBOX 最早于美东时间 12 月 22 日凌晨 5 时…",
+       "time": "02:30",
+       "hot": ""
+      },
+      {
+       "title": "三星 Galaxy 手机测试新 AI 技能：读懂聊天记录，自动完成订餐厅全流程",
+       "url": "https://www.ithome.com/1/046/083.htm",
+       "summary": "科技媒体 SamMobile 昨日（12 月 22 日）发布博文，通过挖掘 One UI 9.5 Beta 测试版，发现三星酝酿升级 Galaxy AI 技能，强化主动协助体验， 有望从“给出下一步建议”升…",
+       "time": "02:28",
+       "hot": ""
+      },
+      {
+       "title": "涉嫌存在 AI 作弊，美国一数学竞赛宣布重赛",
+       "url": "https://www.ithome.com/1/046/082.htm",
+       "summary": "美国教育界近日出现多例借助人工智能在竞赛和考试中作弊的案例。据美国方面 22 日消息， 美国一项著名的高中生数学竞赛因选手涉嫌存在作弊行为而被迫宣布重赛 。 在麻省理工举行的女子数学奖竞…",
+       "time": "02:26",
+       "hot": ""
+      },
+      {
+       "title": "AOC AGP257FK6 显示器正式上线：24.5\" FHD 620Hz，防眩抗反防指纹",
+       "url": "https://www.ithome.com/1/046/081.htm",
+       "summary": "AOC 本月 21 日正式上线了爱攻 AGON 迅猛龙 AGP257FK6 显示器。这一型号此前已被用于 2026CFS 世界总决赛等电竞赛事之中。 AGP257FK6 基于 24.5\" 的 Fast IP…",
+       "time": "02:21",
+       "hot": ""
+      },
+      {
+       "title": "B站 2026 年度弹幕公布：懂你意思",
+       "url": "https://www.ithome.com/1/046/080.htm",
+       "summary": "哔哩哔哩弹幕网（B站）今日公布了 2026 年度弹幕 —— 懂你意思 。 自 2017 年起，我们每年都会在年底发布当年最具代表性的年度弹幕。今年为什么是它？请看视频 ↓ 看完记得回来跟我回复“懂你意思”，…",
+       "time": "02:20",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "少数派",
+     "count": 6,
+     "items": [
+      {
+       "title": "派早报：《塞尔达传说》真人电影预告公布等",
+       "url": "https://sspai.com/post/121293",
+       "summary": "小米发布 REDMI Note 18 系列，华硕 ROG 发布 CES 2027 OLED 显示器等。",
+       "time": "08:18",
+       "hot": ""
+      },
+      {
+       "title": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
+       "url": "https://sspai.com/post/121233",
+       "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...",
+       "time": "17:03",
+       "hot": ""
+      },
+      {
+       "title": "App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔",
+       "url": "https://sspai.com/post/120416",
+       "summary": "在这个遍地大模型、追求大结果的大时代，我希望用小小的方式建造一座小小的巴别塔。",
+       "time": "14:31",
+       "hot": ""
+      },
+      {
+       "title": "回顾 2026 这一年，我的远程工作、开源与商业化",
+       "url": "https://sspai.com/post/121051",
+       "summary": "我时常在想，AI 时代，到底是人决定了上限，还是 AI 决定了上限？",
+       "time": "11:04",
+       "hot": ""
+      },
+      {
+       "title": "派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等",
+       "url": "https://sspai.com/post/121210",
+       "summary": "的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一起盘算盘算，2026到底哪家盘划算？ ...",
+       "time": "08:17",
+       "hot": ""
+      },
+      {
+       "title": "派评 | 近期值得关注的 App",
+       "url": "https://sspai.com/post/121178",
+       "summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀",
+       "time": "17:29",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "Solidot",
+     "count": 6,
+     "items": [
+      {
+       "title": "化学家将空气中的二氧化碳转变为可回收塑料",
+       "url": "https://www.solidot.org/story?sid=86234",
+       "summary": "塑料的制造和废弃处理都会向大气排放二氧化碳。日本化学家 Shohei Inoue 早在 1972 年就提出一种逆向流程：将二氧化碳作为原材料制造塑料。他当时成功将二氧化碳与其它分子结合合成出聚碳酸酯。然而半个多世纪后二氧化碳在塑料生产中的应…",
+       "time": "00:47",
+       "hot": ""
+      },
+      {
+       "title": "研究人员开发出最节能的大模型",
+       "url": "https://www.solidot.org/story?sid=86233",
+       "summary": "加州圣克鲁兹的研究人员开发出一种号称最节能的大模型，摒弃了计算成本极高的矩阵乘法，运行在英特尔的新神经形态芯片之上。该大模型每秒生成 100 个 token 仅需 2.5 瓦。传统​语言模型利用矩阵乘法处理信息，这一过程非常耗能。一个拥有…",
+       "time": "00:26",
+       "hot": ""
+      },
+      {
+       "title": "ShinyHunters 成员被控雇凶杀人",
+       "url": "https://www.solidot.org/story?sid=86232",
+       "summary": "数据盗窃和勒索组织 ShinyHunters 的一名成员/头目在荷兰被控雇凶杀人。荷兰于 2026 年 9 月中旬逮捕了 24 岁的 Pepijn van der Stap，他涉嫌策划 ShinyHunters 的勒索活动，以及雇凶谋杀该组…",
+       "time": "18:26",
+       "hot": ""
+      },
+      {
+       "title": "EFF 发布浏览器扩展从搜索结果里过滤 AI 生成内容",
+       "url": "https://www.solidot.org/story?sid=86231",
+       "summary": "EFF 发布了一个浏览器扩展 Just the Links，顾名思义，即让搜索结果只展示网站链接，自动过滤 AI 摘要和回答等 AI 生成内容。它无法过滤掉 AI 生成的网页内容，但确保用户获得的是网站链接，而不是被动接受 AI 生成的信息…",
+       "time": "17:30",
+       "hot": ""
+      },
+      {
+       "title": "Meta 被控上传了 82 TiB 安娜的档案盗版书库",
+       "url": "https://www.solidot.org/story?sid=86230",
+       "summary": "根据图书作者和出版商递交的最新法庭文件, Meta 通过 BitTorrent 协议从影子图书馆安娜的档案（Anna's Archive）下载了 333 TiB 的盗版电子书，通过做种上传了 82 TiB 的数据。原告称，这是美国历史上已知…",
+       "time": "15:47",
+       "hot": ""
+      },
+      {
+       "title": "Anthropic 对模型的安全限制引发广泛争议",
+       "url": "https://www.solidot.org/story?sid=86229",
+       "summary": "Anthropic 发布了新模型 Claude 5.6 Sonnet 和 Opus，一同更新还包括它的新安全限制。除了新模型，旧模型也应用了更严格的安全护栏。用户通过社交媒体报告他们在使用过程中频繁被 Claude 以安全理由拒绝回应。An…",
+       "time": "14:40",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "The Verge",
+     "count": 5,
+     "items": [
+      {
+       "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+       "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Re…",
+       "time": "07:28",
+       "hot": ""
+      },
+      {
+       "title": "Mathematicians challenge OpenAI to show its receipts",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+       "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant…",
+       "time": "03:54",
+       "hot": ""
+      },
+      {
+       "title": "Xbox service is ‘back to normal’ after this morning’s outage",
+       "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+       "summary": "Xbox Live experienced a \"major\" outage that left players unable to sign into their accounts and play games. The issue wa…",
+       "time": "03:33",
+       "hot": ""
+      },
+      {
+       "title": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
+       "url": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
+       "summary": "Like clockwork, Steam’s annual Winter Sale has returned. The ongoing promotion — which kicked off last week and runs thr…",
+       "time": "01:49",
+       "hot": ""
+      },
+      {
+       "title": "Amazon is now knocking more than 80 percent off select streaming services",
+       "url": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
+       "summary": "Whether you’re in the mood for a cheesy Christmas movie marathon or need to keep the kids entertained over winter break,…",
+       "time": "22:53",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    }
+   ]
+  },
+  {
+   "cat": "技术社区",
+   "en": "DEVELOPERS",
+   "count": 21,
+   "sources": [
+    {
+     "name": "Hacker News",
+     "count": 8,
+     "items": [
+      {
+       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+       "url": "https://mistral.ai/news/mistral-discovery/",
+       "summary": "",
+       "time": "23:58",
+       "hot": "1334 分 · 268 评论"
+      },
+      {
+       "title": "Starship Caught",
+       "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+       "summary": "https://www.bbc.com/news/live/c6y9948vyq7xt https://www.cnn.com/2026/12/21/science/live-news/spacex-star... St…",
+       "time": "03:46",
+       "hot": "1105 分 · 595 评论"
+      },
+      {
+       "title": "Linux on Apple Silicon M1-M6",
+       "url": "https://aurorasilicon.org/",
+       "summary": "https://aurorasilicon.org/blog/aurora-beta/",
+       "time": "21:38",
+       "hot": "771 分 · 645 评论"
+      },
+      {
+       "title": "Tell HN: Upvote interesting stories on /newest",
+       "url": "https://news.ycombinator.com/item?id=51008888",
+       "summary": "Friendly reminder: You can influence what appears on the HN frontpage. Use the \"upvote\" triangle button next t…",
+       "time": "00:16",
+       "hot": "543 分 · 62 评论"
+      },
+      {
+       "title": "Endometriosis: A cancer-like phenomenon",
+       "url": "https://www.intechopen.com/chapters/1241764",
+       "summary": "",
+       "time": "22:08",
+       "hot": "504 分 · 167 评论"
+      },
+      {
+       "title": "Bosch launches official heat pump APIs for local and remote access",
+       "url": "https://developer.bosch-homecomfortgroup.com/",
+       "summary": "",
+       "time": "19:36",
+       "hot": "476 分 · 248 评论"
+      },
+      {
+       "title": "OpenRouter Introduces \"Verified ZDR\"",
+       "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+       "summary": "",
+       "time": "04:33",
+       "hot": "367 分 · 166 评论"
+      },
+      {
+       "title": "The Blood programming language",
+       "url": "https://github.com/anomalyco/blood",
+       "summary": "",
+       "time": "04:37",
+       "hot": "355 分 · 180 评论"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "GitHub Trending",
+     "count": 8,
+     "items": [
+      {
+       "title": "NVIDIA/NOCA",
+       "url": "https://github.com/NVIDIA/NOCA",
+       "summary": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows o…",
+       "time": "",
+       "hot": "Python · +2,518 stars today"
+      },
+      {
+       "title": "google/GNM",
+       "url": "https://github.com/google/GNM",
+       "summary": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+       "time": "",
+       "hot": "Python · +2,312 stars today"
+      },
+      {
+       "title": "deepseek-ai/3FS",
+       "url": "https://github.com/deepseek-ai/3FS",
+       "summary": "A high-performance distributed file system designed to address the challenges of AI training and inference wor…",
+       "time": "",
+       "hot": "C++ · +568 stars today"
+      },
+      {
+       "title": "kalil0321/reverse-api-engineer",
+       "url": "https://github.com/kalil0321/reverse-api-engineer",
+       "summary": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+       "time": "",
+       "hot": "Python · +324 stars today"
+      },
+      {
+       "title": "google/skills",
+       "url": "https://github.com/google/skills",
+       "summary": "Agent Skills for Google products and technologies",
+       "time": "",
+       "hot": "Python · +117 stars today"
+      },
+      {
+       "title": "sickn33/agentic-awesome-skills",
+       "url": "https://github.com/sickn33/agentic-awesome-skills",
+       "summary": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog dis…",
+       "time": "",
+       "hot": "Python · +828 stars today"
+      },
+      {
+       "title": "HKUDS/Vibe-Trading",
+       "url": "https://github.com/HKUDS/Vibe-Trading",
+       "summary": "\"Vibe-Trading: Your Personal Trading Agent\"",
+       "time": "",
+       "hot": "Python · +838 stars today"
+      },
+      {
+       "title": "NVIDIA/garak",
+       "url": "https://github.com/NVIDIA/garak",
+       "summary": "the LLM vulnerability scanner",
+       "time": "",
+       "hot": "Python · +1,025 stars today"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "InfoQ 中文",
+     "count": 5,
+     "items": [
+      {
+       "title": "Uber 如何验证智能体技能能否提升效果",
+       "url": "https://www.infoq.cn/article/iJjwo0ADasjXiAthrzyi?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "11:00",
+       "hot": ""
+      },
+      {
+       "title": ".NET 11 ASP.NET Core：支持联合类型、默认采用 OpenAPI 3.2、Blazor AI 组件",
+       "url": "https://www.infoq.cn/article/4zV0UPDTLEG5P1g5dyuQ?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "10:00",
+       "hot": ""
+      },
+      {
+       "title": "当代码和执行不再昂贵，软件工程需要怎样的新范式？",
+       "url": "https://www.infoq.cn/article/xmu6R3jiRhVuE8bb2wtB?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "18:41",
+       "hot": ""
+      },
+      {
+       "title": "模型之上：拆解视频 AI 落地的三重技术跃迁",
+       "url": "https://www.infoq.cn/article/BtywOD9AiASSEMoV0E4g?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "18:11",
+       "hot": ""
+      },
+      {
+       "title": "Opus 5.6 性能跑赢一切，但开发者等来了更多限制：还继续DeClaude吗？",
+       "url": "https://www.infoq.cn/article/v697jzVFC2VAusJpOJRf?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "17:08",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    }
+   ]
+  },
+  {
+   "cat": "热点",
+   "en": "TRENDING",
+   "count": 8,
+   "sources": [
+    {
+     "name": "知乎热榜",
+     "count": 8,
+     "items": [
+      {
+       "title": "为什么中国人能占据着世界最好的一块土地？",
+       "url": "https://www.zhihu.com/question/623567368",
+       "summary": "我说的最好不是出于对自己天然的情感，而是真的是最好——经纬度相当漂亮，纬度上同纬度上，从古到今全是世界强国，也就是说这个纬度是产生强国的纬度，地球最好的纬度；经度处于亚洲主大陆面朝太平洋，最大陆地与最开阔的海洋，彰显着王…",
+       "time": "",
+       "hot": "热度 1"
+      },
+      {
+       "title": "如何看待人大高瓴「AI 天才」董冠t(卡比)多篇论文涉嫌造假？",
+       "url": "https://www.zhihu.com/question/2118432967085265126",
+       "summary": "曾获腾讯青云奖学金，蚂蚁奖学金，博士生国自然，在各大公司实习，博士没毕业引用3w+的中国人民大学天才少年 D某，近日被eth lab扒出iclr2027论文结果是随机数生成。进一步网友们又倒查他的往年论文，发现更多论文都…",
+       "time": "",
+       "hot": "热度 2"
+      },
+      {
+       "title": "宫百万主人否认「畏罪潜逃」，称「回来只是为了更好的应诉，回国期间所有动物均有人照顾」，这说法可信吗？",
+       "url": "https://www.zhihu.com/question/2118746932877252450",
+       "summary": "近日，“宫百万主人被曝放弃认领连夜回国”登上热搜引发关注，不少网友质疑其连夜回国、丢下小动物独自逃离。 12月22日，宫百万主人发视频否认网传“连夜畏罪潜逃，弃虎保帅”的说法。他表示，回来只是为了更好的应诉，以及找场地对…",
+       "time": "",
+       "hot": "热度 3"
+      },
+      {
+       "title": "京东集团宣布向追觅科技注资，双方能从这笔交易中得到什么？",
+       "url": "https://www.zhihu.com/question/2118758650030453546",
+       "summary": "凤凰网财经获悉，京东集团决定向追觅科技注资，帮助这家企业尽可能走出眼下的困境，恢复经营的连续性。 以下为原文： 京东集团关于助力追觅科技纾困发展的声明 京东集团决定向追觅科技注资，帮助这家企业尽可能走出眼下…",
+       "time": "",
+       "hot": "热度 4"
+      },
+      {
+       "title": "如何评价莫言将其作品《檀香刑》更名为《甲乙丙丁》？",
+       "url": "https://www.zhihu.com/question/2116654968073613612",
+       "summary": "近日，莫言通过个人社交账号宣布，其小说《檀香刑》正式改名为《甲乙丙丁》。 今年正值作品出版25周年。莫言解释，“檀香刑”容易让读者先入为主，将小说理解为一部书写残酷刑罚的作品，从而产生距离感。 他表示，《甲乙丙丁》指向的…",
+       "time": "",
+       "hot": "热度 5"
+      },
+      {
+       "title": "美国国会通过《2026 年出口管制现代化法案》，意味着什么？",
+       "url": "https://www.zhihu.com/question/2118996238175691929",
+       "summary": "新华社北京12月22日电 针对近日美国国会审议通过《2026年出口管制现代化法案》，商务部新闻发言人22日表示，美此举泛化“国家安全”，严重破坏国际经贸秩序。美法案将商业芯片、通用算力、人工智能正常研发等随意贴上“国家安…",
+       "time": "",
+       "hot": "热度 6"
+      },
+      {
+       "title": "为啥小孩会被叫做\"吞金巨兽\"，\"行走的碎钞机\"?",
+       "url": "https://www.zhihu.com/question/495647821",
+       "summary": "",
+       "time": "",
+       "hot": "热度 7"
+      },
+      {
+       "title": "一乘客乘坐绿皮火车时，发现车厢连接处有人吸烟，上前劝阻被列车长驳回「连接处允许吸烟」，大家有什么看法？",
+       "url": "https://www.zhihu.com/question/2118015290172891290",
+       "summary": "一列绿皮火车上，两名男子在车厢连接处吸烟，一名女子称有禁烟标志，要求男子将烟灭掉。男子称车厢连接处可以吸烟，拒绝灭掉烟。女子劝阻无果后找到列车长反映情况，要求出面制止。列车长告诉女子，禁烟标识是代表车厢内不…",
+       "time": "",
+       "hot": "热度 8"
+      }
+     ],
+     "error": ""
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "total": 54,
+  "sources": 8,
+  "sections": 3
+ },
+ "errors": [
+  "百度热搜: HTTP 403",
+  "微博热搜: HTTP 403",
+  "每日 60 秒: HTTP 403"
+ ]
+}
