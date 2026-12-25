@@ -1,0 +1,477 @@
+{
+ "date": "2026-12-25",
+ "weekday": "星期五",
+ "generated_at": "2026-12-25T10:55:55+08:00",
+ "brief": {
+  "date": "",
+  "tip": "",
+  "items": []
+ },
+ "sections": [
+  {
+   "cat": "科技资讯",
+   "en": "TECHNOLOGY",
+   "count": 25,
+   "sources": [
+    {
+     "name": "IT之家",
+     "count": 8,
+     "items": [
+      {
+       "title": "曹操出行取得天津市立法后首张智能网联汽车道路测试牌照，L4 级 Robotaxi 将在滨海新区开测",
+       "url": "https://www.ithome.com/1/047/326.htm",
+       "summary": "曹操出行今天（25 日）上午宣布，曹操出行率先取得天津市智能网联汽车道路测试牌照，成为《天津市促进智能网联汽车发展条例》发布后的首个获批企业，计划在天津滨海新区启动 L4 级 Robotaxi 道路测试。…",
+       "time": "02:53",
+       "hot": ""
+      },
+      {
+       "title": "消息称 Nothing Phone (4c) 手机为 TCL 60R 5G“换壳”：仅充电功率有所区别、摄像头排布方案大致相同",
+       "url": "https://www.ithome.com/1/047/325.htm",
+       "summary": "Nothing 昨晚官宣了 Nothing Phone (4c) 手机，该机将于 12 月 28 日在印度发布， 定位入门市场 。 对此，外媒 Teknovist 指出该机实为 TCL 60R 5G 手机“…",
+       "time": "02:45",
+       "hot": ""
+      },
+      {
+       "title": "绿联推出 2026 充电宝以旧换新活动：品牌老用户至高可获 50% 优惠补贴",
+       "url": "https://www.ithome.com/1/047/324.htm",
+       "summary": "绿联宣布启动“2026 绿联充电宝以旧换新”活动，本次活动自即日起持续至 2027 年 1 月 24 日结束，凡持有线上购买的非 2026 新国标（执行标准：GB 47372-2026）绿联充电宝用户，凭有…",
+       "time": "02:34",
+       "hot": ""
+      },
+      {
+       "title": "广汽埃安 N60 新增车型 510 Pro 上市，限时焕新价 9.98 万元",
+       "url": "https://www.ithome.com/1/047/323.htm",
+       "summary": "今天（25 日）上午，广汽埃安 AION N60 的新增车型 510 Pro 正式上市，官方指导价 10.98 万元，焕新价 9.98 万元。 埃安 N60 510 Pro 采用最新设计语言，车身前后均采用…",
+       "time": "02:33",
+       "hot": ""
+      },
+      {
+       "title": "苹果 iPhone 20 Pro 四曲面盖板曝光，保留灵动岛开孔",
+       "url": "https://www.ithome.com/1/047/322.htm",
+       "summary": "数码博主 @i冰宇宙 今天（12 月 25 日）发布微博，分享了一组图片，展示了苹果 iPhone 20 Pro 盖板，并以此制作了真机效果图。 IT之家附上相关截图如下： 从图片来看，该盖板玻璃四边均带有…",
+       "time": "02:31",
+       "hot": ""
+      },
+      {
+       "title": "长电科技通告：江阴厂区火情已被及时扑灭，未造成人员伤亡",
+       "url": "https://www.ithome.com/1/047/319.htm",
+       "summary": "半导体封装测试企业长电科技 (JCET) 昨晚发布情况说明，报告其江阴厂区一厂房在例行停电检修及施工中屋顶发生火情。 该火情已被及时扑灭 ， 未造成人员伤亡 。 经初步排查，过火范围主要位于厂房屋顶， 未直…",
+       "time": "02:29",
+       "hot": ""
+      },
+      {
+       "title": "荣耀 X10 Note“阔直板”手机预售：9000mAh 大电池 + 骁龙 4 Gen 4，1899 元起（国补后 1614.15 元起）",
+       "url": "https://www.ithome.com/1/047/310.htm",
+       "summary": "荣耀 X10 Note“阔直板”手机现已在京东开启预售，12 月 30 日首销，定价 1899 元起，部分地区国补后低至 1614.15 元起，IT之家整理价格如下： 6GB RAM + 128GB 存储空…",
+       "time": "02:26",
+       "hot": ""
+      },
+      {
+       "title": "狼蛛 F75V2 三模机械键盘预售：屏显 + 旋钮，到手价 299 元起",
+       "url": "https://www.ithome.com/1/047/308.htm",
+       "summary": "狼蛛 (AULA) 近日启动了三模机械键盘新品 F75V2 的预售。其采用 75% (80) 配列， 集成多功能金属旋钮 、 小 TFT 显示屏 ，到手价为 299 / 319 / 359 元。 F75V2…",
+       "time": "02:23",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "少数派",
+     "count": 6,
+     "items": [
+      {
+       "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
+       "url": "https://sspai.com/post/121513",
+       "summary": "智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等",
+       "time": "08:49",
+       "hot": ""
+      },
+      {
+       "title": "30 岁开始的养老计划，为了 80 岁还能独立拉屎",
+       "url": "https://sspai.com/post/121231",
+       "summary": "我想了半天，觉得无论如何，得能自己上厕所。",
+       "time": "17:30",
+       "hot": ""
+      },
+      {
+       "title": "给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？",
+       "url": "https://sspai.com/post/121329",
+       "summary": "如果你想收藏一部电影的蓝光碟，却纠结于买哪一个版本，这篇文章将带你了解不同厂牌的蓝光碟。",
+       "time": "15:00",
+       "hot": ""
+      },
+      {
+       "title": "震惊瘫坐之余，我们如何思考 AI「神迹」",
+       "url": "https://sspai.com/post/121024",
+       "summary": "祝你能找到内心当中的平和与安宁。",
+       "time": "11:08",
+       "hot": ""
+      },
+      {
+       "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等",
+       "url": "https://sspai.com/post/121384",
+       "summary": "AV2 首个开源编码器发布、Proton Translate 翻译服务上线等。",
+       "time": "08:33",
+       "hot": ""
+      },
+      {
+       "title": "从习惯养成的视角，重新设计 2027 年的「年度计划」",
+       "url": "https://sspai.com/post/120381",
+       "summary": "目标就是用来实现的。计划就是用来完成的。",
+       "time": "17:31",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "Solidot",
+     "count": 6,
+     "items": [
+      {
+       "title": "Anthropic 新模型拒绝回答数学问题",
+       "url": "https://www.solidot.org/story?sid=86251",
+       "summary": "Anthropic 本周一发布了最新模型 Claude Opus 5.6 和 Sonnet 5.6，使用者立即注意到 Anthropic 设定了极为严格的安全护栏，Claude 拒绝回答大量生物学和数学方面的问题。数学家表示，采取安全措施是…",
+       "time": "00:22",
+       "hot": ""
+      },
+      {
+       "title": "荷兰禁售 Meta 智能眼镜",
+       "url": "https://www.solidot.org/story?sid=86250",
+       "summary": "荷兰阿姆斯特丹法院周四下令禁售 Meta 智能眼镜。法院认为内置摄像头的智能眼镜可能导致大规模、系统性隐私侵犯。除禁售外，法院还要求 Meta 停止为训练 AI 模型而处理或使用涉及荷兰居民的资料。如果 Meta 不遵守裁决，将从明年 1…",
+       "time": "23:49",
+       "hot": ""
+      },
+      {
+       "title": "超强厄尔尼诺将于 2027 年 1 月前后达到峰值",
+       "url": "https://www.solidot.org/story?sid=86249",
+       "summary": "世界气象组织（WMO）最新季节预报显示，厄尔尼诺大概率将在 2027 年 1 月前后达到强度顶峰，随后逐步减弱。这场强度极高的气候事件正在改变全球多地的降雨格局、推高气温，并引发各类极端天气。厄尔尼诺对生命与生计、公共卫生、粮食与水安全、经…",
+       "time": "23:42",
+       "hot": ""
+      },
+      {
+       "title": "时区如何影响漏洞响应速度",
+       "url": "https://www.solidot.org/story?sid=86248",
+       "summary": "在 AI 辅助漏洞发现的时代，安全漏洞从披露到被利用的时间间隔越来越短。以前开发漏洞利用需要耗费数天甚至更长时间，因此不同时区响应新披露安全漏洞的几小时差异并不重要。但在 AI 时代，当一个时区的工作时段披露了一个安全漏洞，另一个时区的开发…",
+       "time": "23:30",
+       "hot": ""
+      },
+      {
+       "title": "数百篇论文包含随机生成的数据",
+       "url": "https://www.solidot.org/story?sid=86247",
+       "summary": "冯·诺依曼（John von Neumann）曾写过，凡是试图用算术方法生成随机数的人，都是有罪的。原因是计算机生成的随机数并非真随机数。这些随机数是基于一个种子通过程序生成，使用相同的种子会生成相同的随机数序列。通常如果种子足够长且复杂，…",
+       "time": "18:48",
+       "hot": ""
+      },
+      {
+       "title": "AI 公司高管雇佣女巫提供商业指导和魔法服务",
+       "url": "https://www.solidot.org/story?sid=86246",
+       "summary": "Business Insider 报道，AI 公司高管为在竞争激烈的 AI 行业占据优势而不惜使用任何手段。一名叫 Amy Angelo 的占星术士透露，她的公司经常为包括 Meta 和 OpenAI 在内的企业提供占星服务。OpenAI…",
+       "time": "17:38",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "The Verge",
+     "count": 5,
+     "items": [
+      {
+       "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+       "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"r…",
+       "time": "00:13",
+       "hot": ""
+      },
+      {
+       "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+       "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+       "summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs i…",
+       "time": "23:07",
+       "hot": ""
+      },
+      {
+       "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+       "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees disc…",
+       "time": "21:08",
+       "hot": ""
+      },
+      {
+       "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+       "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+       "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed…",
+       "time": "20:34",
+       "hot": ""
+      },
+      {
+       "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
+       "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
+       "summary": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physi…",
+       "time": "08:31",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    }
+   ]
+  },
+  {
+   "cat": "技术社区",
+   "en": "DEVELOPERS",
+   "count": 21,
+   "sources": [
+    {
+     "name": "Hacker News",
+     "count": 8,
+     "items": [
+      {
+       "title": "Shellvetica",
+       "url": "https://eieio.games/shellvetica/",
+       "summary": "",
+       "time": "01:13",
+       "hot": "1348 分 · 165 评论"
+      },
+      {
+       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+       "summary": "",
+       "time": "19:33",
+       "hot": "1103 分 · 672 评论"
+      },
+      {
+       "title": "Open-source AI backers are organizing for a Washington fight",
+       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+       "summary": "",
+       "time": "03:17",
+       "hot": "1094 分 · 383 评论"
+      },
+      {
+       "title": "Tell HN: Merry Christmas",
+       "url": "https://news.ycombinator.com/item?id=51039205",
+       "summary": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip…",
+       "time": "23:58",
+       "hot": "913 分 · 300 评论"
+      },
+      {
+       "title": "Getting Started with Open Models",
+       "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+       "summary": "Author here. This is a tidied-up GiST of a comment thread on another article: https://news.ycombinator.com/ite…",
+       "time": "22:59",
+       "hot": "754 分 · 101 评论"
+      },
+      {
+       "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+       "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+       "summary": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire...",
+       "time": "19:23",
+       "hot": "696 分 · 1029 评论"
+      },
+      {
+       "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+       "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+       "summary": "",
+       "time": "23:42",
+       "hot": "426 分 · 206 评论"
+      },
+      {
+       "title": "Backdoor in upstream anacron since Dec 2025",
+       "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+       "summary": "",
+       "time": "03:48",
+       "hot": "349 分 · 84 评论"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "GitHub Trending",
+     "count": 8,
+     "items": [
+      {
+       "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+       "summary": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+       "time": "",
+       "hot": "Python · +1,251 stars today"
+      },
+      {
+       "title": "google-gemini/demolab",
+       "url": "https://github.com/google-gemini/demolab",
+       "summary": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+       "time": "",
+       "hot": "JavaScript · +560 stars today"
+      },
+      {
+       "title": "google/skills",
+       "url": "https://github.com/google/skills",
+       "summary": "Agent Skills for Google products and technologies",
+       "time": "",
+       "hot": "Python · +267 stars today"
+      },
+      {
+       "title": "NVIDIA/NOCA",
+       "url": "https://github.com/NVIDIA/NOCA",
+       "summary": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows o…",
+       "time": "",
+       "hot": "Python · +1,669 stars today"
+      },
+      {
+       "title": "earendil-works/pi",
+       "url": "https://github.com/earendil-works/pi",
+       "summary": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+       "time": "",
+       "hot": "TypeScript · +422 stars today"
+      },
+      {
+       "title": "stablyai/orca",
+       "url": "https://github.com/stablyai/orca",
+       "summary": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available o…",
+       "time": "",
+       "hot": "TypeScript · +3,035 stars today"
+      },
+      {
+       "title": "kalil0321/reverse-api-engineer",
+       "url": "https://github.com/kalil0321/reverse-api-engineer",
+       "summary": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+       "time": "",
+       "hot": "Python · +986 stars today"
+      },
+      {
+       "title": "f/prompts.chat",
+       "url": "https://github.com/f/prompts.chat",
+       "summary": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source…",
+       "time": "",
+       "hot": "MDX · +127 stars today"
+      }
+     ],
+     "error": ""
+    },
+    {
+     "name": "InfoQ 中文",
+     "count": 5,
+     "items": [
+      {
+       "title": "如何让几百个 Agent 同时跑得顺？英特尔与龙蜥在操作系统层找答案",
+       "url": "https://www.infoq.cn/article/TQ8zJYBA3p4IQveQ3ZWE?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "10:10",
+       "hot": ""
+      },
+      {
+       "title": "别再让团队“小打小闹”用 AI 了——管理者的 AI 进阶实践指南",
+       "url": "https://www.infoq.cn/article/eoMAXiYjdWvQ1Af5WlcN?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "10:00",
+       "hot": ""
+      },
+      {
+       "title": "每天创建 50 万个代码仓库！AI Agent 正在逼 Git 基础设施重新设计",
+       "url": "https://www.infoq.cn/article/8K0d7v7HNFVxhkH5y5yo?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "10:00",
+       "hot": ""
+      },
+      {
+       "title": "从单机、多机、RL 到拼装：AI Infra 演进四个阶段后，下一代引擎该怎么设计？",
+       "url": "https://www.infoq.cn/article/81jLoriXYVDL4Z8ICdoP?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "09:19",
+       "hot": ""
+      },
+      {
+       "title": "从试点到价值兑现：2026年企业AI落地的五大关键转向",
+       "url": "https://www.infoq.cn/article/KDjuqv4AzdbJIflaiMyX?utm_source=rss&utm_medium=article",
+       "summary": "",
+       "time": "09:00",
+       "hot": ""
+      }
+     ],
+     "error": ""
+    }
+   ]
+  },
+  {
+   "cat": "热点",
+   "en": "TRENDING",
+   "count": 8,
+   "sources": [
+    {
+     "name": "知乎热榜",
+     "count": 8,
+     "items": [
+      {
+       "title": "如何看待Deepseek拿着最少的卡却被抱着最大的期望？",
+       "url": "https://www.zhihu.com/question/2119460478824996971",
+       "summary": "国内模型团队算力排名（B300）等效 第一.字节 约35万颗 第二.千问 约11万颗 第三.腾讯混元 约8万颗 第四.智谱 约4.4万颗 第五.MiniMax 约3.8万颗 第六.Deepseek 约3.5万颗 第七.月…",
+       "time": "",
+       "hot": "热度 1"
+      },
+      {
+       "title": "杭州小伙花几十元「罩住自己过冬」，用金属架子和透明塑料薄膜自制「保暖房」，保暖性如何？会有安全隐患吗？",
+       "url": "https://www.zhihu.com/question/2115823133701821559",
+       "summary": "入冬以来，天气逐渐转凉，在社交平台上，一种“自制保暖房”的取暖方式持续走红。 近日，潮新闻·钱江晚报“浙里帮”关注到一个现象，网友纷纷在社交平台上晒出了自己的“自制保暖房”攻略。这种操作其实并不复杂，用金属架子和透明塑料…",
+       "time": "",
+       "hot": "热度 2"
+      },
+      {
+       "title": "特朗普称不会否决芯片管制法案，此前他表示该法案会引发大规模贸易战，原因有哪些？还可能有什么影响？",
+       "url": "https://www.zhihu.com/question/2119701216980759875",
+       "summary": "美国总统特朗普24日表示，尽管心存诸多疑虑，他仍将签署国会本周一致通过的一揽子全面出口管制措施，使之成为法律，并称“我不会否决”。 特朗普在佛罗里达州接受美国全国广播公司（NBC）电话采访时说：“我认为这项法案可能引发诸…",
+       "time": "",
+       "hot": "热度 3"
+      },
+      {
+       "title": "如何看待河北承德网友匿名举报后个人信息被泄露至被举报单位？",
+       "url": "https://www.zhihu.com/question/2119444355740128850",
+       "summary": "“匿名投诉河北承德实验中学每月休息日太少，没等来当地教体局的答复。11天后，被投诉中学的校方分管领导却回电解释。”河北承德市民洛女士反映，自己匿名投诉学校，教体局为何把联系方式给了被投诉方学校？ 2026年12月，承德市…",
+       "time": "",
+       "hot": "热度 4"
+      },
+      {
+       "title": "曝字节跳动前AI负责人吴永辉即将离职，理由为「个人原因」，为何选择在此时离职？可能将由谁接替他的职位？",
+       "url": "https://www.zhihu.com/question/2119545259558564985",
+       "summary": "Odaily星球日报讯 据三位知情人士透露，两周前在一轮管理层调整中卸任字节跳动 AI 部门负责人的吴永辉，即将离开公司。 吴永辉已向员工告知该决定，理由为“个人原因”，官方尚未发布公告。本月早些时候，他所掌管的 See…",
+       "time": "",
+       "hot": "热度 5"
+      },
+      {
+       "title": "钱塘区成立工作组进驻娃哈哈下沙基地进行协调，最终可能会怎样收场？",
+       "url": "https://www.zhihu.com/question/2119539493283946746",
+       "summary": "娃哈哈下沙基地停产风波仍在延续。 时代周报记者获悉，近日，娃哈哈下沙基地员工因工厂停工等问题，向相关部门寻求帮助，并在娃哈哈下沙基地举行沟通协调会。 12月24日，时代周报记者从一名参与会议的员工获悉，沟通会于当天下午4…",
+       "time": "",
+       "hot": "热度 6"
+      },
+      {
+       "title": "天津一幼儿园被曝老师拿针扎小朋友虐待儿童，警方已立案，涉事者将承担哪些责任？为何此类事件屡禁不止？",
+       "url": "https://www.zhihu.com/question/2119516648440980165",
+       "summary": "近日，有网友发帖称，自家孩子在天津一家幼儿园遭到虐待，引发关注。 △网友社交媒体截图 其晒出的行政案件立案告知书显示，警方于2026年12月11日以“被虐待案”立案。 就此事，12月24日，大河报《看见》记者以家长身份致…",
+       "time": "",
+       "hot": "热度 7"
+      },
+      {
+       "title": "发改委明确虚拟货币「挖矿」活动释义并征求意见，会对相关产业链产生哪些影响？",
+       "url": "https://www.zhihu.com/question/2119094082106680312",
+       "summary": "为进一步防范和处置虚拟货币相关风险，国家发展改革委会同有关部门研究起草了《关于明确“虚拟货币‘挖矿’活动”释义的通知》（公开征求意见稿），现向社会公开征求意见。此次公开征求意见的时间为2026年12月22日…",
+       "time": "",
+       "hot": "热度 8"
+      }
+     ],
+     "error": ""
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "total": 54,
+  "sources": 8,
+  "sections": 3
+ },
+ "errors": [
+  "百度热搜: HTTP 403",
+  "微博热搜: HTTP 403",
+  "每日 60 秒: HTTP 403"
+ ]
+}
